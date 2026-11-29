@@ -1,0 +1,131 @@
+Pokémon FireRed 3DS changes to pret/pokefirered 037335f4c725d7c9aecdac87066f2002b4bd7e14: the POKéDEX in meters and kilograms for Portuguese
+Applies after 0034-portuguese-type-names.patch; apply with tools/bootstrap.py.
+
+diff --git a/src/pokedex_screen.c b/src/pokedex_screen.c
+index ec6087e..fc1023f 100644
+--- a/src/pokedex_screen.c
++++ b/src/pokedex_screen.c
+@@ -2725,7 +2725,9 @@ void DexScreen_PrintMonCategory(u8 windowId, u16 species, u8 x, u8 y)
+ void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)
+ {
+     u16 height;
++#if !CTR_LANG_PT_BR
+     u32 inches, feet;
++#endif
+     const u8 *labelText;
+     u8 buffer[32];
+     u8 i;
+@@ -2740,6 +2742,32 @@ void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)
+     buffer[i++] = 5;
+     buffer[i++] = CHAR_SPACE;
+ 
++#if CTR_LANG_PT_BR
++    if (DexScreen_GetSetPokedexFlag(species, FLAG_GET_CAUGHT, FALSE))
++    {
++        u32 meters = height / 10;
++        u8 *end;
++
++        if (meters < 10)
++            buffer[i++] = CHAR_SPACE;
++        end = ConvertIntToDecimalStringN(&buffer[i], meters, STR_CONV_MODE_LEFT_ALIGN, 3);
++        *end++ = CHAR_COMMA;
++        *end++ = (height % 10) + CHAR_0;
++        i = (u8)(end - buffer);
++    }
++    else
++    {
++        buffer[i++] = CHAR_SPACE;
++        buffer[i++] = CHAR_QUESTION_MARK;
++        buffer[i++] = CHAR_COMMA;
++        buffer[i++] = CHAR_QUESTION_MARK;
++    }
++    buffer[i++] = CHAR_SPACE;
++    buffer[i++] = EXT_CTRL_CODE_BEGIN;
++    buffer[i++] = EXT_CTRL_CODE_MIN_LETTER_SPACING;
++    buffer[i++] = 0;
++    buffer[i++] = CHAR_m;
++#else
+     if (DexScreen_GetSetPokedexFlag(species, FLAG_GET_CAUGHT, FALSE))
+     {
+         inches = 10000 * height / 254; // actually tenths of inches here
+@@ -2772,6 +2800,7 @@ void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)
+         buffer[i++] = CHAR_QUESTION_MARK;
+         buffer[i++] = CHAR_DBL_QUOTE_RIGHT;
+     }
++#endif
+ 
+     buffer[i++] = EOS;
+     DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, labelText, x, y, 0);
+@@ -2782,24 +2811,61 @@ void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)
+ void DexScreen_PrintMonWeight(u8 windowId, u16 species, u8 x, u8 y)
+ {
+     u16 weight;
++#if !CTR_LANG_PT_BR
+     u32 lbs;
+     bool8 output;
+-    const u8 * labelText;
+     const u8 * lbsText;
++    u32 j;
++#endif
++    const u8 * labelText;
+     u8 buffer[32];
+     u8 i;
+-    u32 j;
+ 
+     species = SpeciesToNationalPokedexNum(species);
+     weight = gPokedexEntries[species].weight;
+     labelText = gText_WT;
+-    lbsText = gText_Lbs;
+ 
+     i = 0;
+     buffer[i++] = EXT_CTRL_CODE_BEGIN;
+     buffer[i++] = EXT_CTRL_CODE_MIN_LETTER_SPACING;
+     buffer[i++] = 5;
+ 
++#if CTR_LANG_PT_BR
++    if (DexScreen_GetSetPokedexFlag(species, FLAG_GET_CAUGHT, FALSE))
++    {
++        u32 kg = weight / 10;
++        u8 *end;
++
++        if (kg < 1000)
++            buffer[i++] = CHAR_SPACE;
++        if (kg < 100)
++            buffer[i++] = CHAR_SPACE;
++        if (kg < 10)
++            buffer[i++] = CHAR_SPACE;
++        end = ConvertIntToDecimalStringN(&buffer[i], kg, STR_CONV_MODE_LEFT_ALIGN, 4);
++        *end++ = CHAR_COMMA;
++        *end++ = (weight % 10) + CHAR_0;
++        i = (u8)(end - buffer);
++    }
++    else
++    {
++        buffer[i++] = CHAR_QUESTION_MARK;
++        buffer[i++] = CHAR_QUESTION_MARK;
++        buffer[i++] = CHAR_QUESTION_MARK;
++        buffer[i++] = CHAR_QUESTION_MARK;
++        buffer[i++] = CHAR_COMMA;
++        buffer[i++] = CHAR_QUESTION_MARK;
++    }
++    buffer[i++] = CHAR_SPACE;
++    buffer[i++] = EXT_CTRL_CODE_BEGIN;
++    buffer[i++] = EXT_CTRL_CODE_MIN_LETTER_SPACING;
++    buffer[i++] = 0;
++    buffer[i++] = CHAR_k;
++    buffer[i++] = CHAR_g;
++    buffer[i] = EOS;
++#else
++    lbsText = gText_Lbs;
++
+     if (DexScreen_GetSetPokedexFlag(species, FLAG_GET_CAUGHT, FALSE))
+     {
+         lbs = (weight * 100000) / 4536; // Convert to hundredths of lb
+@@ -2866,6 +2932,7 @@ void DexScreen_PrintMonWeight(u8 windowId, u16 species, u8 x, u8 y)
+         buffer[i + j] = lbsText[j];
+ 
+     buffer[i + j] = EOS;
++#endif
+     DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, labelText, x, y, 0);
+     x += 30;
+     DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, buffer, x, y, 0);

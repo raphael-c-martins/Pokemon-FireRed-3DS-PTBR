@@ -45,6 +45,9 @@ bool CtrAssets_PrefetchFind(const void *ptr, CtrAssetPrefetch *out);
 void *CtrAssets_PrefetchRead(const CtrAssetPrefetch *request);
 void CtrAssets_PrefetchAdopt(const CtrAssetPrefetch *request, void *payload);
 
+/* In-memory post-load asset transform (fr_ptbr_assets.c). Safe on any thread. */
+void Port_TransformAsset(const char *path, unsigned char *data, unsigned size);
+
 /* Reserved regions filled from the game data, see 3ds_script_loader.c. */
 bool CtrGameData_Init(void);
 uint32_t CtrGameData_Bytes(void);

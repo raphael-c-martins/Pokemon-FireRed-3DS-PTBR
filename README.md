@@ -2,7 +2,15 @@
   <img src="3ds_port/assets/artwork/FireRed%203DS.png" alt="FireRed 3DS" width="560">
 </p>
 
-# Pokémon FireRed 3DS (voxel)
+# Pokémon FireRed 3DS (voxel) — Edição PT-BR
+
+> **Fork em Português do Brasil (PT-BR):** Este repositório adiciona suporte ao idioma PT-BR (`PORT_LANG=pt_br`) ao port oficial `v0.6.0`, seguindo o glossário oficial e a arquitetura do Pokémon Emerald 3DS PT-BR, sem redistribuir arquivos da ROM original.
+>
+> - Guia de compilação e tradução: [docs/PORTUGUESE.md](docs/PORTUGUESE.md)
+> - Roteiro de fases: [docs/ROADMAP-PTBR.md](docs/ROADMAP-PTBR.md)
+> - Glossário oficial: [tools/locales/pt_br/GLOSSARIO.md](tools/locales/pt_br/GLOSSARIO.md)
+> - Histórico técnico do projeto: [HISTORICO.md](HISTORICO.md)
+> - Comando rápido: `python tools/bootstrap.py --make --port-lang pt_br -j8`
 
 A native Nintendo 3DS port of Pokémon FireRed that uses both screens, with an
 HD-2D style voxel world. It is built from the

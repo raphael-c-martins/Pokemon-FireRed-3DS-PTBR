@@ -1,0 +1,34 @@
+Pokémon FireRed 3DS changes to pret/pokefirered 037335f4c725d7c9aecdac87066f2002b4bd7e14: ã, õ, Ã and Õ for Portuguese
+Applies to the pinned commit on its own; apply with tools/bootstrap.py.
+
+diff --git a/charmap.txt b/charmap.txt
+index b9d0ed9..fed064b 100644
+--- a/charmap.txt
++++ b/charmap.txt
+@@ -42,6 +42,11 @@
+ SUPER_ER    = 2C
+ '&'         = 2D
+ '+'         = 2E
++@ Portuguese letters the fonts lack; the port draws them at load time.
++'Ã'         = 2F
++'Õ'         = 30
++'ã'         = 31
++'õ'         = 32
+ LV          = 34
+ '='         = 35
+ ';'         = 36
+diff --git a/include/characters.h b/include/characters.h
+index d00ecf0..d7a953d 100644
+--- a/include/characters.h
++++ b/include/characters.h
+@@ -48,6 +48,10 @@
+ #define CHAR_SUPER_ER          0x2C
+ #define CHAR_AMPERSAND         0x2D
+ #define CHAR_PLUS              0x2E
++#define CHAR_A_TILDE           0x2F
++#define CHAR_O_TILDE           0x30
++#define CHAR_a_TILDE           0x31
++#define CHAR_o_TILDE           0x32
+ //
+ #define CHAR_LV                0x34
+ #define CHAR_EQUALS            0x35

@@ -420,6 +420,8 @@ static u8 *ReadPayload(u32 idx)
         return NULL;
     }
     fclose(file);
+    if (buffer != NULL)
+        Port_TransformAsset(path, buffer, (unsigned)expected);
     return buffer;
 }
 
@@ -670,6 +672,7 @@ static void WarmPack(WarmEntry *list, unsigned count, u8 *run)
                 if (!sWarming[idx] || (copy = malloc(list[i].size ? list[i].size : 1)) == NULL)
                     continue;
                 memcpy(copy, run + (list[i].offset - start), list[i].size);
+                Port_TransformAsset(GetAssetPathByIndex(idx), copy, list[i].size);
                 CtrLock_Lock(&sLock);
                 if (sPayloads[idx].data == NULL)
                     Publish(idx, copy), copy = NULL;
@@ -874,6 +877,8 @@ bool Port_LoadAssetToBuffer(const char *path, void *dest, u32 maxSize)
         size = (long)maxSize;
     ok = fread(dest, 1, (size_t)size, file) == (size_t)size;
     fclose(file);
+    if (ok)
+        Port_TransformAsset(path, dest, (unsigned)size);
     return ok;
 }
 
@@ -1105,6 +1110,8 @@ void *CtrAssets_PrefetchRead(const CtrAssetPrefetch *request)
         buffer = NULL;
     }
     fclose(file);
+    if (buffer != NULL)
+        Port_TransformAsset(request->path, buffer, request->size);
     return buffer;
 }
 

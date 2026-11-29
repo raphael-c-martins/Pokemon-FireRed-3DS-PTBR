@@ -1,0 +1,116 @@
+# Textos exclusivos da Mega Evolução (src/battle_mega.c): itens, habilidades (<= 12 B)
+# e mensagens de batalha em nomenclatura oficial PT-BR.
+
+[sText_MegaStone] b3129105a9
+MEGA PEDRA
+
+[sText_MegaStoneY] f6a49ee93b
+MEGA PEDRA Y
+
+[sText_MegaRing] 84217a1302
+MEGA-ANEL
+
+[sDesc_MegaStone] 6d19cf65fb
+Um POKéMON que pode Megaevoluir\nmuda em batalha segurando isto,\nse o TREINADOR tiver o MEGA-ANEL.
+
+[sDesc_MegaRing] ca85fe6fed
+Um bracelete com a PEDRA-CHAVE.\nUm POKéMON com MEGA PEDRA pode\nMegaevoluir uma vez na batalha.
+
+[sDesc_MegaStoneY] a8e3b887f0
+Como a MEGA PEDRA, mas dá a\nCHARIZARD e MEWTWO a sua forma Y\nna Megaevolução.
+
+[sAbility_ToughClaws] 38ba324d26
+GARRAS DURAS
+
+[sAbility_MegaLauncher] 5a653ec447
+MEGA CANHÃO
+
+[sAbility_Adaptability] 7ba11ed222
+ADAPTABILID.
+
+[sAbility_NoGuard] 61bc69b832
+SEM GUARDA
+
+[sAbility_ParentalBond] 2d6eb7b2a0
+LAÇO PATERNO
+
+[sAbility_Aerilate] 98761dfd70
+AERILATO
+
+[sAbility_MoldBreaker] 4f6b125278
+QUEBRA-MOLDE
+
+[sAbility_Steadfast] 997bebb1d7
+FIRMEZA
+
+[sAbility_SkillLink] 74921b4cb7
+ELO DE GOLPE
+
+[sAbility_Multiscale] 2927ff53bd
+MULTIESCAMA
+
+[sAbility_SandForce] e10d5fe246
+FORÇA AREIA
+
+[sAbility_Technician] 3fb9cf68bb
+TÉCNICO
+
+[sAbility_SolarPower] 0ba92fedb6
+PODER SOLAR
+
+[sAbility_Pixilate] 99fc6b9c7a
+PIXILATO
+
+[sAbility_MagicBounce] c0ab0c4278
+ESP. MÁGICO
+
+[sAbility_Filter] edc5934c34
+FILTRO
+
+[sAbility_StrongJaw] 422e4e4907
+MANDÍBULA
+
+[sAbility_SheerForce] 480e81f040
+FORÇA BRUTA
+
+[sAbility_Prankster] 339fdff7be
+BRINCALHÃO
+
+[sAbility_Refrigerate] 9b2da113a8
+REFRIGERAR
+
+[sAbility_DeltaStream] e60bfb5b83
+CORR. DELTA
+
+[sAbility_MegaSol] 5469c91beb
+MEGA SOL
+
+[sAbility_Dragonize] 649d146d64
+DRACONIZAR
+
+[sAbility_Stalwart] 0046790469
+INFLEXÍVEL
+
+[sAbility_InnardsOut] 8435349448
+REVIDE INT.
+
+[sText_ReactingPlayer] 06d1c712a5
+{B_LAST_ITEM} de {B_ATK_NAME_WITH_PREFIX}\nreage ao MEGA-ANEL de {B_PLAYER_NAME}!
+
+[sText_ReactingFoe] 0008604015
+{B_LAST_ITEM} de {B_ATK_NAME_WITH_PREFIX}\nreage ao MEGA-ANEL de {B_TRAINER1_NAME}!
+
+[sText_EvolvedInto] 689cda5164
+{B_ATK_NAME_WITH_PREFIX} Megaevoluiu\npara 
+
+[sText_Exclamation] 0ab8318aca
+!
+
+[sText_SolarPower] 004edea956
+O PODER SOLAR de {B_ATK_NAME_WITH_PREFIX}\ncobra seu preço!
+
+[sText_MagicBounce] 86a73be321
+{B_CURRENT_MOVE} de {B_ATK_NAME_WITH_PREFIX}\nvoltou com o ESP. MÁGICO!
+
+[sText_DeltaStream] d6e5fd0e67
+Ventos fortes misteriosos\nprotegem POKéMON do tipo VOADOR!

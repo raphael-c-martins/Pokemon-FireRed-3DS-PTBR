@@ -1,0 +1,146 @@
+# Textos estruturais de batalha e menus (src/battle_message.c), integrados com os
+# patches 0032 (ordem selvagem/inimigo e subiu/caiu muito!) e 0034 (tipos).
+
+[sText_StatSharply] 9656b5d37d
+muito 
+
+[gBattleText_Rose] c6bb746eee width=48
+subiu!
+
+[sText_StatHarshly] abd2e5bb71
+muito 
+
+[sText_StatFell] 6678a1d6bc width=48
+caiu!
+
+[sText_StatSharplyRose] 00ce86ade4
+subiu muito!
+
+[sText_StatHarshlyFell] f8fa5372aa
+caiu muito!
+
+[sText_WildPkmnFled] ef8d4d9db5
+{PLAY_SE SE_FLEE}{B_BUFF1} selvagem fugiu!
+
+[sText_WildPkmnPrefix] d17dfa7cc7
+
+
+[sText_FoePkmnPrefix] 85c7d7a736
+
+
+[sText_WildPkmnSuffix] da39a3ee5e width=60
+ selvagem
+
+[sText_FoePkmnSuffix] da39a3ee5e width=60
+ inimigo
+
+[sText_FoePkmnPrefix2] 81ffe989e5 width=48
+inimigo
+
+[sText_FoePkmnPrefix3] 81ffe989e5 width=48
+inimigo
+
+[sText_FoePkmnPrefix4] 81ffe989e5 width=48
+inimigo
+
+[sText_AttackerUsedX] 1443e8e99a
+{B_ATK_NAME_WITH_PREFIX} usou\n{B_BUFF2}
+
+[sText_HP2] 5200bdfc01 width=24
+PS
+
+[sText_Attack2] df86d4b6db
+ATAQUE
+
+[sText_Defense2] d4f6d85456
+DEFESA
+
+[sText_Speed] 265ffc5673 width=60
+VELOCIDADE
+
+[sText_SpAtk2] 4881ee79a1 width=48
+AT. ESP.
+
+[sText_SpDef2] 3b0727a5ad width=60
+DEF. ESP.
+
+[sText_Accuracy] 26de05a44d width=54
+precisão
+
+[sText_Evasiveness] f2185a1d3f width=54
+evasão
+
+[gText_WhatWillPkmnDo] 249d9ec285
+O que fará\n{B_ACTIVE_NAME_WITH_PREFIX}?
+
+[gText_BattleMenu] f415e786e4 width=120
+{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}LUTAR{CLEAR_TO 56}BOLSA\nPOKéMON{CLEAR_TO 56}FUGIR
+
+[gText_SafariZoneMenu] 7103447191 width=120
+{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}BOLA{CLEAR_TO 56}ISCA\nPEDRA{CLEAR_TO 56}FUGIR
+
+[gText_MoveInterfacePP] 808f26a5e6
+PP 
+
+[gText_MoveInterfaceType] 23b582f48e
+
+
+[gText_BattleYesNoChoice] 0b04be71da width=24
+{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}Sim\nNão
+
+[gText_BattleSwitchWhich] e62f9a6213 width=42
+{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}Trocar\nqual?
+
+[gText_ANormalMove] 925aa86942
+golpe NORMAL
+
+[gText_AFightingMove] 374a949727
+golpe LUTADOR
+
+[gText_AFlyingMove] 0087b488d4
+golpe VOADOR
+
+[gText_APoisonMove] c392e1d62c
+golpe VENEN.
+
+[gText_AGroundMove] 9e394e4c01
+golpe de TERRA
+
+[gText_ARockMove] 879da38f40
+golpe PEDRA
+
+[gText_ABugMove] ccb11ef143
+golpe INSETO
+
+[gText_AGhostMove] 1e0dc56361
+golpe FANTASMA
+
+[gText_ASteelMove] d5019d7f03
+golpe de AÇO
+
+[gText_AMysteryMove] d0353346d1
+golpe ???
+
+[gText_AFireMove] 118631db0b
+golpe de FOGO
+
+[gText_AWaterMove] 9efaa0576c
+golpe de ÁGUA
+
+[gText_AGrassMove] b996e8f185
+golpe PLANTA
+
+[gText_AnElectricMove] 06bfcaeacc
+golpe ELÉTRICO
+
+[gText_APsychicMove] 1f2b2958fb
+golpe PSÍQUICO
+
+[gText_AnIceMove] ffbdce3b1a
+golpe de GELO
+
+[gText_ADragonMove] ab7595149b
+golpe DRAGÃO
+
+[gText_ADarkMove] ac53cd5136
+golpe SOMBRIO

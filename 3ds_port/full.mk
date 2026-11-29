@@ -70,7 +70,7 @@ FULL_DATA_OBJS += build/root/3ds_script_blob.o build/root/3ds_script_keep.o
 # sections are not: a PATT command puts a 32-bit pointer at whatever offset the
 # preceding bytes leave it on, and 3dsxtool rejects unaligned relocations.
 FULL_DATA_OBJS += build/root/3ds_song_blob.o
-BACKEND_SRCS := src/3ds_assets.c src/3ds_map_loader.c src/3ds_compat.c
+BACKEND_SRCS := src/3ds_assets.c src/3ds_map_loader.c src/3ds_compat.c src/fr_ptbr_assets.c
 BACKEND_SRCS += src/3ds_game_full.c src/3ds_game_bridge.c src/3ds_script_loader.c
 # The bottom screen: FireRed's own touch UI (the Emerald one drives Emerald's menus).
 BACKEND_SRCS += src/fr_bottom_ui.c src/fr_extras.c src/fr_mega_art.c src/fr_mega_fx.c src/fr_mega_item_icons.c
