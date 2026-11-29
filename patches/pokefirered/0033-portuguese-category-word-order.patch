@@ -1,0 +1,23 @@
+Pokémon FireRed 3DS changes to pret/pokefirered 037335f4c725d7c9aecdac87066f2002b4bd7e14: POKéMON category word order for Portuguese
+Applies after 0032-portuguese-battle-word-order.patch; apply with tools/bootstrap.py.
+
+diff --git a/src/pokedex_screen.c b/src/pokedex_screen.c
+index f8efe1d..ec6087e 100644
+--- a/src/pokedex_screen.c
++++ b/src/pokedex_screen.c
+@@ -2711,9 +2711,15 @@ void DexScreen_PrintMonCategory(u8 windowId, u16 species, u8 x, u8 y)
+ 
+     categoryStr[index] = EOS;
+ 
++#if CTR_LANG_PT_BR
++    DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, gText_PokedexPokemon, x, y, 0);
++    x += GetStringWidth(FONT_SMALL, gText_PokedexPokemon, 0);
++    DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, categoryStr, x, y, 0);
++#else
+     DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, categoryStr, x, y, 0);
+     x += GetStringWidth(FONT_SMALL, categoryStr, 0);
+     DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, gText_PokedexPokemon, x, y, 0);
++#endif
+ }
+ 
+ void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)

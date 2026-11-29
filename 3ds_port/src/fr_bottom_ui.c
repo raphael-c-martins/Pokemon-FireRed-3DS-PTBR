@@ -73,6 +73,8 @@
 #include "3ds_bottom.h"
 #include "3ds_extras.h"
 #include "3ds_input.h"
+#include "3ds_locale.h"
+#include "3ds_locale_text.h"
 #include "3ds_log.h"
 #include "3ds_platform.h"
 #include "fr_ui_icons.h"
@@ -400,30 +402,19 @@ static const u8 *Translated(const char *s)
     return NULL;
 }
 
-/* An ASCII label in the game's charset, in the build's language. A few of
-   them can be in use at once. */
+/* A UTF-8 label converted into the game's charset, or translated through
+   port_lang_table.h when present. Up to 8 in use at once. */
 static const u8 *Ascii(const char *s)
 {
-    static u8 bufs[4][24];
+    static u8 bufs[8][64];
     static u8 next;
-    u8 *buf = bufs[next++ & 3];
     const u8 *translated = Translated(s);
-    int i;
+    u8 *buf;
 
     if (translated != NULL)
         return translated;
-    for (i = 0; s[i] && i < 23; i++)
-    {
-        char c = s[i];
-
-        buf[i] = c >= 'A' && c <= 'Z' ? CHAR_A + (c - 'A')
-               : c >= 'a' && c <= 'z' ? CHAR_a + (c - 'a')
-               : c >= '0' && c <= '9' ? CHAR_0 + (c - '0')
-               : c == '/' ? CHAR_SLASH : c == '&' ? CHAR_AMPERSAND : c == '.' ? CHAR_PERIOD
-               : c == '-' ? CHAR_HYPHEN : c == '%' ? CHAR_PERCENT : c == ':' ? CHAR_COLON
-               : c == '!' ? CHAR_EXCL_MARK : c == '?' ? CHAR_QUESTION_MARK : CHAR_SPACE;
-    }
-    buf[i] = EOS;
+    buf = bufs[next++ & 7];
+    CtrLocale_ToGame(buf, sizeof(bufs[0]), s);
     return buf;
 }
 
@@ -774,7 +765,7 @@ static void BackKey(bool8 pressed)
 {
     RoundBox(BACK_X, BACK_Y, BACK_W, BACK_H, 6, pressed ? C_SLATE : C_SLATE_HI, C_SLATE_EDGE);
     Arrow(BACK_X + 10, BACK_Y + 12, TRUE, C_WHITE);
-    Text(FONT_SMALL, Ascii("BACK"), BACK_X + 18, BACK_Y + 4, C_WHITE, C_SLATE_HI, TRUE);
+    Text(FONT_SMALL, Ascii(CTR_TEXT_PT("BACK", "VOLTAR")), BACK_X + 18, BACK_Y + 4, C_WHITE, C_SLATE_HI, TRUE);
 }
 
 /* The MEGA key: the Key Stone and MEGA; lit while Mega Evolution is chosen. */
@@ -1031,16 +1022,16 @@ static const u8 *OptionName(int row)
     case OPT_SOUND:        return gText_Sound;
     case OPT_BUTTON_MODE:  return gText_ButtonMode;
     case OPT_FRAME:        return gText_Frame;
-    case OPT_RUN:          return Ascii("RUN ALWAYS");
-    case OPT_FREE_MOVE:    return Ascii("FREE MOVE");
-    case OPT_VOXEL:        return Ascii("3D WORLD");
-    case OPT_VOXEL_ANGLE:  return Ascii("3D CAMERA ANGLE");
-    case OPT_VOXEL_ZOOM:   return Ascii("3D ZOOM");
-    case OPT_VOXEL_BLUR:   return Ascii("3D DEPTH BLUR");
-    case OPT_FOLLOWER:     return Ascii("3D FOLLOWER");
-    case OPT_SCREEN_FIT:   return Ascii("SCREEN FIT");
-    case OPT_DAYNIGHT:     return Ascii("3D DAY/NIGHT");
-    default:               return Ascii("3D BATTLE");
+    case OPT_RUN:          return Ascii(CTR_TEXT_PT("RUN ALWAYS", "CORRER SEMPRE"));
+    case OPT_FREE_MOVE:    return Ascii(CTR_TEXT_PT("FREE MOVE", "MOV. LIVRE"));
+    case OPT_VOXEL:        return Ascii(CTR_TEXT_PT("3D WORLD", "MUNDO 3D"));
+    case OPT_VOXEL_ANGLE:  return Ascii(CTR_TEXT_PT("3D CAMERA ANGLE", "ÂNGULO CÂMERA 3D"));
+    case OPT_VOXEL_ZOOM:   return Ascii(CTR_TEXT_PT("3D ZOOM", "ZOOM 3D"));
+    case OPT_VOXEL_BLUR:   return Ascii(CTR_TEXT_PT("3D DEPTH BLUR", "DESFOQUE 3D"));
+    case OPT_FOLLOWER:     return Ascii(CTR_TEXT_PT("3D FOLLOWER", "COMPANHEIRO 3D"));
+    case OPT_SCREEN_FIT:   return Ascii(CTR_TEXT_PT("SCREEN FIT", "AJUSTE DE TELA"));
+    case OPT_DAYNIGHT:     return Ascii(CTR_TEXT_PT("3D DAY/NIGHT", "DIA/NOITE 3D"));
+    default:               return Ascii(CTR_TEXT_PT("3D BATTLE", "BATALHA 3D"));
     }
 }
 
@@ -1064,9 +1055,9 @@ static const u8 *OptionValue(int row, u8 value)
         ConvertIntToDecimalStringN(buf, value, STR_CONV_MODE_LEFT_ALIGN, 3);
         return buf;
     case OPT_DAYNIGHT:
-        return Ascii(value == 0 ? "OFF" : value == 1 ? "CLOCK" : "FAST");
+        return Ascii(value == 0 ? CTR_TEXT_PT("OFF", "DESLIG.") : value == 1 ? CTR_TEXT_PT("CLOCK", "RELÓGIO") : CTR_TEXT_PT("FAST", "RÁPIDO"));
     case OPT_SCREEN_FIT:
-        return Ascii(value ? "STRETCH" : "ORIGINAL");
+        return Ascii(value ? CTR_TEXT_PT("STRETCH", "ESTENDIDA") : CTR_TEXT_PT("ORIGINAL", "ORIGINAL"));
     case OPT_VOXEL_ZOOM:
         p = ConvertIntToDecimalStringN(buf, value, STR_CONV_MODE_LEFT_ALIGN, 3);
         *p++ = CHAR_PERCENT;
@@ -1179,9 +1170,17 @@ static void OptRowRect(int i, int *x, int *y, int *w, int *h)
     *h = ROW_H;
 }
 
-static const char *const sTabNames[CTR_EXTRAS_PAGES] = { "SETTINGS", "ENHANCE", "CHEATS" };
+static const char *const sTabNames[CTR_EXTRAS_PAGES] = {
+    CTR_TEXT_PT("SETTINGS", "OPÇÕES"),
+    CTR_TEXT_PT("ENHANCE", "MELHORIAS"),
+    CTR_TEXT_PT("CHEATS", "TRAPAÇAS"),
+};
 /* SETTINGS' pages, by what each one's rows are about */
-static const char *const sSettingsPages[] = { "GAME", "3D WORLD", "MORE" };
+static const char *const sSettingsPages[] = {
+    CTR_TEXT_PT("GAME", "JOGO"),
+    CTR_TEXT_PT("3D WORLD", "MUNDO 3D"),
+    CTR_TEXT_PT("MORE", "MAIS"),
+};
 
 /* A page key of the footer, with an arrow; grey at the first or last page. */
 static void PagerKey(int x, bool8 left, bool8 live, bool8 pressed)
@@ -1199,7 +1198,7 @@ static void DrawPager(const ViewState *s, int pages)
     if (s->optTab == CTR_EXTRAS_OPTIONS && s->optPage < ARRAY_COUNT(sSettingsPages))
         StringCopy(StringCopy(label, Ascii(sSettingsPages[s->optPage])), Ascii(count));
     else
-        StringCopy(StringCopy(label, Ascii("PAGE")), Ascii(count));
+        StringCopy(StringCopy(label, Ascii(CTR_TEXT_PT("PAGE", "PÁGINA"))), Ascii(count));
     PagerKey(PAGER_PREV_X, TRUE, s->optPage > 0, s->pressed == HIT_PAGE_PREV);
     PagerKey(PAGER_NEXT_X, FALSE, s->optPage + 1 < pages, s->pressed == HIT_PAGE_NEXT);
     TextCentered(FONT_SMALL, label, (PAGER_PREV_X + PAGER_KEY_W + PAGER_NEXT_X) / 2, BACK_Y + 4, C_WHITE, C_SLATE);
@@ -1220,7 +1219,7 @@ static void DrawOptions(const ViewState *s)
     OptRow rows[OPT_MAX_ROWS];
     int count = PageRows(s->optTab, s->optSub, rows), pages = PageCount(count);
 
-    Header(Ascii("OPTIONS"));
+    Header(Ascii(CTR_TEXT_PT("OPTIONS", "OPÇÕES")));
     FillRect(0, HEADER_H, W, H - HEADER_H, C_PAGE);
     RoundBox(LIST_X, LIST_Y, LIST_W, LIST_H, 5, C_CARD, C_LINE);
     /* the tabs, a Pokédex's index tabs; the chosen one opens into the list */
@@ -1263,7 +1262,7 @@ static void DrawOptions(const ViewState *s)
         }
         else if (kind == ROW_ACTION)
         {
-            const u8 *label = Ascii(r->extra->values ? r->extra->values[0] : "GO");
+            const u8 *label = Ascii(r->extra->values ? r->extra->values[0] : CTR_TEXT_PT("GO", "IR"));
             int bw = TextWidth(FONT_SMALL, label) + 14;
 
             RoundBox(x + w - bw - 2, y + 2, bw, h - 4, 5, pressed || pressedBack ? C_BAND : C_FLAT, C_BAND_DK);
@@ -1512,7 +1511,7 @@ static void RenderPanel(const ViewState *s)
         {
             GetMapName(name, s->mapsec, 0);
             Text(FONT_SMALL, name, MAP_X + 3, MAP_Y + MAP_VIEW_H + 4, C_TEXT, C_TEXT_SH, TRUE);
-            TextRight(FONT_SMALL, Ascii(s->region ? "SEVII ISLES" : "KANTO"),
+            TextRight(FONT_SMALL, Ascii(s->region ? CTR_TEXT_PT("SEVII ISLES", "ILHAS SEVII") : "KANTO"),
                       MAP_X + MAP_VIEW_W - 3, MAP_Y + MAP_VIEW_H + 4, C_MUTED, C_CARD);
         }
         DrawParty(s);
@@ -1617,7 +1616,7 @@ static void DrawActions(const ViewState *s)
     for (int i = 0; i < 4; i++)
     {
         int x, y, w, h;
-        const u8 *label = i == 0 ? Ascii("FIGHT") : i == 1 ? gText_MenuBag : i == 2 ? gText_MenuPokemon : Ascii("RUN");
+        const u8 *label = i == 0 ? Ascii(CTR_TEXT_PT("FIGHT", "LUTAR")) : i == 1 ? gText_MenuBag : i == 2 ? gText_MenuPokemon : Ascii(CTR_TEXT_PT("RUN", "FUGIR"));
         bool8 pressed = s->pressed == HIT_BATTLE + i;
         u16 lo;
 
@@ -1706,18 +1705,18 @@ static void RenderBattle(const ViewState *s)
     FillRect(0, HEADER_H, W, FOOTER_Y - HEADER_H, C_PAGE);
     if (s->b.choose == PORT_BATTLE_SWITCH)
     {
-        u8 title[32], *p = StringCopy(title, Ascii("Swap "));
+        u8 title[32], *p = StringCopy(title, Ascii(CTR_TEXT_PT("Swap ", "Trocar ")));
 
         p = StringCopy(p, gMoveNames[s->b.moves[s->b.picked]]);
-        StringCopy(p, Ascii(" with?"));
+        StringCopy(p, Ascii(CTR_TEXT_PT(" with?", " por?")));
         Header(title);
     }
     else if (s->b.choose && s->b.player.present)
     {
-        u8 title[32], *p = StringCopy(title, Ascii("What will "));
+        u8 title[32], *p = StringCopy(title, Ascii(CTR_TEXT_PT("What will ", "O que ")));
 
         p = StringCopy(p, s->b.player.name);
-        StringCopy(p, Ascii(" do?"));
+        StringCopy(p, Ascii(CTR_TEXT_PT(" do?", " fará?")));
         Header(title);
     }
     else
@@ -1853,11 +1852,11 @@ static void DrawZoomed(const u16 *frame)
     /* the keys, over the sea at the top right */
     RoundBox(BACK_X, ZOOM_BACK_Y, BACK_W, BACK_H, 6, sZoomPressed == ZOOM_HIT_BACK ? C_SLATE : C_SLATE_HI, C_SLATE_EDGE);
     Arrow(BACK_X + 10, ZOOM_BACK_Y + 12, TRUE, C_WHITE);
-    Text(FONT_SMALL, Ascii("BACK"), BACK_X + 18, ZOOM_BACK_Y + 4, C_WHITE, C_SLATE_HI, TRUE);
+    Text(FONT_SMALL, Ascii(CTR_TEXT_PT("BACK", "VOLTAR")), BACK_X + 18, ZOOM_BACK_Y + 4, C_WHITE, C_SLATE_HI, TRUE);
     if (Port_RegionMapIsFly())
     {
         RoundBox(ZOOM_FLY_X, ZOOM_BACK_Y, ZOOM_FLY_W, BACK_H, 6, sZoomPressed == ZOOM_HIT_FLY ? C_BAND : C_FLAT, C_BAND_DK);
-        TextCentered(FONT_SMALL, Ascii("FLY"), ZOOM_FLY_X + ZOOM_FLY_W / 2, ZOOM_BACK_Y + 4, C_WHITE, C_BAND_DK);
+        TextCentered(FONT_SMALL, Ascii(CTR_TEXT_PT("FLY", "VOAR")), ZOOM_FLY_X + ZOOM_FLY_W / 2, ZOOM_BACK_Y + 4, C_WHITE, C_BAND_DK);
     }
     CtrBottom_Blit(sCanvas, 0, W);
 }
@@ -2175,7 +2174,11 @@ static void SheetKeyRect(int count, int i, int *x, int *y, int *w, int *h)
 
 static void DrawPartyCard(const PageView *v, int i)
 {
+#if CTR_LANG_PT_BR
+    static const char *const ailments[] = { "", "ENV", "PAR", "DOR", "CON", "QUE", "PKRS", "DES" };
+#else
     static const char *const ailments[] = { "", "PSN", "PAR", "SLP", "FRZ", "BRN", "PKRS", "FNT" };
+#endif
     const PageMon *m = &v->mons[i];
     int x = SLOT_X(i), y = SLOT_Y(i);
     bool8 cursor = v->party.switching ? i == v->party.slot2 : i == v->party.slot;
@@ -2218,7 +2221,7 @@ static void DrawPartyCard(const PageView *v, int i)
         Text(FONT_SMALL, v->party.desc[i], x + 38, y + 24, C_BAND, C_CARD, TRUE);
         return;
     }
-    Text(FONT_SMALL, Ascii("HP"), x + 38, y + 20, C_BAND, C_CARD, TRUE);
+    Text(FONT_SMALL, Ascii(CTR_TEXT_PT("HP", "PS")), x + 38, y + 20, C_BAND, C_CARD, TRUE);
     HpBar(x + 52, y + 25, SLOT_W - 58, m->hp, m->maxHp);
     p = ConvertIntToDecimalStringN(buf, m->hp, STR_CONV_MODE_LEFT_ALIGN, 3);
     *p++ = CHAR_SLASH;
@@ -2240,7 +2243,7 @@ static void DrawPartyBase(const PageView *v)
     Footer();
     BackKey(v->pressed == PAGE_HIT_BACK);
     if (v->party.mode == PORT_MENU_LIST && v->party.chooseMultiple)
-        FootKey(2, Ascii("CONFIRM"), v->party.slot == PARTY_SIZE, v->pressed == PAGE_HIT_FOOT);
+        FootKey(2, Ascii(CTR_TEXT_PT("CONFIRM", "CONFIRMAR")), v->party.slot == PARTY_SIZE, v->pressed == PAGE_HIT_FOOT);
     if (v->party.mode == PORT_MENU_ACTIONS || v->cardCount)
         DimCanvas();
     if (v->party.mode == PORT_MENU_ACTIONS)
@@ -2336,7 +2339,11 @@ static void TextLines(u8 font, const u8 *str, int x, int y, int step, u16 ink, u
 
 static void DrawBagBase(const PageView *v)
 {
-    static const char *const names[] = { "ITEMS", "KEY", "BALLS" };
+    static const char *const names[] = {
+        CTR_TEXT_PT("ITEMS", "ITENS"),
+        CTR_TEXT_PT("KEY", "CHAVE"),
+        CTR_TEXT_PT("BALLS", "BOLAS"),
+    };
     static const u16 icons[] = { ITEM_POTION, ITEM_TOWN_MAP, ITEM_POKE_BALL };
     const struct PortBagView *b = &v->bag;
     u16 current = b->cursor < b->nItems ? BagGetItemIdByPocketPosition(b->pocket + 1, b->cursor) : ITEM_NONE;
@@ -2407,12 +2414,12 @@ static void DrawBagBase(const PageView *v)
             FootKey(i, b->actions[i], b->actionRow[i] == Menu_GetCursorPos(), v->pressed == PAGE_HIT_FOOT + i);
     else if (b->mode == PORT_MENU_QUANTITY)
     {
-        FootKey(0, Ascii("LESS"), FALSE, v->pressed == PAGE_HIT_FOOT);
-        FootKey(1, Ascii("MORE"), FALSE, v->pressed == PAGE_HIT_FOOT + 1);
+        FootKey(0, Ascii(CTR_TEXT_PT("LESS", "MENOS")), FALSE, v->pressed == PAGE_HIT_FOOT);
+        FootKey(1, Ascii(CTR_TEXT_PT("MORE", "MAIS")), FALSE, v->pressed == PAGE_HIT_FOOT + 1);
         FootKey(2, Ascii("OK"), FALSE, v->pressed == PAGE_HIT_FOOT + 2);
     }
     else
-        Text(FONT_SMALL, Ascii(b->mode == PORT_MENU_LIST ? "Choose an item." : ""), 10, BACK_Y + 4, C_WHITE, C_SLATE, TRUE);
+        Text(FONT_SMALL, Ascii(b->mode == PORT_MENU_LIST ? CTR_TEXT_PT("Choose an item.", "Escolha um item.") : ""), 10, BACK_Y + 4, C_WHITE, C_SLATE, TRUE);
     if (v->cardCount)
         DimCanvas();
 }
@@ -2550,7 +2557,13 @@ static void DrawSummaryMon(const struct PortSummaryView *s, int cardH)
 
 static void DrawSummarySkills(const struct PortSummaryView *s)
 {
-    static const char *const names[5] = { "ATTACK", "DEFENSE", "SP. ATK", "SP. DEF", "SPEED" };
+    static const char *const names[5] = {
+        CTR_TEXT_PT("ATTACK", "ATAQUE"),
+        CTR_TEXT_PT("DEFENSE", "DEFESA"),
+        CTR_TEXT_PT("SP. ATK", "AT. ESP."),
+        CTR_TEXT_PT("SP. DEF", "DEF. ESP."),
+        CTR_TEXT_PT("SPEED", "VELOCIDADE"),
+    };
     static const u8 monStats[5] = { MON_DATA_ATK, MON_DATA_DEF, MON_DATA_SPATK, MON_DATA_SPDEF, MON_DATA_SPEED };
     struct Pokemon *mon = (struct Pokemon *)s->mon;
     int best = 1, level = GetMonData(mon, MON_DATA_LEVEL);
@@ -2560,7 +2573,7 @@ static void DrawSummarySkills(const struct PortSummaryView *s)
     for (int i = 0; i < 5; i++)
         if ((int)GetMonData(mon, monStats[i]) > best)
             best = GetMonData(mon, monStats[i]);
-    InfoRow(SUM_RIGHT_X, SUM_TOP - 1, SUM_RIGHT_W, Ascii("HP"), s->hp);
+    InfoRow(SUM_RIGHT_X, SUM_TOP - 1, SUM_RIGHT_W, Ascii(CTR_TEXT_PT("HP", "PS")), s->hp);
     HpBar(SUM_RIGHT_X, SUM_TOP + 13, SUM_RIGHT_W, GetMonData(mon, MON_DATA_HP), GetMonData(mon, MON_DATA_MAX_HP));
     for (int i = 0; i < 5; i++)
     {
@@ -2572,8 +2585,8 @@ static void DrawSummarySkills(const struct PortSummaryView *s)
         RoundRect(SUM_RIGHT_X + 90, y + 5, (SUM_RIGHT_W - 90) * value / best, 6, 2, C_LENS);
     }
     FillRect(SUM_RIGHT_X, SUM_TOP + 78, SUM_RIGHT_W, 1, C_LINE);
-    InfoRow(SUM_RIGHT_X, SUM_TOP + 78, SUM_RIGHT_W, Ascii("EXP. POINTS"), s->expPoints);
-    InfoRow(SUM_RIGHT_X, SUM_TOP + 92, 124, Ascii("NEXT LV."), s->expNext);
+    InfoRow(SUM_RIGHT_X, SUM_TOP + 78, SUM_RIGHT_W, Ascii(CTR_TEXT_PT("EXP. POINTS", "PONTOS EXP.")), s->expPoints);
+    InfoRow(SUM_RIGHT_X, SUM_TOP + 92, 124, Ascii(CTR_TEXT_PT("NEXT LV.", "PRÓX. NV.")), s->expNext);
     RoundRect(SUM_RIGHT_X + 130, SUM_TOP + 97, SUM_RIGHT_W - 130, 6, 2, C_EMPTY);
     if (span)
         RoundRect(SUM_RIGHT_X + 130, SUM_TOP + 97, (SUM_RIGHT_W - 130) * (u64)(exp - base) / span, 6, 2, C_LENS);
@@ -2602,9 +2615,15 @@ static void DrawSummaryMoves(const PageView *v)
             Text(FONT_SMALL, i == 4 ? gFameCheckerText_Cancel : Ascii("-"), SUM_RIGHT_X + 63, y + 3, C_MUTED, C_CARD, TRUE);
             continue;
         }
+#if CTR_LANG_PT_BR
+        TypeChip(SUM_RIGHT_X, y + 4, 47, gBattleMoves[s->moveIds[i]].type);
+        DrawUiIcon(CategoryIcon(s->moveIds[i]), SUM_RIGHT_X + 49, y + 4, TRUE);
+        Text(FONT_SMALL, s->moveName[i], SUM_RIGHT_X + 66, y + 3, C_TEXT, C_TEXT_SH, TRUE);
+#else
         TypeChip(SUM_RIGHT_X, y + 4, 44, gBattleMoves[s->moveIds[i]].type);
         DrawUiIcon(CategoryIcon(s->moveIds[i]), SUM_RIGHT_X + 46, y + 4, TRUE);
         Text(FONT_SMALL, s->moveName[i], SUM_RIGHT_X + 63, y + 3, C_TEXT, C_TEXT_SH, TRUE);
+#endif
         {
             int r = SUM_RIGHT_X + SUM_RIGHT_W - 2;
 
@@ -2644,11 +2663,11 @@ static void DrawSummaryBase(const PageView *v)
     {
         if (!s->isEgg)
         {
-            InfoRow(SUM_RIGHT_X, SUM_TOP + 0, SUM_RIGHT_W, Ascii("No."), s->dexNum);
-            InfoRow(SUM_RIGHT_X, SUM_TOP + 16, SUM_RIGHT_W, Ascii("NAME"), s->speciesName);
-            InfoRow(SUM_RIGHT_X, SUM_TOP + 32, SUM_RIGHT_W, Ascii("OT"), s->otName);
-            InfoRow(SUM_RIGHT_X, SUM_TOP + 48, SUM_RIGHT_W, Ascii("IDNo."), s->idNum);
-            InfoRow(SUM_RIGHT_X, SUM_TOP + 64, SUM_RIGHT_W, Ascii("ITEM"), s->itemName);
+            InfoRow(SUM_RIGHT_X, SUM_TOP + 0, SUM_RIGHT_W, Ascii(CTR_TEXT_PT("No.", "Nº")), s->dexNum);
+            InfoRow(SUM_RIGHT_X, SUM_TOP + 16, SUM_RIGHT_W, Ascii(CTR_TEXT_PT("NAME", "NOME")), s->speciesName);
+            InfoRow(SUM_RIGHT_X, SUM_TOP + 32, SUM_RIGHT_W, Ascii(CTR_TEXT_PT("OT", "TO")), s->otName);
+            InfoRow(SUM_RIGHT_X, SUM_TOP + 48, SUM_RIGHT_W, Ascii(CTR_TEXT_PT("IDNo.", "Nº ID")), s->idNum);
+            InfoRow(SUM_RIGHT_X, SUM_TOP + 64, SUM_RIGHT_W, Ascii(CTR_TEXT_PT("ITEM", "ITEM")), s->itemName);
         }
         RoundBox(LIST_X, 150, LIST_W, 54, 6, C_CARD, C_LINE);
     }
@@ -2659,11 +2678,11 @@ static void DrawSummaryBase(const PageView *v)
     Footer();
     BackKey(v->pressed == PAGE_HIT_BACK);
     if (s->selecting)
-        FootKeyN(0, 1, s->swapping ? Ascii("PLACE") : Ascii("SWITCH"), FALSE, v->pressed == PAGE_HIT_FOOT);
+        FootKeyN(0, 1, s->swapping ? Ascii(CTR_TEXT_PT("PLACE", "COLOCAR")) : Ascii(CTR_TEXT_PT("SWITCH", "TROCAR")), FALSE, v->pressed == PAGE_HIT_FOOT);
     else
     {
-        FootKeyN(0, 2, Ascii("PREV"), FALSE, v->pressed == PAGE_HIT_FOOT);
-        FootKeyN(1, 2, Ascii("NEXT"), FALSE, v->pressed == PAGE_HIT_FOOT + 1);
+        FootKeyN(0, 2, Ascii(CTR_TEXT_PT("PREV", "ANT.")), FALSE, v->pressed == PAGE_HIT_FOOT);
+        FootKeyN(1, 2, Ascii(CTR_TEXT_PT("NEXT", "PRÓX.")), FALSE, v->pressed == PAGE_HIT_FOOT + 1);
     }
 }
 
@@ -2684,7 +2703,7 @@ static void DrawCardBase(const PageView *v)
     const struct PortCardView *c = &v->card;
     u8 buf[16], *p;
 
-    Header(Ascii("TRAINER CARD"));
+    Header(Ascii(CTR_TEXT_PT("TRAINER CARD", "CARTÃO DE TREINADOR")));
     FillRect(0, HEADER_H, W, FOOTER_Y - HEADER_H, C8(226, 236, 250));
     RoundBox(10, 31, 300, 171, 10, C_CARD, C_FLAT);
     RoundRect(13, 34, 294, 24, 6, C_FLAT);
@@ -2694,14 +2713,14 @@ static void DrawCardBase(const PageView *v)
         Disc(130 + i * 12, 46, 4, C_BAND_DK);
         Disc(130 + i * 12, 46, 3, C_GOLD);
     }
-    p = StringCopy(buf, Ascii("IDNo. "));
+    p = StringCopy(buf, Ascii(CTR_TEXT_PT("IDNo. ", "Nº ID ")));
     ConvertIntToDecimalStringN(p, c->trainerId, STR_CONV_MODE_LEADING_ZEROS, 5);
     TextRight(FONT_SMALL, buf, 300, 38, C_WHITE, C_BAND_DK);
     if (!c->onBack)
     {
         buf[0] = CHAR_CURRENCY;
         ConvertIntToDecimalStringN(buf + 1, c->money, STR_CONV_MODE_LEFT_ALIGN, 7);
-        InfoRow(22, 62, 166, Ascii("MONEY"), buf);
+        InfoRow(22, 62, 166, Ascii(CTR_TEXT_PT("MONEY", "DINHEIRO")), buf);
         FillRect(22, 79, 166, 1, C_LINE);
         if (c->hasPokedex)
         {
@@ -2712,11 +2731,11 @@ static void DrawCardBase(const PageView *v)
         p = ConvertIntToDecimalStringN(buf, c->hours > 999 ? 999 : c->hours, STR_CONV_MODE_LEFT_ALIGN, 3);
         *p++ = CHAR_COLON;
         ConvertIntToDecimalStringN(p, c->minutes > 59 ? 59 : c->minutes, STR_CONV_MODE_LEADING_ZEROS, 2);
-        InfoRow(22, 104, 166, Ascii("TIME"), buf);
+        InfoRow(22, 104, 166, Ascii(CTR_TEXT_PT("TIME", "TEMPO")), buf);
         FillRect(22, 121, 166, 1, C_LINE);
         RoundBox(202, 62, 96, 66, 6, C8(232, 238, 250), C_LINE);
         DrawPic(TRUE, c->pic, 0, 0, 218, 63);
-        Text(FONT_SMALL, Ascii("BADGES"), 22, 128, C_BAND, C_CARD, TRUE);
+        Text(FONT_SMALL, Ascii(CTR_TEXT_PT("BADGES", "INSÍGNIAS")), 22, 128, C_BAND, C_CARD, TRUE);
         for (int i = 0; i < 8; i++)
         {
             int x = 22 + i * 35 + 15, y = 165;
@@ -2748,7 +2767,7 @@ static void DrawCardBase(const PageView *v)
             p = ConvertIntToDecimalStringN(p, c->hofMinutes, STR_CONV_MODE_LEADING_ZEROS, 2);
             *p++ = CHAR_COLON;
             ConvertIntToDecimalStringN(p, c->hofSeconds, STR_CONV_MODE_LEADING_ZEROS, 2);
-            InfoRow(22, y, 276, Ascii("HALL OF FAME DEBUT"), buf);
+            InfoRow(22, y, 276, Ascii(CTR_TEXT_PT("HALL OF FAME DEBUT", "ESTREIA HALL DA FAMA")), buf);
             y += 20;
         }
         if (c->hasLink)
@@ -2756,29 +2775,29 @@ static void DrawCardBase(const PageView *v)
             p = ConvertIntToDecimalStringN(buf, c->wins, STR_CONV_MODE_LEFT_ALIGN, 4);
             *p++ = CHAR_HYPHEN;
             ConvertIntToDecimalStringN(p, c->losses, STR_CONV_MODE_LEFT_ALIGN, 4);
-            InfoRow(22, y, 276, Ascii("LINK BATTLES"), buf);
+            InfoRow(22, y, 276, Ascii(CTR_TEXT_PT("LINK BATTLES", "BATALHAS LINK")), buf);
             y += 20;
         }
         if (c->hasTrades)
         {
             ConvertIntToDecimalStringN(buf, c->trades, STR_CONV_MODE_LEFT_ALIGN, 5);
-            InfoRow(22, y, 276, Ascii("TRADES"), buf);
+            InfoRow(22, y, 276, Ascii(CTR_TEXT_PT("TRADES", "TROCAS")), buf);
             y += 20;
         }
         if (c->unionRoom)
         {
             ConvertIntToDecimalStringN(buf, c->unionRoom, STR_CONV_MODE_LEFT_ALIGN, 5);
-            InfoRow(22, y, 276, Ascii("UNION ROOM"), buf);
+            InfoRow(22, y, 276, Ascii(CTR_TEXT_PT("UNION ROOM", "SALA UNIÃO")), buf);
             y += 20;
         }
         if (c->berryCrush)
         {
             ConvertIntToDecimalStringN(buf, c->berryCrush, STR_CONV_MODE_LEFT_ALIGN, 5);
-            InfoRow(22, y, 276, Ascii("BERRY CRUSH"), buf);
+            InfoRow(22, y, 276, Ascii(CTR_TEXT_PT("BERRY CRUSH", "TRITURA FRUTAS")), buf);
             y += 20;
         }
         if (y == 64)
-            TextCentered(FONT_SMALL, Ascii("No records yet."), W / 2, 90, C_MUTED, C_CARD);
+            TextCentered(FONT_SMALL, Ascii(CTR_TEXT_PT("No records yet.", "Sem recordes ainda.")), W / 2, 90, C_MUTED, C_CARD);
         for (int i = 0; i < PARTY_SIZE; i++)
             if (c->monSpecies[i] != SPECIES_NONE)
             {
@@ -2789,7 +2808,7 @@ static void DrawCardBase(const PageView *v)
     }
     Footer();
     BackKey(v->pressed == PAGE_HIT_BACK);
-    FootKeyN(0, 1, Ascii("FLIP"), FALSE, v->pressed == PAGE_HIT_FOOT);
+    FootKeyN(0, 1, Ascii(CTR_TEXT_PT("FLIP", "VIRAR")), FALSE, v->pressed == PAGE_HIT_FOOT);
 }
 
 /* The Pokédex: its lists on the left, a mon's details on the right. */
@@ -2805,6 +2824,24 @@ static void DexHeight(u8 *buf, int natNum, bool8 caught)
 {
     u8 *p = buf;
 
+#if CTR_LANG_PT_BR
+    if (caught)
+    {
+        u32 height = Port_DexEntry(natNum)->height;
+
+        p = ConvertIntToDecimalStringN(p, height / 10, STR_CONV_MODE_LEFT_ALIGN, 3);
+        *p++ = CHAR_COMMA;
+        *p++ = CHAR_0 + height % 10;
+    }
+    else
+    {
+        *p++ = CHAR_QUESTION_MARK;
+        *p++ = CHAR_COMMA;
+        *p++ = CHAR_QUESTION_MARK;
+    }
+    *p++ = CHAR_SPACE;
+    *p++ = CHAR_m;
+#else
     if (caught)
     {
         u32 inches = 10000 * Port_DexEntry(natNum)->height / 254, feet;
@@ -2826,6 +2863,7 @@ static void DexHeight(u8 *buf, int natNum, bool8 caught)
         *p++ = CHAR_QUESTION_MARK;
     }
     *p++ = CHAR_DBL_QUOTE_RIGHT;
+#endif
     *p = EOS;
 }
 
@@ -2833,6 +2871,26 @@ static void DexWeight(u8 *buf, int natNum, bool8 caught)
 {
     u8 *p = buf;
 
+#if CTR_LANG_PT_BR
+    if (caught)
+    {
+        u32 weight = Port_DexEntry(natNum)->weight;
+
+        p = ConvertIntToDecimalStringN(p, weight / 10, STR_CONV_MODE_LEFT_ALIGN, 4);
+        *p++ = CHAR_COMMA;
+        *p++ = CHAR_0 + weight % 10;
+    }
+    else
+    {
+        p = StringCopy(p, Ascii("????"));
+        *p++ = CHAR_COMMA;
+        *p++ = CHAR_QUESTION_MARK;
+    }
+    *p++ = CHAR_SPACE;
+    *p++ = CHAR_k;
+    *p++ = CHAR_g;
+    *p = EOS;
+#else
     if (caught)
     {
         u32 lbs = Port_DexEntry(natNum)->weight * 100000 / 4536;
@@ -2851,6 +2909,7 @@ static void DexWeight(u8 *buf, int natNum, bool8 caught)
     }
     *p++ = CHAR_SPACE;
     StringCopy(p, gText_Lbs);
+#endif
 }
 
 /* A mon's details in a column x..x+w from y: its name, kind, types, size. */
@@ -2862,10 +2921,17 @@ static void DrawDexDetails(u16 species, bool8 caught, int x, int y, int w, u16 g
     TextCentered(FONT_SMALL, gSpeciesNames[species], x + w / 2, y, C_TEXT, C_TEXT_SH);
     if (caught)
     {
+#if CTR_LANG_PT_BR
+        u8 *p = StringCopy(buf, gText_MenuPokemon);
+
+        *p++ = CHAR_SPACE;
+        StringCopy(p, Port_DexEntry(natNum)->categoryName);
+#else
         u8 *p = StringCopy(buf, Port_DexEntry(natNum)->categoryName);
 
         *p++ = CHAR_SPACE;
         StringCopy(p, gText_MenuPokemon);
+#endif
     }
     else
         StringCopy(buf, Ascii("?????"));
@@ -2978,14 +3044,14 @@ static void DrawDexBase(const PageView *v)
         RoundBox(114, 31, 200, 112, 6, C_CARD, C_LINE);
         DrawDexDetails(d->species, caught, 114, 36, 200, C_CARD);
         RoundRect(LIST_X, 147, LIST_W, 57, 6, C_SLATE);
-        TextLines(FONT_SMALL, caught ? Port_DexEntry(SpeciesToNationalPokedexNum(d->species))->description : Ascii("Catch it to learn more."),
+        TextLines(FONT_SMALL, caught ? Port_DexEntry(SpeciesToNationalPokedexNum(d->species))->description : Ascii(CTR_TEXT_PT("Catch it to learn more.", "Capture para saber mais.")),
                   14, 148, 13, C_WHITE, C_SLATE);
         Footer();
         BackKey(v->pressed == PAGE_HIT_BACK);
-        FootKeyN(0, 4, Ascii("AREA"), FALSE, v->pressed == PAGE_HIT_FOOT);
-        FootKeyN(1, 4, Ascii("CRY"), FALSE, v->pressed == PAGE_HIT_FOOT + 1);
-        FootKeyN(2, 4, Ascii("PREV"), FALSE, v->pressed == PAGE_HIT_FOOT + 2);
-        FootKeyN(3, 4, Ascii("NEXT"), FALSE, v->pressed == PAGE_HIT_FOOT + 3);
+        FootKeyN(0, 4, Ascii(CTR_TEXT_PT("AREA", "ÁREA")), FALSE, v->pressed == PAGE_HIT_FOOT);
+        FootKeyN(1, 4, Ascii(CTR_TEXT_PT("CRY", "GRITO")), FALSE, v->pressed == PAGE_HIT_FOOT + 1);
+        FootKeyN(2, 4, Ascii(CTR_TEXT_PT("PREV", "ANT.")), FALSE, v->pressed == PAGE_HIT_FOOT + 2);
+        FootKeyN(3, 4, Ascii(CTR_TEXT_PT("NEXT", "PRÓX.")), FALSE, v->pressed == PAGE_HIT_FOOT + 3);
         return;
     }
     DrawDexList(v);
@@ -2995,16 +3061,16 @@ static void DrawDexBase(const PageView *v)
         DrawUiIcon(&sIconDex26, DEX_PANE_X + (DEX_PANE_W - 26) / 2, 38, TRUE);
         Text(FONT_SMALL, Ascii("KANTO"), DEX_PANE_X + 10, 70, C_BAND, C_CARD, TRUE);
         ConvertIntToDecimalStringN(buf, d->seenKanto, STR_CONV_MODE_LEFT_ALIGN, 3);
-        InfoRow(DEX_PANE_X + 10, 86, DEX_PANE_W - 20, Ascii("SEEN"), buf);
+        InfoRow(DEX_PANE_X + 10, 86, DEX_PANE_W - 20, Ascii(CTR_TEXT_PT("SEEN", "VISTOS")), buf);
         ConvertIntToDecimalStringN(buf, d->ownedKanto, STR_CONV_MODE_LEFT_ALIGN, 3);
-        InfoRow(DEX_PANE_X + 10, 102, DEX_PANE_W - 20, Ascii("OWN"), buf);
+        InfoRow(DEX_PANE_X + 10, 102, DEX_PANE_W - 20, Ascii(CTR_TEXT_PT("OWN", "OBTIDOS")), buf);
         if (d->national)
         {
-            Text(FONT_SMALL, Ascii("NATIONAL"), DEX_PANE_X + 10, 126, C_BAND, C_CARD, TRUE);
+            Text(FONT_SMALL, Ascii(CTR_TEXT_PT("NATIONAL", "NACIONAL")), DEX_PANE_X + 10, 126, C_BAND, C_CARD, TRUE);
             ConvertIntToDecimalStringN(buf, d->seenNational, STR_CONV_MODE_LEFT_ALIGN, 3);
-            InfoRow(DEX_PANE_X + 10, 142, DEX_PANE_W - 20, Ascii("SEEN"), buf);
+            InfoRow(DEX_PANE_X + 10, 142, DEX_PANE_W - 20, Ascii(CTR_TEXT_PT("SEEN", "VISTOS")), buf);
             ConvertIntToDecimalStringN(buf, d->ownedNational, STR_CONV_MODE_LEFT_ALIGN, 3);
-            InfoRow(DEX_PANE_X + 10, 158, DEX_PANE_W - 20, Ascii("OWN"), buf);
+            InfoRow(DEX_PANE_X + 10, 158, DEX_PANE_W - 20, Ascii(CTR_TEXT_PT("OWN", "OBTIDOS")), buf);
         }
     }
     else if (d->cursor < d->count)
@@ -3021,14 +3087,14 @@ static void DrawDexBase(const PageView *v)
         else
         {
             EmptyBall(DEX_PANE_X + DEX_PANE_W / 2, 90, 24);
-            TextCentered(FONT_SMALL, Ascii("Not seen yet"), DEX_PANE_X + DEX_PANE_W / 2, 124, C_MUTED, C_CARD);
+            TextCentered(FONT_SMALL, Ascii(CTR_TEXT_PT("Not seen yet", "Ainda não visto")), DEX_PANE_X + DEX_PANE_W / 2, 124, C_MUTED, C_CARD);
         }
     }
     Footer();
     BackKey(v->pressed == PAGE_HIT_BACK);
-    p = StringCopy(buf, Ascii("SEEN "));
+    p = StringCopy(buf, Ascii(CTR_TEXT_PT("SEEN ", "VISTOS ")));
     p = ConvertIntToDecimalStringN(p, d->national ? d->seenNational : d->seenKanto, STR_CONV_MODE_LEFT_ALIGN, 3);
-    p = StringCopy(p, Ascii("   OWN "));
+    p = StringCopy(p, Ascii(CTR_TEXT_PT("   OWN ", "   OBTIDOS ")));
     ConvertIntToDecimalStringN(p, d->national ? d->ownedNational : d->ownedKanto, STR_CONV_MODE_LEFT_ALIGN, 3);
     Text(FONT_SMALL, buf, 10, BACK_Y + 4, C_WHITE, C_SLATE, TRUE);
 }
@@ -3220,7 +3286,7 @@ static void DrawStorageBase(const PageView *v)
     const struct PortStorageView *b = &v->box;
     u8 count[8], *p;
 
-    Header(Ascii("PC BOXES"));
+    Header(Ascii(CTR_TEXT_PT("PC BOXES", "CAIXAS DO PC")));
     FillRect(0, HEADER_H, W, FOOTER_Y - HEADER_H, C_PAGE);
     /* the mon under the cursor, or carried */
     RoundBox(BOX_LEFT_X, BOX_BAR_Y, BOX_LEFT_W, 91, 6, C_CARD, C_LINE);
@@ -3558,8 +3624,15 @@ static void DrawNamingBase(const PageView *v)
 
     if (n->icon == PORT_NAMING_MON)
     {
+#if CTR_LANG_PT_BR
+        p = StringCopy(title, n->title);
+        p = StringCopy(p, gSpeciesNames[n->species]);
+        *p++ = CHAR_QUESTION_MARK;
+        *p = EOS;
+#else
         StringCopy(title, gSpeciesNames[n->species]);
         StringAppendN(title, n->title, 15);
+#endif
     }
     else
         StringCopy(title, n->title);
@@ -3609,7 +3682,7 @@ static void DrawNamingBase(const PageView *v)
         for (int col = 0; col < n->columns; col++)
             DrawNamingKey(v, row, col);
     DrawNamingSideKey(v, 0, n->next == PORT_KB_UPPER ? Ascii("ABC") : n->next == PORT_KB_LOWER ? Ascii("abc") : Ascii("1?!"), C_SLATE_HI);
-    DrawNamingSideKey(v, 1, Ascii("DEL"), C_SLATE_HI);
+    DrawNamingSideKey(v, 1, Ascii(CTR_TEXT_PT("DEL", "APAGAR")), C_SLATE_HI);
     DrawNamingSideKey(v, 2, Ascii("OK"), C_FLAT);
     if (n->message)
     {

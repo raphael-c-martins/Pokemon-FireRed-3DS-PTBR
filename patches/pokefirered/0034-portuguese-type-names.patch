@@ -1,0 +1,42 @@
+Pokémon FireRed 3DS changes to pret/pokefirered 037335f4c725d7c9aecdac87066f2002b4bd7e14: room for the Portuguese type names
+Applies after 0033-portuguese-category-word-order.patch; apply with tools/bootstrap.py.
+
+diff --git a/include/battle_main.h b/include/battle_main.h
+index d5866c5..8fde438 100644
+--- a/include/battle_main.h
++++ b/include/battle_main.h
+@@ -23,7 +23,12 @@ struct MultiBattlePokemonTx
+     /*0x1D*/ u8 language;
+ };
+ 
++// 9 for the Portuguese names (TERRESTRE); the other builds keep 6.
++#if CTR_LANG_PT_BR
++#define TYPE_NAME_LENGTH 9
++#else
+ #define TYPE_NAME_LENGTH 6
++#endif
+ #define ABILITY_NAME_LENGTH 12
+ 
+ // defines for the u8 array gTypeEffectiveness
+diff --git a/src/battle_message.c b/src/battle_message.c
+index ca981c7..c605566 100644
+--- a/src/battle_message.c
++++ b/src/battle_message.c
+@@ -1701,7 +1701,16 @@ void BufferStringBattle(u16 stringId)
+         ChooseMoveUsedParticle(gBattleTextBuff1); // buff1 doesn't appear in the string, leftover from japanese move names
+ 
+         if (sBattleMsgDataPtr->currentMove >= MOVES_COUNT)
+-            StringCopy(gBattleTextBuff2, sATypeMove_Table[*(&gBattleStruct->stringMoveType)]);
++        {
++            // Keep room for the "!" appended by ChooseTypeOfMoveUsedString.
++            const u8 *typeText = sATypeMove_Table[*(&gBattleStruct->stringMoveType)];
++            u32 len = StringLength(typeText);
++
++            if (len > TEXT_BUFF_ARRAY_COUNT - 2)
++                len = TEXT_BUFF_ARRAY_COUNT - 2;
++            memcpy(gBattleTextBuff2, typeText, len);
++            gBattleTextBuff2[len] = EOS;
++        }
+         else
+             StringCopy(gBattleTextBuff2, gMoveNames[sBattleMsgDataPtr->currentMove]);
+ 

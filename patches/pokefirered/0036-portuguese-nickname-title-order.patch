@@ -1,0 +1,26 @@
+Pokémon FireRed 3DS changes to pret/pokefirered 037335f4c725d7c9aecdac87066f2002b4bd7e14: the Pokémon name after the Portuguese nickname title
+Applies after 0035-portuguese-pokedex-metric-units.patch; apply with tools/bootstrap.py.
+
+diff --git a/src/naming_screen.c b/src/naming_screen.c
+index f9ada69..bd2410f 100644
+--- a/src/naming_screen.c
++++ b/src/naming_screen.c
+@@ -1725,8 +1725,18 @@ static void DrawMonTextEntryBox(void)
+ {
+     u8 buffer[32];
+ 
++// Portuguese puts the prefix before the species name ("Apelido de CHARMANDER?").
++#if CTR_LANG_PT_BR
++    StringCopy(buffer, sNamingScreen->template->title);
++    {
++        u8 *end = StringAppend(buffer, gSpeciesNames[sNamingScreen->monSpecies]);
++        *end++ = CHAR_QUESTION_MARK;
++        *end = EOS;
++    }
++#else
+     StringCopy(buffer, gSpeciesNames[sNamingScreen->monSpecies]);
+     StringAppendN(buffer, sNamingScreen->template->title, 15);
++#endif
+     FillWindowPixelBuffer(sNamingScreen->windows[WIN_TEXT_ENTRY_BOX], PIXEL_FILL(1));
+     AddTextPrinterParameterized(sNamingScreen->windows[WIN_TEXT_ENTRY_BOX], FONT_NORMAL_COPY_1, buffer, 1, 1, 0, NULL);
+     PutWindowTilemap(sNamingScreen->windows[WIN_TEXT_ENTRY_BOX]);

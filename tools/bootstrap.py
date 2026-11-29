@@ -3,6 +3,8 @@
 
     python tools/bootstrap.py                 # -> build/upstream
     python tools/bootstrap.py --make -j8      # and build the 3DSX there
+    python tools/bootstrap.py --make --port-lang pt_br -j8
+                                              # Brazilian Portuguese over the English game
     python tools/bootstrap.py --clean         # start again from the pinned commit
     python tools/bootstrap.py --gba           # build the stock GBA ROM instead (sanity check)
 
@@ -59,7 +61,8 @@ OVERLAY_EXCLUDES = ["/3ds_port/", "/builder/", "/tools/port_common/", "/tools/bo
                     "/tools/dkp.sh", "/tools/export_patch.py", "/upstream.lock",
                     "/tools/gen_recipe.py", "/tools/vtree_manifest.py", "/tools/build_release.py",
                     "/tools/release_audit.py", "/tools/release_audit_allow.toml",
-                    "/.firered3ds-patches"]
+                    "/tools/localize_portuguese.py", "/tools/locales/",
+                    "/.firered3ds-patches", "/.firered3ds-locale"]
 
 
 def exclude_overlay(tree: Path) -> None:
@@ -84,6 +87,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dir", type=Path, default=ROOT / "build" / "upstream")
     ap.add_argument("--clean", action="store_true", help="reset the tree to the pinned commit first")
+    ap.add_argument("--port-lang", choices=["en", "pt_br"], default="en",
+                    help="language of the port interface and localized text (PORT_LANG=)")
     ap.add_argument("--make", action="store_true", help="build the tools and the 3DSX afterwards")
     ap.add_argument("--gba", action="store_true", help="build the stock GBA ROM (toolchain check)")
     ap.add_argument("-j", "--jobs", type=int, default=4)
@@ -94,6 +99,8 @@ def main() -> int:
     up = lock["pokefirered"]
     repo, commit, target = up["repository"], up["commit"], up.get("target", "firered")
     tree = args.dir.resolve()
+    previous_locale = (tree / ".firered3ds-locale").exists()
+    portuguese = args.port_lang == "pt_br"
     patches = sorted((ROOT / "patches" / "pokefirered").glob("*.patch"))
     marker = tree / ".firered3ds-patches"
     digest = patch_digest(patches)
@@ -105,8 +112,8 @@ def main() -> int:
         based = subprocess.run(["git", "merge-base", "--is-ancestor", commit, "HEAD"], cwd=tree,
                                capture_output=True).returncode == 0
     stale = not marker.exists() or marker.read_text().strip() != digest
-    if args.clean or not based or stale:
-        if based and not args.clean:
+    if args.clean or portuguese or previous_locale or not based or stale:
+        if based and not args.clean and not portuguese and not previous_locale:
             # A reset would throw away edits not yet exported as a patch.
             dirty = subprocess.run(["git", "status", "--porcelain"], cwd=tree,
                                    capture_output=True, text=True).stdout.strip()
@@ -118,6 +125,11 @@ def main() -> int:
             fetch(tree, repo, commit)
         keep_lf(tree)
         run(["git", "reset", "-q", "--hard", commit], cwd=tree)
+        (tree / ".firered3ds-locale").unlink(missing_ok=True)
+        if portuguese or previous_locale:
+            shutil.rmtree(tree / "3ds_port/build", ignore_errors=True)
+            shutil.rmtree(tree / "3ds_port/romfs", ignore_errors=True)
+            (tree / "src/data/region_map/region_map_entries.h").unlink(missing_ok=True)
         if args.clean:
             run(["git", "clean", "-q", "-fdx"], cwd=tree)
         # Files a previous patch set created are untracked after the reset;
@@ -155,7 +167,11 @@ def main() -> int:
     if args.make:
         run(["make", "tools", "-j%d" % args.jobs], cwd=tree)
         run(["make", "generated", "-j%d" % args.jobs], cwd=tree)
-        run(["make", "-C", "3ds_port", "-j%d" % args.jobs, "PYTHON=%s" % args.python], cwd=tree)
+    if portuguese:
+        run([args.python, ROOT / "tools/localize_portuguese.py", "--tree", tree])
+    if args.make:
+        run(["make", "-C", "3ds_port", "-j%d" % args.jobs, "PYTHON=%s" % args.python,
+             "PORT_LANG=%s" % args.port_lang], cwd=tree)
     return 0
 
 

@@ -13,6 +13,7 @@
 #include <sys/stat.h>
 
 #include "3ds_data.h"
+#include "3ds_locale.h"
 #include "3ds_pak.h"
 #include "3ds_platform.h"
 #include "../../include/constants/global.h"
@@ -28,8 +29,11 @@
  * (port_rom.h). */
 #include "port_rom.h"
 static const uint8_t sSupportedRomSha1[20] = { PORT_ROM_SHA1 };
-#define SUPPORTED_ROM_DETAIL "This executable is for\n" PORT_ROM_NAME ".\n" \
-                             "Run the builder with your ROM again."
+#define SUPPORTED_ROM_DETAIL CTR_TEXT_PT( \
+    "This executable is for\n" PORT_ROM_NAME ".\n" \
+    "Run the builder with your ROM again.", \
+    "Este executavel e para\n" PORT_ROM_NAME ".\n" \
+    "Rode de novo o builder com a sua ROM.")
 
 typedef struct
 {
@@ -91,11 +95,16 @@ static bool OpenPak(void)
     sPak = fopen(CTR_DATA_PAK_PATH, "rb");
     if (sPak == NULL)
     {
-        SetError("The game data pack was not found.",
-                 "Run the builder that came with this\n"
-                 "release with your own Pokemon FireRed\n"
-                 "ROM and install the data pack to:\n\n"
-                 "  /3ds/firered3ds/firered3ds.pak");
+        SetError(CTR_TEXT_PT("The game data pack was not found.",
+                             "O pacote de dados nao foi encontrado."),
+                 CTR_TEXT_PT("Run the builder that came with this\n"
+                             "release with your own Pokemon FireRed\n"
+                             "ROM and install the data pack to:\n\n"
+                             "  /3ds/firered3ds/firered3ds.pak",
+                             "Rode o builder que veio com esta\n"
+                             "versao usando a sua ROM de Pokemon\n"
+                             "FireRed e instale o pacote em:\n\n"
+                             "  /3ds/firered3ds/firered3ds.pak"));
         return false;
     }
     setvbuf(sPak, NULL, _IOFBF, 64 * 1024);
@@ -106,29 +115,44 @@ static bool OpenPak(void)
     case CTR_PAK_OK:
         break;
     case CTR_PAK_BAD_MAGIC:
-        SetError("This is not a game data pack.",
-                 "/3ds/firered3ds/firered3ds.pak is not a\n"
-                 "data pack. Run the builder again.");
+        SetError(CTR_TEXT_PT("This is not a game data pack.",
+                             "Isto nao e um pacote de dados."),
+                 CTR_TEXT_PT("/3ds/firered3ds/firered3ds.pak is not a\n"
+                             "data pack. Run the builder again.",
+                             "/3ds/firered3ds/firered3ds.pak nao e um\n"
+                             "pacote de dados. Rode o builder de novo."));
         goto fail;
     case CTR_PAK_BAD_SCHEMA:
     case CTR_PAK_BAD_ABI:
         snprintf(detail, sizeof(detail),
-                 "It was generated for a different\n"
-                 "release. Run the builder that came\n"
-                 "with this release again.\n\n"
-                 "Engine ABI: %08lX (schema %u)\n"
-                 "Pack ABI:   %08lX (schema %lu)",
+                 CTR_TEXT_PT("It was generated for a different\n"
+                             "release. Run the builder that came\n"
+                             "with this release again.\n\n"
+                             "Engine ABI: %08lX (schema %u)\n"
+                             "Pack ABI:   %08lX (schema %lu)",
+                             "Ele foi gerado para outra versao.\n"
+                             "Rode de novo o builder que veio\n"
+                             "com esta versao.\n\n"
+                             "ABI do motor:  %08lX (schema %u)\n"
+                             "ABI do pacote: %08lX (schema %lu)"),
                  (unsigned long)sEngineAbi, CTR_PAK_SCHEMA_VERSION,
                  (unsigned long)info.engineAbi, (unsigned long)info.schema);
-        SetError("The data pack does not match this release.", detail);
+        SetError(CTR_TEXT_PT("The data pack does not match this release.",
+                             "O pacote de dados nao e desta versao."),
+                 detail);
         goto fail;
     case CTR_PAK_BAD_ROM:
-        SetError("The data pack comes from another ROM.", SUPPORTED_ROM_DETAIL);
+        SetError(CTR_TEXT_PT("The data pack comes from another ROM.",
+                             "O pacote de dados veio de outra ROM."),
+                 SUPPORTED_ROM_DETAIL);
         goto fail;
     default:
-        SetError("The data pack is damaged.",
-                 "It does not pass the integrity check.\n"
-                 "Run the builder again.");
+        SetError(CTR_TEXT_PT("The data pack is damaged.",
+                             "O pacote de dados esta corrompido."),
+                 CTR_TEXT_PT("It does not pass the integrity check.\n"
+                             "Run the builder again.",
+                             "Ele nao passa na verificacao de\n"
+                             "integridade. Rode o builder de novo."));
         goto fail;
     }
     index = malloc((size_t)info.entryCount * CTR_PAK_ENTRY_BYTES);
@@ -137,14 +161,20 @@ static bool OpenPak(void)
      || fseek(sPak, (long)info.indexOffset, SEEK_SET) != 0
      || fread(index, CTR_PAK_ENTRY_BYTES, info.entryCount, sPak) != info.entryCount)
     {
-        SetError("The data pack could not be read.", "The SD card could not deliver its index.");
+        SetError(CTR_TEXT_PT("The data pack could not be read.",
+                             "Nao foi possivel ler o pacote de dados."),
+                 CTR_TEXT_PT("The SD card could not deliver its index.",
+                             "O cartao SD nao entregou o seu indice."));
         goto fail;
     }
     if (CtrPak_ParseIndex(index, &info, sEntries) != CTR_PAK_OK)
     {
-        SetError("The data pack is damaged.",
-                 "Its index does not pass the integrity\n"
-                 "check. Run the builder again.");
+        SetError(CTR_TEXT_PT("The data pack is damaged.",
+                             "O pacote de dados esta corrompido."),
+                 CTR_TEXT_PT("Its index does not pass the integrity\n"
+                             "check. Run the builder again.",
+                             "O indice nao passa na verificacao de\n"
+                             "integridade. Rode o builder de novo."));
         goto fail;
     }
     free(index);
@@ -184,7 +214,10 @@ bool CtrData_Init(void)
     case 1:
         if (!FileExists(CTR_DATA_EMBEDDED_MARKER))
         {
-            SetError("This build has no embedded game data.", "Install a data pack or loose data files.");
+            SetError(CTR_TEXT_PT("This build has no embedded game data.",
+                                 "Esta compilacao nao tem dados embutidos."),
+                     CTR_TEXT_PT("Install a data pack or loose data files.",
+                                 "Instale um pacote ou arquivos soltos."));
             return false;
         }
         sBackend = CTR_DATA_ROMFS;

@@ -84,6 +84,18 @@ CPPFLAGS += -DCTR_SHOW_FPS=$(SHOW_FPS)
 # The options row that turns it on (3ds_bottom_ui.c).
 GAMEFLAGS += -DCTR_SHOW_FPS=$(SHOW_FPS)
 CPPFLAGS += -DCTR_DATA_BACKEND=$(DATA_BACKEND)
+# The port's own interface: en follows the game's language, pt_br shows it in
+# Brazilian Portuguese over the English game (include/3ds_locale.h).
+PORT_LANG ?= en
+ifeq ($(PORT_LANG),pt_br)
+CTR_LANG_PT_BR := 1
+else ifeq ($(PORT_LANG),en)
+CTR_LANG_PT_BR := 0
+else
+$(error PORT_LANG must be en or pt_br)
+endif
+CPPFLAGS += -DCTR_LANG_PT_BR=$(CTR_LANG_PT_BR)
+GAMEFLAGS += -DCTR_LANG_PT_BR=$(CTR_LANG_PT_BR)
 # Legacy code has existing warnings; platform code remains -Werror.
 GAMECFLAGS := $(filter-out -Werror,$(CFLAGS)) -fsigned-char -fno-strict-aliasing
 GAMECFLAGS += -Wno-error=incompatible-pointer-types -Wno-error=int-conversion -Wno-error=implicit-function-declaration

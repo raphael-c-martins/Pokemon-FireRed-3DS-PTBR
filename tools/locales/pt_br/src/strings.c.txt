@@ -1,0 +1,112 @@
+# Núcleo de menus, Pokédex, Opções e Tela de Nomes (src/strings.c).
+
+[gText_MenuPokedex] f1c591588f
+POKéDEX
+
+[gText_MenuPokemon] 79892c9525
+POKéMON
+
+[gText_MenuBag] 332c000cf7 width=42
+BOLSA
+
+[gText_MenuPlayer] 3e84ba45d2
+{PLAYER}
+
+[gText_MenuSave] 508156a39b width=42
+SALVAR
+
+[gText_MenuOption] 5b8ec92558 width=42
+OPÇÕES
+
+[gText_MenuExit] bb1b38004d width=42
+SAIR
+
+[gText_MenuRetire] 0e25d55e0a width=42
+SAIR
+
+[gText_MenuSafariStats] d5519b9732
+{STR_VAR_1}/{STR_VAR_2}\nBOLAS  {STR_VAR_3}
+
+[gText_PokedexPokemon] d97c0c4cf0
+POKéMON 
+
+[gText_HT] 64c38cf29a width=24
+ALT.
+
+[gText_WT] 404e0bbdbc width=24
+PESO
+
+[gText_YourName] 192c6610a8
+SEU NOME?
+
+[gText_BoxName] da42769045 width=96
+NOME DA CAIXA?
+
+[gText_PkmnsNickname] 2d162c5370
+Apelido de 
+
+[gText_RivalsName] 337cbd01a9 width=96
+NOME DO RIVAL?
+
+[gText_Option] 5b8ec92558 width=48
+OPÇÕES
+
+[gText_TextSpeed] ff4b6daacb width=120
+VEL. DO TEXTO
+
+[gText_BattleScene] 8b3175525e width=120
+CENA DE BATALHA
+
+[gText_BattleStyle] 9c1dbf8dfd width=120
+ESTILO BATALHA
+
+[gText_Sound] 955c8b401b width=120
+SOM
+
+[gText_ButtonMode] 48c5931c4b width=120
+MODO DE BOTÃO
+
+[gText_Frame] 6d649eb34a width=120
+MOLDURA
+
+[gText_OptionMenuCancel] 1507c40f04 width=120
+CANCELAR
+
+[gText_TextSpeedSlow] 3a36629738 width=70
+LENTO
+
+[gText_TextSpeedMid] 4437f9dd7c width=70
+MÉDIO
+
+[gText_TextSpeedFast] 536a08d31b width=70
+RÁPIDO
+
+[gText_BattleSceneOn] 387d7a59db width=70
+SIM
+
+[gText_BattleSceneOff] ad50489054 width=70
+NÃO
+
+[gText_BattleStyleShift] 149b8de2b0 width=70
+TROCAR
+
+[gText_BattleStyleSet] 55c5d81017 width=70
+FIXO
+
+[gText_SoundMono] 66d04a7758 width=70
+MONO
+
+[gText_SoundStereo] 5d06dbbf64 width=70
+ESTÉREO
+
+[gText_ButtonTypeHelp] ee7929cef1 width=70
+AJUDA
+
+[gText_ButtonTypeLEqualsA] 1403d0ba13 width=70
+L=A
+
+[gText_ButtonTypeLR] 777f2196b3 width=70
+LR
+
+[gText_FrameType] 6e9816a8e9 width=70
+TIPO

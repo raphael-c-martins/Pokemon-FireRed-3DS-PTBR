@@ -7,6 +7,7 @@
 #include <string.h>
 #include "global.h"
 #include "3ds_extras.h"
+#include "3ds_locale.h"
 #include "3ds_platform.h"
 #include "characters.h"
 #include "event_data.h"
@@ -19,13 +20,13 @@
 #include "constants/pokedex.h"
 #include "constants/songs.h"
 
-const char *const gCtrExtrasOffOn[2] = {"OFF", "ON"};
+const char *const gCtrExtrasOffOn[2] = {CTR_TEXT_PT("OFF", "NÃO"), CTR_TEXT_PT("ON", "SIM")};
 
-static const char *const sEncounterRate[] = {"NORMAL", "OFF", "1/4", "1/2", "2X"};
-static const char *const sTrainerTeams[] = {"CLASSIC", "RENEWED"};
-static const char *const sMoveSplit[] = {"CLASSIC", "MODERN"}; /* by type, or by move (move_split.c) */
-static const char *const sVisibleWild[] = {"OFF", "2", "4", "6"}; /* at once (wild_encounter.c) */
-static const char *const sShinyOdds[] = {"1/8192", "1/4096", "1/1024", "1/256", "1/64", "ALWAYS"};
+static const char *const sEncounterRate[] = {CTR_TEXT_PT("NORMAL", "NORMAL"), CTR_TEXT_PT("OFF", "DESLIG."), "1/4", "1/2", "2X"};
+static const char *const sTrainerTeams[] = {CTR_TEXT_PT("CLASSIC", "CLÁSSICO"), CTR_TEXT_PT("RENEWED", "RENOVADO")};
+static const char *const sMoveSplit[] = {CTR_TEXT_PT("CLASSIC", "CLÁSSICA"), CTR_TEXT_PT("MODERN", "MODERNA")}; /* by type, or by move (move_split.c) */
+static const char *const sVisibleWild[] = {CTR_TEXT_PT("OFF", "DESLIG."), "2", "4", "6"}; /* at once (wild_encounter.c) */
+static const char *const sShinyOdds[] = {"1/8192", "1/4096", "1/1024", "1/256", "1/64", CTR_TEXT_PT("ALWAYS", "SEMPRE")};
 
 /*
  * Pokédex (CHEATS): the Kanto Pokédex complete, the National Pokédex
@@ -59,7 +60,7 @@ static void CompleteNationalDex(void)
     PlaySE(SE_SUCCESS);
 }
 
-static const char *const sDexDone[] = {"TAP TO SET"};
+static const char *const sDexDone[] = {CTR_TEXT_PT("TAP TO SET", "TOQUE P/ ATIVAR")};
 
 /* Mega Evolution (CHEATS): the Key Stone, and a MEGA STONE and a MEGA STONE Y
  * in the bag. */
@@ -71,14 +72,14 @@ static void GiveMegaKit(void)
     PlaySE(SE_SUCCESS);
 }
 
-static const char *const sMegaKitText[] = {"TAP TO GET"};
+static const char *const sMegaKitText[] = {CTR_TEXT_PT("TAP TO GET", "TOQUE P/ PEGAR")};
 
 /*
  * Give items (CHEATS): a pocket, an item of it, a count, and GIVE puts them in
  * the bag (OPTIONS is only open in the field). The item steps through the
  * pocket's items in the game's order, skipping unused ids.
  */
-static const char *const sGivePockets[] = {"ITEMS", "POKE BALLS", "TMS & HMS", "BERRIES", "KEY ITEMS"};
+static const char *const sGivePockets[] = {CTR_TEXT_PT("ITEMS", "ITENS"), CTR_TEXT_PT("POKE BALLS", "POKé BOLAS"), CTR_TEXT_PT("TMS & HMS", "MTS E MOS"), CTR_TEXT_PT("BERRIES", "FRUTAS"), CTR_TEXT_PT("KEY ITEMS", "ITENS-CHAVE")};
 static const u8 sGivePocketIds[] = {POCKET_ITEMS, POCKET_POKE_BALLS, POCKET_TM_CASE, POCKET_BERRY_POUCH,
                                     POCKET_KEY_ITEMS};
 static const char *const sGiveCounts[] = {"1", "5", "10", "50", "99"};
@@ -158,9 +159,9 @@ static void GiveItemsNow(void)
         PlaySE(SE_FAILURE);
 }
 
-static const char *const sGiveText[] = {"TAP TO GIVE"};
-static const char *const sGiveOpenText[] = {"TAP TO OPEN"};
-static const char *const sGiveBackText[] = {"BACK TO CHEATS"};
+static const char *const sGiveText[] = {CTR_TEXT_PT("TAP TO GIVE", "TOQUE P/ DAR")};
+static const char *const sGiveOpenText[] = {CTR_TEXT_PT("TAP TO OPEN", "TOQUE P/ ABRIR")};
+static const char *const sGiveBackText[] = {CTR_TEXT_PT("BACK TO CHEATS", "VOLTAR")};
 
 /* The cells have a screen of their own, opened from the first. */
 static void GiveOpen(void)
@@ -191,30 +192,30 @@ static const u8 *SpeedText(void)
 
 const CtrExtra gCtrExtras[] =
 {
-    {CTR_EXTRAS_ENHANCEMENTS, "GAME SPEED", "speed", 0, 0, NULL, NULL, SpeedStep, SpeedText},
-    {CTR_EXTRAS_ENHANCEMENTS, "EXP FOR CATCHING", "exp_catch", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
-    {CTR_EXTRAS_ENHANCEMENTS, "PARTY EXP SHARE", "exp_share", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
-    {CTR_EXTRAS_ENHANCEMENTS, "TRADE EVO AT LV 40", "trade_evo", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
-    {CTR_EXTRAS_ENHANCEMENTS, "HMS WITHOUT MOVE", "field_hms", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
-    {CTR_EXTRAS_ENHANCEMENTS, "REUSABLE TMS", "reusable_tms", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
-    {CTR_EXTRAS_ENHANCEMENTS, "TRAINER TEAMS", "trainer_teams", 2, 1, sTrainerTeams, NULL, NULL, NULL},
-    {CTR_EXTRAS_ENHANCEMENTS, "MOVE SPLIT", "move_split", 2, 1, sMoveSplit, NULL, NULL, NULL},
-    {CTR_EXTRAS_ENHANCEMENTS, "VISIBLE WILD", "visible_wild", 4, 0, sVisibleWild, NULL, NULL, NULL},
-    {CTR_EXTRAS_CHEATS, "WILD ENCOUNTERS", "encounter_rate", 5, 0, sEncounterRate, NULL, NULL, NULL},
-    {CTR_EXTRAS_CHEATS, "SHINY ODDS", "shiny_odds", 6, 0, sShinyOdds, NULL, NULL, NULL},
-    {CTR_EXTRAS_CHEATS, "ALWAYS CATCH", "always_catch", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
-    {CTR_EXTRAS_CHEATS, "INSTANT VICTORY", "instant_victory", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
-    {CTR_EXTRAS_CHEATS, "INFINITE MONEY", "infinite_money", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
-    {CTR_EXTRAS_CHEATS, "KANTO DEX FULL", "dex_kanto", 0, 0, sDexDone, CompleteKantoDex, NULL, NULL},
-    {CTR_EXTRAS_CHEATS, "NATIONAL DEX ON", "dex_national_on", 0, 0, sDexDone, UnlockNationalDex, NULL, NULL},
-    {CTR_EXTRAS_CHEATS, "NATIONAL DEX FULL", "dex_national", 0, 0, sDexDone, CompleteNationalDex, NULL, NULL},
-    {CTR_EXTRAS_CHEATS, "MEGA EVOLUTION KIT", "mega_kit", 0, 0, sMegaKitText, GiveMegaKit, NULL, NULL},
-    {CTR_EXTRAS_CHEATS, "GIVE ITEMS", "give_open", 0, 0, sGiveOpenText, GiveOpen, NULL, NULL},
-    {CTR_EXTRAS_SCREEN(CTR_EXTRAS_CHEATS, 1), "GIVE ITEMS", "give_back", 0, 0, sGiveBackText, GiveBack, NULL, NULL},
-    {CTR_EXTRAS_SCREEN(CTR_EXTRAS_CHEATS, 1), "POCKET", "give_pocket", 5, 0, sGivePockets, NULL, NULL, NULL},
-    {CTR_EXTRAS_SCREEN(CTR_EXTRAS_CHEATS, 1), "ITEM", "give_item", 0, 0, NULL, NULL, GiveItemStep, GiveItemText},
-    {CTR_EXTRAS_SCREEN(CTR_EXTRAS_CHEATS, 1), "HOW MANY", "give_count", 5, 0, sGiveCounts, NULL, NULL, NULL},
-    {CTR_EXTRAS_SCREEN(CTR_EXTRAS_CHEATS, 1), "GIVE", "give_now", 0, 0, sGiveText, GiveItemsNow, NULL, NULL},
+    {CTR_EXTRAS_ENHANCEMENTS, CTR_TEXT_PT("GAME SPEED", "VELOC. DO JOGO"), "speed", 0, 0, NULL, NULL, SpeedStep, SpeedText},
+    {CTR_EXTRAS_ENHANCEMENTS, CTR_TEXT_PT("EXP FOR CATCHING", "EXP. POR CAPTURA"), "exp_catch", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
+    {CTR_EXTRAS_ENHANCEMENTS, CTR_TEXT_PT("PARTY EXP SHARE", "EXP. PARA EQUIPE"), "exp_share", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
+    {CTR_EXTRAS_ENHANCEMENTS, CTR_TEXT_PT("TRADE EVO AT LV 40", "EVO. TROCA NV. 40"), "trade_evo", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
+    {CTR_EXTRAS_ENHANCEMENTS, CTR_TEXT_PT("HMS WITHOUT MOVE", "MOS SEM GOLPE"), "field_hms", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
+    {CTR_EXTRAS_ENHANCEMENTS, CTR_TEXT_PT("REUSABLE TMS", "MTS INFINITAS"), "reusable_tms", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
+    {CTR_EXTRAS_ENHANCEMENTS, CTR_TEXT_PT("TRAINER TEAMS", "EQUIPES TREIN."), "trainer_teams", 2, 1, sTrainerTeams, NULL, NULL, NULL},
+    {CTR_EXTRAS_ENHANCEMENTS, CTR_TEXT_PT("MOVE SPLIT", "DIVISÃO FÍS./ESP."), "move_split", 2, 1, sMoveSplit, NULL, NULL, NULL},
+    {CTR_EXTRAS_ENHANCEMENTS, CTR_TEXT_PT("VISIBLE WILD", "SELVAGEM VISÍVEL"), "visible_wild", 4, 0, sVisibleWild, NULL, NULL, NULL},
+    {CTR_EXTRAS_CHEATS, CTR_TEXT_PT("WILD ENCOUNTERS", "ENCONTROS SELV."), "encounter_rate", 5, 0, sEncounterRate, NULL, NULL, NULL},
+    {CTR_EXTRAS_CHEATS, CTR_TEXT_PT("SHINY ODDS", "CHANCE SHINY"), "shiny_odds", 6, 0, sShinyOdds, NULL, NULL, NULL},
+    {CTR_EXTRAS_CHEATS, CTR_TEXT_PT("ALWAYS CATCH", "CAPTURA GARANTIDA"), "always_catch", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
+    {CTR_EXTRAS_CHEATS, CTR_TEXT_PT("INSTANT VICTORY", "VITÓRIA IMEDIATA"), "instant_victory", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
+    {CTR_EXTRAS_CHEATS, CTR_TEXT_PT("INFINITE MONEY", "DINHEIRO INFINITO"), "infinite_money", 2, 0, gCtrExtrasOffOn, NULL, NULL, NULL},
+    {CTR_EXTRAS_CHEATS, CTR_TEXT_PT("KANTO DEX FULL", "DEX KANTO COMPL."), "dex_kanto", 0, 0, sDexDone, CompleteKantoDex, NULL, NULL},
+    {CTR_EXTRAS_CHEATS, CTR_TEXT_PT("NATIONAL DEX ON", "ATIVAR DEX NAC."), "dex_national_on", 0, 0, sDexDone, UnlockNationalDex, NULL, NULL},
+    {CTR_EXTRAS_CHEATS, CTR_TEXT_PT("NATIONAL DEX FULL", "DEX NAC. COMPLETA"), "dex_national", 0, 0, sDexDone, CompleteNationalDex, NULL, NULL},
+    {CTR_EXTRAS_CHEATS, CTR_TEXT_PT("MEGA EVOLUTION KIT", "KIT MEGAEVOLUÇÃO"), "mega_kit", 0, 0, sMegaKitText, GiveMegaKit, NULL, NULL},
+    {CTR_EXTRAS_CHEATS, CTR_TEXT_PT("GIVE ITEMS", "DAR ITENS"), "give_open", 0, 0, sGiveOpenText, GiveOpen, NULL, NULL},
+    {CTR_EXTRAS_SCREEN(CTR_EXTRAS_CHEATS, 1), CTR_TEXT_PT("GIVE ITEMS", "DAR ITENS"), "give_back", 0, 0, sGiveBackText, GiveBack, NULL, NULL},
+    {CTR_EXTRAS_SCREEN(CTR_EXTRAS_CHEATS, 1), CTR_TEXT_PT("POCKET", "BOLSO"), "give_pocket", 5, 0, sGivePockets, NULL, NULL, NULL},
+    {CTR_EXTRAS_SCREEN(CTR_EXTRAS_CHEATS, 1), CTR_TEXT_PT("ITEM", "ITEM"), "give_item", 0, 0, NULL, NULL, GiveItemStep, GiveItemText},
+    {CTR_EXTRAS_SCREEN(CTR_EXTRAS_CHEATS, 1), CTR_TEXT_PT("HOW MANY", "QUANTIDADE"), "give_count", 5, 0, sGiveCounts, NULL, NULL, NULL},
+    {CTR_EXTRAS_SCREEN(CTR_EXTRAS_CHEATS, 1), CTR_TEXT_PT("GIVE", "DAR"), "give_now", 0, 0, sGiveText, GiveItemsNow, NULL, NULL},
     {0},
 };
 
