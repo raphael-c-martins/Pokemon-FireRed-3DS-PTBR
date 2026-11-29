@@ -1,0 +1,11 @@
+[gText_QuestLog_Home] 7731962fb1 width=72
+CASA
+
+[gText_QuestLog_SafariZone] 67ef112027 width=120
+ZONA DE SAFÁRI
+
+[gText_QuestLog_VictoryRoad] 9144369a52 width=120
+ESTR. DA VITÓRIA
+
+[gText_QuestLog_PokemonLeague] 1a11998b67 width=126
+LIGA POKéMON

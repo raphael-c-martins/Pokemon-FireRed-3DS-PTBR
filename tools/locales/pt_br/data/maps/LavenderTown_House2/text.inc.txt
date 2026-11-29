@@ -1,0 +1,17 @@
+[LavenderTown_House2_Text_CritiqueWhichMonsNickname] 8913da8a84
+O apelido de qual POKéMON\neu devo avaliar?$
+
+[LavenderTown_House2_Text_WhatShallNewNicknameBe] 77ece967e3
+Ah, ótimo. Então, qual vai ser\no novo apelido?$
+
+[LavenderTown_House2_Text_FromNowOnShallBeKnownAsName] 1ce819e3d3
+Pronto! A partir de agora, este\nPOKéMON se chamará {STR_VAR_1}!\pÉ um nome melhor que o de antes!\nQue sorte a sua!$
+
+[LavenderTown_House2_Text_ISeeComeVisitAgain] ca7845aa7e
+Entendo.\nVolte sempre.$
+
+[LavenderTown_House2_Text_FromNowOnShallBeKnownAsSameName] e7c448526e
+Pronto! A partir de agora, este\nPOKéMON se chamará {STR_VAR_1}!\pParece igual ao de antes, mas é\nmuito, muito superior!\pQue sorte a sua!$
+
+[LavenderTown_House2_Text_ThatIsMerelyAnEgg] ec500d8c92
+Calma, calma.\nIsso é só um OVO!$

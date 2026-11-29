@@ -1,0 +1,83 @@
+[sEasyChatWord_Appeal] e1a476f66b width=72
+APELO
+
+[sEasyChatWord_Events] c5f548a22c width=72
+EVENTOS
+
+[sEasyChatWord_StayAtHome] 367bcc5123 width=72
+CASEIRO
+
+[sEasyChatWord_Berry] 72a331bd69 width=72
+FRUTA
+
+[sEasyChatWord_Contest] 22f1dfb18d width=72
+CONCURSO
+
+[sEasyChatWord_Mc] dc8d73b230 width=72
+APRESENTADOR
+
+[sEasyChatWord_Judge] 30bd2e4161 width=72
+JUIZ
+
+[sEasyChatWord_Super] 5004e32432 width=72
+SUPER
+
+[sEasyChatWord_Stage] c846023e98 width=72
+PALCO
+
+[sEasyChatWord_HallOfFame] 32065dbe94 width=72
+HALL DA FAMA
+
+[sEasyChatWord_Evolution] 18df2d0756 width=72
+EVOLUÇÃO
+
+[sEasyChatWord_Hyper] 98cfefccd4 width=72
+HIPER
+
+[sEasyChatWord_BattleTower] fbd1b89e76 width=72
+TORRE BAT.
+
+[sEasyChatWord_Leaders] f6613813bf width=72
+LÍDERES
+
+[sEasyChatWord_BattleRoom] f6bb67e66c width=72
+SALA BAT.
+
+[sEasyChatWord_Hidden] 1ba3456507 width=72
+ESCONDIDO
+
+[sEasyChatWord_SecretBase] ff13338a1b width=72
+BASE SECRETA
+
+[sEasyChatWord_Blend] 3894252161 width=72
+MISTURA
+
+[sEasyChatWord_POKEBLOCK] 8403feb786 width=72
+{POKEBLOCK}
+
+[sEasyChatWord_Master] 74ffc874ad
+MESTRE
+
+[sEasyChatWord_Rank] 9cc2229409 width=72
+NÍVEL
+
+[sEasyChatWord_Ribbon] 90ded0833b width=72
+FITA
+
+[sEasyChatWord_Crush] 63fcbf90e2 width=72
+TRITURAR
+
+[sEasyChatWord_Direct] 622a656538 width=72
+DIRETO
+
+[sEasyChatWord_Tower] 12af5dbb57 width=72
+TORRE
+
+[sEasyChatWord_Union] 363cb5cb9b width=72
+UNIÃO
+
+[sEasyChatWord_Room] b163faddbb width=72
+SALA
+
+[sEasyChatWord_Wireless] b611477f8e width=72
+SEM FIO

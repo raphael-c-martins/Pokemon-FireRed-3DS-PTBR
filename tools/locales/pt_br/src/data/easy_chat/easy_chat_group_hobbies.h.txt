@@ -1,0 +1,161 @@
+[sEasyChatWord_Idol] 009285ed4f width=72
+ÍDOLO
+
+[sEasyChatWord_Anime] 80b75c1aab width=72
+ANIME
+
+[sEasyChatWord_Song] b29ff6abcf width=72
+CANÇÃO
+
+[sEasyChatWord_Movie] 83d1753db5 width=72
+FILME
+
+[sEasyChatWord_Sweets] d62b88673e width=72
+DOCES
+
+[sEasyChatWord_Chat] 26bc51b8c2 width=72
+PAPO
+
+[sEasyChatWord_ChildsPlay] 73269e8c39 width=72
+BRINCADEIRA
+
+[sEasyChatWord_Toys] e3dd5e4c84 width=72
+BRINQUEDOS
+
+[sEasyChatWord_Music] bf3af1f80f width=72
+MÚSICA
+
+[sEasyChatWord_Cards] 2cb47ee37c width=72
+CARTAS
+
+[sEasyChatWord_Shopping] 3bf6960da0 width=72
+COMPRAS
+
+[sEasyChatWord_Camera] 7d20393155 width=72
+CÂMERA
+
+[sEasyChatWord_Viewing] 0aa82bd790 width=72
+ASSISTIR
+
+[sEasyChatWord_Spectator] 589d489cd6 width=72
+ESPECTADOR
+
+[sEasyChatWord_Gourmet] d98a025796 width=72
+GOURMET
+
+[sEasyChatWord_Game] 5787309be0 width=72
+JOGO
+
+[sEasyChatWord_Rpg] be38e4ffb7 width=72
+RPG
+
+[sEasyChatWord_Collection] 30109b0a1d width=72
+COLEÇÃO
+
+[sEasyChatWord_Complete] 2c85a73cd1 width=72
+COMPLETO
+
+[sEasyChatWord_Magazine] bc3948d57f width=72
+REVISTA
+
+[sEasyChatWord_Walk] abe59e364f width=72
+PASSEIO
+
+[sEasyChatWord_Bike] a3a29b90d8 width=72
+BICICLETA
+
+[sEasyChatWord_Hobby] a28961bbf7 width=72
+HOBBY
+
+[sEasyChatWord_Sports] 3beef3c74f width=72
+ESPORTES
+
+[sEasyChatWord_Software] fea459b94c width=72
+PROGRAMA
+
+[sEasyChatWord_Songs] 0307dd09fb width=72
+CANÇÕES
+
+[sEasyChatWord_Diet] a3d0ddc1db width=72
+DIETA
+
+[sEasyChatWord_Treasure] a77ab52e6f width=72
+TESOURO
+
+[sEasyChatWord_Travel] dd99db139f width=72
+VIAGEM
+
+[sEasyChatWord_Dance] 15838af745 width=72
+DANÇA
+
+[sEasyChatWord_Channel] f1947067fc width=72
+CANAL
+
+[sEasyChatWord_Making] 3a6e6d9795 width=72
+CRIAR
+
+[sEasyChatWord_Fishing] 51989c2081 width=72
+PESCARIA
+
+[sEasyChatWord_Date] 8c76abdec4 width=72
+ENCONTRO
+
+[sEasyChatWord_Design] 8d2fccfa70 width=72
+DESIGN
+
+[sEasyChatWord_Locomotive] 9100af3bb5 width=72
+LOCOMOTIVA
+
+[sEasyChatWord_PlushDoll] 10150939a1 width=72
+PELÚCIA
+
+[sEasyChatWord_Pc] 36f780fdbd width=72
+PC
+
+[sEasyChatWord_Flowers] a95303dff4 width=72
+FLORES
+
+[sEasyChatWord_Hero] 55d54c6783 width=72
+HERÓI
+
+[sEasyChatWord_Nap] fca8c44fb6 width=72
+SONECA
+
+[sEasyChatWord_Heroine] 1727d7eafb width=72
+HEROÍNA
+
+[sEasyChatWord_Fashion] 210e079c15 width=72
+MODA
+
+[sEasyChatWord_Adventure] 6d39913fd3 width=72
+AVENTURA
+
+[sEasyChatWord_Board] 3e91add48a width=72
+TABULEIRO
+
+[sEasyChatWord_Ball] 9f27bdbf8c width=72
+BOLA
+
+[sEasyChatWord_Book] b47d3753e8 width=72
+LIVRO
+
+[sEasyChatWord_Festival] 1873a9a959 width=72
+FESTIVAL
+
+[sEasyChatWord_Comics] 417845e765 width=72
+GIBIS
+
+[sEasyChatWord_Holiday] c25a2e049c width=72
+FERIADO
+
+[sEasyChatWord_Plans] ef82938a8b width=72
+PLANOS
+
+[sEasyChatWord_Trendy] bb2d30788e width=72
+NA MODA
+
+[sEasyChatWord_Vacation] 2e12d10e1e width=72
+FÉRIAS
+
+[sEasyChatWord_Look] de42400c95 width=72
+VISUAL

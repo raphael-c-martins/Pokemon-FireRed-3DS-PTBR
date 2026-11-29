@@ -1,0 +1,89 @@
+[Text_Bookshelf] 3b6f056aa7
+Está lotada de livros sobre\nPOKéMON.$
+
+[Text_NothingButPokemonBooks] 5d762f29d8
+Só há livros de POKéMON\nenfileirados na estante.$
+
+[Text_ATownMap] f081f96bcd
+Um MAPA DA CIDADE.$
+
+[Text_PokeMartShelf] 3a591d8b14
+Uau!\nUm monte de coisas POKéMON!$
+
+[Text_DishesPlatesNeatlyLinedUp] 4ed32705d1
+Pratos e travessas estão bem\norganizados.$
+
+[Text_Kitchen] f44b6c6f00
+Que cheiro delicioso!\nAlguém esteve cozinhando aqui.$
+
+[Text_Dresser] 9b5332ab35
+É uma cômoda muito bem feita.\nCabe bastante coisa aqui.$
+
+[Text_Snacks] d2805f6309
+Há uma pilha de lanches aqui.$
+
+[Text_PokemartSign] 346516c1db
+Tudo o que você precisa em itens!\nPOKéMON MART$
+
+[Text_PokecenterSign] f03ac6b6b4
+Cure seus POKéMON!\nCENTRO POKéMON$
+
+[Text_Indigo_UltimateGoal] f39c59cd53
+PLANALTO ÍNDIGO\pO objetivo máximo dos TREINADORES!\nSEDE DA LIGA POKéMON$
+
+[Text_Indigo_HighestAuthority] 76fb691440
+PLANALTO ÍNDIGO\pA maior autoridade POKéMON!\nSEDE DA LIGA POKéMON$
+
+[Text_Food] 119110489b
+Deve estar cheio de todo tipo\nde comidas deliciosas.$
+
+[Text_Blueprints] f629d4aeb2
+É algum tipo de planta.\nEstá cheia de diagramas e textos.$
+
+[Text_Painting] 858062dc14
+É um belo quadro de um POKéMON.\nParece estar se sentindo bem.$
+
+[Text_PowerPlantMachine] 35169c5a5d
+O que será esta máquina?\nMelhor não mexer nela!$
+
+[Text_Telephone] 227e564ce5
+É um telefone.\nMelhor não usar.$
+
+[Text_Computer] 008fdc7f27
+São só palavras e números\ncomplicados que não fazem sentido…$
+
+[Text_AdvertisingPoster] 4a60b7c56a
+É um pôster publicitário sobre\ntodo tipo de produtos.$
+
+[Text_TastyFood] 925a7babec
+Ah, que cheirinho gostoso!\nDá até para ouvir o estômago roncar!$
+
+[Text_TrashBin] a22b8f3804
+Aqui dentro…\n……\pNão há nada aqui!$
+
+[Text_Cup] 26c5bf1abe
+É uma xícara com a marca de um\nPOKéMON.$
+
+[Text_PolishedWindow] ee70800e4c
+A janela está muito bem limpa.$
+
+[Text_BeautifulSkyWindow] 0d7198da15
+Lá fora pela janela…\pO céu está incrivelmente\nlindo.$
+
+[Text_BlinkingLights] 8996459016
+Luzes de várias cores ficam\npiscando sem parar.$
+
+[Text_NeatlyLinedUpTools] 836eb3d67a
+Todo tipo de ferramentas está\nbem alinhado.$
+
+[Text_ImpressiveMachine] a8c9cf4e1b
+É algum tipo de máquina.\nCom certeza é impressionante.$
+
+[Text_VideoGame] a184137f35
+É o videogame mais recente!\nParece bem divertido!$
+
+[Text_Burglary] 3db8c6b93f
+Há sinais evidentes de roubo\npor aqui…$
+
+[Text_PlayerFacingTVScreen] 3c4482e16b
+Há um POKéMON na TV!\nParece que está se divertindo.$

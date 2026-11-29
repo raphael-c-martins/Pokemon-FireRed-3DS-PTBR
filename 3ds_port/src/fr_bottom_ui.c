@@ -2639,22 +2639,26 @@ static void DrawSummaryMoves(const PageView *v)
         u8 c = s->moveCursor;
 
         TextWrapped(FONT_SMALL, gMoveDescriptionPointers[s->moveIds[c] - 1], 14, 165, 196, 12, C_WHITE, C_SLATE);
-        Text(FONT_SMALL, Ascii("POWER"), 214, 167, C_YELLOW, C_SLATE, TRUE);
+        Text(FONT_SMALL, Ascii(CTR_TEXT_PT("POWER", "PODER")), 214, 167, C_YELLOW, C_SLATE, TRUE);
         TextRight(FONT_SMALL, s->movePower[c], 306, 167, C_WHITE, C_SLATE);
-        Text(FONT_SMALL, Ascii("ACCURACY"), 214, 182, C_YELLOW, C_SLATE, TRUE);
+        Text(FONT_SMALL, Ascii(CTR_TEXT_PT("ACCURACY", "PRECISÃO")), 214, 182, C_YELLOW, C_SLATE, TRUE);
         TextRight(FONT_SMALL, s->moveAccuracy[c], 306, 182, C_WHITE, C_SLATE);
     }
     else
-        Text(FONT_SMALL, Ascii("Tap a move for more."), 14, 175, C_WHITE, C_SLATE, TRUE);
+        Text(FONT_SMALL, Ascii(CTR_TEXT_PT("Tap a move for more.", "Toque em um golpe para detalhes.")), 14, 175, C_WHITE, C_SLATE, TRUE);
 }
 
 static void DrawSummaryBase(const PageView *v)
 {
-    static const char *const tabs[3] = { "INFO", "SKILLS", "MOVES" };
+    static const char *const tabs[3] = {
+        CTR_TEXT_PT("INFO", "INFO"),
+        CTR_TEXT_PT("SKILLS", "ATRIB."),
+        CTR_TEXT_PT("MOVES", "GOLPES"),
+    };
     const struct PortSummaryView *s = &v->sum;
     int page = s->page > PSS_PAGE_MOVES ? PSS_PAGE_MOVES : s->page, cardH = page == PSS_PAGE_INFO ? 100 : 116;
 
-    Header(Ascii("SUMMARY"));
+    Header(Ascii(CTR_TEXT_PT("SUMMARY", "RESUMO")));
     FillRect(0, HEADER_H, W, FOOTER_Y - HEADER_H, C_PAGE);
     RoundBox(LIST_X, SUM_CARD_Y, LIST_W, cardH, 5, C_CARD, C_LINE);
     TabsOverCard(tabs, s->isEgg ? 1 : 3, page, v->pressed >= PAGE_HIT_POCKET && v->pressed < PAGE_HIT_POCKET + 3 ? v->pressed - PAGE_HIT_POCKET : -1);

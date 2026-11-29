@@ -1,0 +1,74 @@
+[sEasyChatWord_IChooseYou] da9d88d42f width=72
+TE ESCOLHO
+
+[sEasyChatWord_Gotcha] fb939d7dad width=72
+PEGUEI
+
+[sEasyChatWord_Trade] 91e044d0ff width=72
+TROCA
+
+[sEasyChatWord_Sapphire] addbc6ca2a width=72
+SAFIRA
+
+[sEasyChatWord_Evolve] 335cf572d6 width=72
+EVOLUIR
+
+[sEasyChatWord_Encyclopedia] ae4c08382a width=72
+ENCICLOPÉDIA
+
+[sEasyChatWord_Nature] b2f6d8e9d5 width=72
+NATUREZA
+
+[sEasyChatWord_Center] c7eb0f35af width=72
+CENTRO
+
+[sEasyChatWord_Egg] 715a2d4c2e width=72
+OVO
+
+[sEasyChatWord_Link] c1bbd9d8f7 width=72
+CONEXÃO
+
+[sEasyChatWord_Trainer] 6df205ccba width=72
+TREINADOR
+
+[sEasyChatWord_Version] b33892fbdd width=72
+VERSÃO
+
+[sEasyChatWord_Pokenav] 099ac0c66b width=72
+POKéNAV
+
+[sEasyChatWord_Pokemon] 79892c9525 width=72
+POKéMON
+
+[sEasyChatWord_Get] f030bbbd32 width=72
+PEGAR
+
+[sEasyChatWord_Pokedex] f1c591588f width=72
+POKéDEX
+
+[sEasyChatWord_Ruby] a09b4dd641 width=72
+RUBI
+
+[sEasyChatWord_Level] f481cc60f1 width=72
+NÍVEL
+
+[sEasyChatWord_Red] bb4e68e797 width=72
+VERMELHO
+
+[sEasyChatWord_Green] 5becf070a5 width=72
+VERDE
+
+[sEasyChatWord_Bag] 332c000cf7 width=72
+BOLSA
+
+[sEasyChatWord_Flame] 80e80e6263 width=72
+CHAMA
+
+[sEasyChatWord_Gold] 81ff70acd7 width=72
+OURO
+
+[sEasyChatWord_Leaf] 78a833a943 width=72
+FOLHA
+
+[sEasyChatWord_Silver] 462e8399a4 width=72
+PRATA

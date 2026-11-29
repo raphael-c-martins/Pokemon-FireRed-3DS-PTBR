@@ -1,0 +1,179 @@
+[sEasyChatWord_Listen] 9c6023564f width=72
+ESCUTA
+
+[sEasyChatWord_NotVery] 6a87582b5d width=72
+NÃO MUITO
+
+[sEasyChatWord_Mean] 340f67415a width=72
+QUERER DIZER
+
+[sEasyChatWord_Lie] bcd0fe1c87 width=72
+MENTIRA
+
+[sEasyChatWord_Lay] 55f45c5348 width=72
+DEITAR
+
+[sEasyChatWord_Recommend] 16bb3355eb width=72
+RECOMENDO
+
+[sEasyChatWord_Nitwit] 56867b129c width=72
+BOBÃO
+
+[sEasyChatWord_Quite] 3638ee08b4 width=72
+BASTANTE
+
+[sEasyChatWord_From] 8e7f00cffd width=72
+DE
+
+[sEasyChatWord_Feeling] aff9ce4f73 width=72
+SENTIMENTO
+
+[sEasyChatWord_But] 8457600636 width=72
+MAS
+
+[sEasyChatWord_However] 29ba2d97b4 width=72
+PORÉM
+
+[sEasyChatWord_Case] 55c417bda0 width=72
+CASO
+
+[sEasyChatWord_The] 7164935b03 width=72
+O
+
+[sEasyChatWord_Miss] c3a5a328e1
+MOÇA
+
+[sEasyChatWord_How] ceec1eb27d width=72
+COMO
+
+[sEasyChatWord_Hit] 395ed46c43 width=72
+ACERTO
+
+[sEasyChatWord_Enough] bfd86c4cbd width=72
+CHEGA
+
+[sEasyChatWord_ALot] f23d5a3409 width=72
+MUITO
+
+[sEasyChatWord_ALittle] 35eae64672 width=72
+UM POUCO
+
+[sEasyChatWord_Absolutely] cff12bbb0b width=72
+COM CERTEZA
+
+[sEasyChatWord_And] c2f934cb8c width=72
+E
+
+[sEasyChatWord_Only] b144599df5 width=72
+SÓ
+
+[sEasyChatWord_Around] 15259cd370 width=72
+POR AÍ
+
+[sEasyChatWord_Probably] 0cfb2abcfb width=72
+PROVÁVEL
+
+[sEasyChatWord_If] 7be63e2881 width=72
+SE
+
+[sEasyChatWord_Very] c1ad58ada2 width=72
+BEM
+
+[sEasyChatWord_ATinyBit] 5648e68f74 width=72
+UM POUQUINHO
+
+[sEasyChatWord_Wild] dbee673b17 width=72
+SELVAGEM
+
+[sEasyChatWord_Thats] 486a5e0028 width=72
+ISSO É
+
+[sEasyChatWord_Just] 6a27ab22cf width=72
+APENAS
+
+[sEasyChatWord_EvenSo] 68bca771b8 width=72
+MESMO ASSIM,
+
+[sEasyChatWord_MustBe] b55fc0c200 width=72
+DEVE SER
+
+[sEasyChatWord_Naturally] ca959887cc width=72
+NATURALMENTE
+
+[sEasyChatWord_ForNow] 1f870bb4fb width=72
+POR ORA,
+
+[sEasyChatWord_Understood] 8f03c74733 width=72
+ENTENDIDO
+
+[sEasyChatWord_Joking] d5f2991992 width=72
+BRINCADEIRA
+
+[sEasyChatWord_Ready] fc554d02b8 width=72
+PRONTO
+
+[sEasyChatWord_Something] 0c8c841f7d width=72
+ALGO
+
+[sEasyChatWord_Somehow] 1c8b5cbaf4 width=72
+DE UM JEITO
+
+[sEasyChatWord_Although] 8b4c3d8917 width=72
+EMBORA
+
+[sEasyChatWord_Also] 85325d7bbf width=72
+TAMBÉM
+
+[sEasyChatWord_Perfect] e77da5ea9d width=72
+PERFEITO
+
+[sEasyChatWord_AsMuchAs] d42ea5f034 width=72
+TANTO QUANTO
+
+[sEasyChatWord_Really] 9227274777 width=72
+É SÉRIO
+
+[sEasyChatWord_Truly] b1c2cf1cb4 width=72
+DE VERDADE
+
+[sEasyChatWord_Seriously] 26f227ceb8 width=72
+SERIAMENTE
+
+[sEasyChatWord_Totally] d211bfeb3f width=72
+TOTALMENTE
+
+[sEasyChatWord_Until] 79b599773c width=72
+ATÉ
+
+[sEasyChatWord_AsIf] f0175a2472 width=72
+COMO SE
+
+[sEasyChatWord_Mood] e91ffe548d width=72
+HUMOR
+
+[sEasyChatWord_Rather] 307a15b453 width=72
+MELHOR
+
+[sEasyChatWord_Awfully] 352330b816 width=72
+MUITÍSSIMO
+
+[sEasyChatWord_Mode] 5a5019b690 width=72
+MODO
+
+[sEasyChatWord_More] 2c624e5265 width=72
+MAIS
+
+[sEasyChatWord_TooLate] 09364f556d width=72
+TARDE DEMAIS
+
+[sEasyChatWord_Finally] 94834a39a7 width=72
+FINALMENTE
+
+[sEasyChatWord_Any] 113a97cdab width=72
+QUALQUER
+
+[sEasyChatWord_Instead] aeb597e62b width=72
+EM VEZ DISSO
+
+[sEasyChatWord_Fantastic] bbe6565a2e width=72
+FANTÁSTICO

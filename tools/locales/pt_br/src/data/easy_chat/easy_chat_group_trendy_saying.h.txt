@@ -1,0 +1,95 @@
+[sEasyChatWord_YesSirExcl] 22f6a2cbed width=72
+SIM, SENHOR!
+
+[sEasyChatWord_AvantGarde] 8942918b70 width=72
+VANGUARDA
+
+[sEasyChatWord_Couple] 2fe454c602 width=72
+CASAL
+
+[sEasyChatWord_MuchObliged] edf7ed80c8 width=72
+MUITO GRATO
+
+[sEasyChatWord_YeehawExcl] 504c0d52a4 width=72
+IIIHAAA!
+
+[sEasyChatWord_Mega] bb17fdb81a width=72
+MEGA
+
+[sEasyChatWord_1HitKOExcl] 63d27c3661 width=72
+KO DIRETO!
+
+[sEasyChatWord_Destiny] 4160c3ce1f width=72
+DESTINO
+
+[sEasyChatWord_Cancel] 1507c40f04 width=72
+CANCELAR
+
+[sEasyChatWord_New] 66aabd91fc width=72
+NOVO
+
+[sEasyChatWord_Flatten] 010ccc372f width=72
+ACHATAR
+
+[sEasyChatWord_Kidding] a6d1569418 width=72
+BRINCADEIRA!
+
+[sEasyChatWord_Loser] 7f133b2b30 width=72
+PERDEDOR
+
+[sEasyChatWord_Losing] f710add0b0 width=72
+PERDENDO
+
+[sEasyChatWord_Happening] 7bb3467e2f width=72
+ROLANDO
+
+[sEasyChatWord_HipAnd] e2c57aece5 width=72
+MANEIRO E
+
+[sEasyChatWord_Shake] 86ade94243 width=72
+AGITAR
+
+[sEasyChatWord_Shady] 1b2231bdce width=72
+SUSPEITO
+
+[sEasyChatWord_Upbeat] d70b85b9fa width=72
+ANIMADO
+
+[sEasyChatWord_Modern] 0fcf4bf29f width=72
+MODERNO
+
+[sEasyChatWord_SmellYa] b1066a0d26 width=72
+FUI!
+
+[sEasyChatWord_Bang] 0a210d7056 width=72
+BUM
+
+[sEasyChatWord_Knockout] c9a7b65527 width=72
+NOCAUTE
+
+[sEasyChatWord_Hassle] 960e48c1bf width=72
+ENCRENCA
+
+[sEasyChatWord_Winner] ad6c671488 width=72
+VENCEDOR
+
+[sEasyChatWord_Fever] 55c5d7774e width=72
+FEBRE
+
+[sEasyChatWord_Wannabe] e456b27cfb width=72
+METIDO
+
+[sEasyChatWord_Baby] 76e7400910 width=72
+BEBÊ
+
+[sEasyChatWord_Heart] 454854292b width=72
+CORAÇÃO
+
+[sEasyChatWord_Old] 5f06208efc width=72
+VELHO
+
+[sEasyChatWord_Young] 05300c0f04 width=72
+JOVEM
+
+[sEasyChatWord_Ugly] 982b0f7f45 width=72
+FEIO

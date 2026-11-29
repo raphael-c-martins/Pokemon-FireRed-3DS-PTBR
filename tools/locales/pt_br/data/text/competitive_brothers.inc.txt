@@ -1,0 +1,23 @@
+[SootopolisCity_Text_PleaseShowMeBigMon] 9325f0dd24
+Eu tenho um grande interesse por\n{STR_VAR_1} gigantes!\pHã? Você tem um {STR_VAR_1}?\nEsp-esp-espera aí…\lMostra ele aqui pra mim!$
+
+[SootopolisCity_Text_GrandMonThanksForShowingMe] 24bc0d1ae4
+Uau! Esse é enorme mesmo!\nQue {STR_VAR_1} impressionante!\pObrigado por mostrar.\nLeve isto como agradecimento!$
+
+[SootopolisCity_Text_ReceivedOneItem] 926c47ad4f
+{PLAYER} recebeu\n{STR_VAR_2}!$
+
+[SootopolisCity_Text_HuhBagIsCrammedFull] 897539603e
+Ué?\nSua BOLSA está lotada!$
+
+[SootopolisCity_Text_IveSeenBiggerMonThanThisOne] f6e6fc734a
+Humm, eu já vi um {STR_VAR_1}\nmaior do que esse…$
+
+[SootopolisCity_Text_QuiteSomethingButNotMon] 5967bdc8c6
+Oh, esse é bem legal… Ei, mas\nisso não é um {STR_VAR_1}!$
+
+[SootopolisCity_Text_TooBadDontHaveBigMon] 5a61b4d1e9
+Não tem um {STR_VAR_1} grande?\nQue pena… Mostre um {STR_VAR_1}\lgrande da próxima vez!$
+
+[SootopolisCity_Text_BiggestMonPlayersXCmColossus] 17159076d6
+O maior {STR_VAR_1} da história!\nO de {STR_VAR_2},\lcom {STR_VAR_3} cm!$

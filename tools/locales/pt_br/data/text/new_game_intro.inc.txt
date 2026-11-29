@@ -1,0 +1,73 @@
+# Guia de Controles, Introdução (Pikachu) e Discurso do Prof. Carvalho (data/text/new_game_intro.inc).
+
+[gOtherText_NewName] eb3d9025fe width=72
+NOVO NOME$
+
+[gControlsGuide_Text_Intro] ad04ced88b
+Os vários botões serão explicados em\nordem de importância.$
+
+[gControlsGuide_Text_DPad] 19337c97cd
+Move o personagem principal.\nTambém serve para escolher vários\nmenus e opções.$
+
+[gControlsGuide_Text_AButton] d2da8629ce
+Usado para confirmar uma escolha,\nexaminar coisas, conversar e\navançar textos.$
+
+[gControlsGuide_Text_BButton] bf71b39773
+Usado para sair, cancelar uma\nescolha ou fechar um modo.$
+
+[gControlsGuide_Text_StartButton] 92b479c080
+Aperte este botão para abrir o\nMENU.$
+
+[gControlsGuide_Text_SelectButton] a4498d66fe
+Usado para trocar itens de lugar e\nusar um item registrado.$
+
+[gControlsGuide_Text_LRButtons] 5113e014e3
+Se precisar de ajuda para jogar ou\nsaber como fazer algo, aperte o\nBotão L ou R.$
+
+[gPikachuIntro_Text_Page1] 0fddf6caa9
+No mundo em que você está prestes\na entrar, viverá uma grande\naventura como protagonista.\n\nConverse com as pessoas e examine\ntudo por onde passar, em cidades,\nrotas ou cavernas. Reúna dicas e\ninformações de toda fonte.$
+
+[gPikachuIntro_Text_Page2] fd2e94d088
+Novos caminhos vão se abrir ao\najudar quem precisa, superar\ndesafios e desvendar mistérios.\n\nÀs vezes, outros vão desafiá-lo e\ncriaturas selvagens atacarão você.\nTenha coragem e siga em frente.$
+
+[gPikachuIntro_Text_Page3] 6ec60c70c3
+Com esta aventura, esperamos que\nvocê conheça todo tipo de pessoa e\nconquiste seu crescimento pessoal.\nEsse é o nosso maior objetivo.\n\nAperte o Botão A e dê início à\nsua aventura!$
+
+[gOakSpeech_Text_AskPlayerGender] efa9d2de8e
+Agora me diga. Você é um garoto?\nOu você é uma garota?$
+
+[gOakSpeech_Text_WelcomeToTheWorld] 0c0bb84fe6
+Olá! Tudo bem?\nÉ um prazer conhecê-lo!\pBem-vindo ao mundo dos POKéMON!\pMeu nome é CARVALHO.\pAs pessoas me chamam com\ncarinho de PROFESSOR POKéMON.\p$
+
+[gOakSpeech_Text_ThisWorld] a8c454cb3b
+Este mundo…$
+
+[gOakSpeech_Text_IsInhabitedFarAndWide] 102384ff9a
+…é habitado em toda parte por\ncriaturas chamadas POKéMON.\p$
+
+[gOakSpeech_Text_IStudyPokemon] 53e25f46b4
+Para alguns, POKéMON são amigos.\nOutros os usam em batalhas.\pQuanto a mim…\pEu estudo POKéMON por profissão.\p$
+
+[gOakSpeech_Text_TellMeALittleAboutYourself] 0d13fae8f1
+Mas primeiro, conte-me um pouco\nsobre você.\p$
+
+[gOakSpeech_Text_YourNameWhatIsIt] 715cdea4f9
+Vamos começar pelo seu nome.\nQual é ele?\p$
+
+[gOakSpeech_Text_SoYourNameIsPlayer] 8285ba0268
+Certo…\nEntão seu nome é {PLAYER}.$
+
+[gOakSpeech_Text_WhatWasHisName] fc67d60617
+Este é o meu neto.\pEle é seu rival desde que vocês\neram bebês.\p…Hum, qual era mesmo o nome dele?$
+
+[gOakSpeech_Text_YourRivalsNameWhatWasIt] 60e8c2e7ff
+O nome do seu rival, qual era\nmesmo?$
+
+[gOakSpeech_Text_ConfirmRivalName] b2d14de163
+…Hum, era {RIVAL}?$
+
+[gOakSpeech_Text_RememberRivalsName] 8fde791a75
+Isso mesmo! Agora eu me lembrei!\nO nome dele é {RIVAL}!\p$
+
+[gOakSpeech_Text_LetsGo] 656b6af249
+{PLAYER}!\pA sua própria lenda POKéMON está\nprestes a começar!\pUm mundo de sonhos e aventuras com\nos POKéMON espera você! Vamos lá!$

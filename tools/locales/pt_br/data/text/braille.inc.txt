@@ -1,0 +1,110 @@
+[Braille_Text_Up] 5e1af1abdf
+CIMA$
+
+[Braille_Text_Down] 60a794394d
+BAIXO$
+
+[Braille_Text_Right] 76db0975ba
+DIREITA$
+
+[Braille_Text_Left] d1435126bf
+ESQUERDA$
+
+[Braille_Text_Cut] d240a79e36
+CORTAR$
+
+[Braille_Text_ABC] 1d96c58621
+ABC$
+
+[Braille_Text_GHI] d06412bc38
+GHI$
+
+[Braille_Text_MNO] 5eb3bbb212
+MNO$
+
+[Braille_Text_TUV] 8043eb0f6b
+TUV$
+
+[Braille_Text_DEF] 2d08bb6e4e
+DEF$
+
+[Braille_Text_JKL] 770754396e
+JKL$
+
+[Braille_Text_PQRS] ea04b8133e
+PQRS$
+
+[Braille_Text_WXYZ] 50dc76826e
+WXYZ$
+
+[Braille_Text_Everything] c040abc32b
+TUDO$
+
+[Braille_Text_HasMeaning1] de8f21dd07
+TEM SENTIDO$
+
+[Braille_Text_Existence] 3d139894ed
+EXISTIR$
+
+[Braille_Text_HasMeaning2] de8f21dd07
+TEM SENTIDO$
+
+[Braille_Text_BeingAlive] 7f32369606
+ESTAR VIVO$
+
+[Braille_Text_HasMeaning3] de8f21dd07
+TEM SENTIDO$
+
+[Braille_Text_HaveDreams] ca342e4333
+TENHA SONHOS$
+
+[Braille_Text_UsePower] d2510b3966
+USE PODER.$
+
+[Braille_Text_LetTheTwo] ab22e37bcd
+DEIXE AS DUAS$
+
+[Braille_Text_Glittering] bd5705dc24
+BRILHANTES$
+
+[Braille_Text_Stones] 528ccebf28
+PEDRAS$
+
+[Braille_Text_OneInRed] 58d83c89e9
+UMA VERMELHA$
+
+[Braille_Text_OneInBlue] 9c6b531a8e
+E UMA AZUL$
+
+[Braille_Text_ConnectThe] 46aa8061fa
+CONECTAREM O$
+
+[Braille_Text_Past] d63c813ae0
+PASSADO.$
+
+[Braille_Text_TwoFriends] 96fb155858
+DOIS AMIGOS$
+
+[Braille_Text_Sharing] 2ac04ad25a
+PARTILHANDO$
+
+[Braille_Text_PowerOpen] b69f863399
+PODER ABREM$
+
+[Braille_Text_AWindowTo] a4173c31dd
+UMA JANELA A$
+
+[Braille_Text_ANewWorld] f037bc0d72
+UM NOVO MUNDO$
+
+[Braille_Text_ThatGlows] 5c67311a1a
+QUE BRILHA.$
+
+[Braille_Text_TheNext] 2828efba5e
+O PROXIMO$
+
+[Braille_Text_WorldWaits] 4ffb2b322d
+MUNDO ESPERA$
+
+[Braille_Text_ForYou] ef729ddcc0
+POR VOCE.$

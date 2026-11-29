@@ -1,0 +1,8 @@
+[Aide_Text_HaventCaughtEnoughMonsForItem] 11f4c4325f
+Vejamos…\nOps! Você capturou só {STR_VAR_3}\ltipos de POKéMON!\pPrecisa de {STR_VAR_1} tipos\nse quiser receber {STR_VAR_2}.$
+
+[Aide_Text_GetEnoughMonsComeBackForItem] 9982856c1e
+…Ah. Entendo.\pQuando tiver {STR_VAR_1} tipos de POKéMON,\nvolte para pegar {STR_VAR_2}.$
+
+[Aide_Text_DontHaveAnyRoomForItem] 8a8bf70607
+Ah! Vejo que você não tem\nespaço para {STR_VAR_2}.$

@@ -129,7 +129,8 @@ def main() -> int:
         if portuguese or previous_locale:
             shutil.rmtree(tree / "3ds_port/build", ignore_errors=True)
             shutil.rmtree(tree / "3ds_port/romfs", ignore_errors=True)
-            (tree / "src/data/region_map/region_map_entries.h").unlink(missing_ok=True)
+            (tree / "src/data/region_map/region_map_entry_strings.h").unlink(missing_ok=True)
+            (tree / "src/data/items.h").unlink(missing_ok=True)
         if args.clean:
             run(["git", "clean", "-q", "-fdx"], cwd=tree)
         # Files a previous patch set created are untracked after the reset;

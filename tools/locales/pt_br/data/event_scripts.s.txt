@@ -1,0 +1,35 @@
+[Text_WouldYouLikeToMixRecords] 3df8110e5f
+Quer misturar registros com\noutros TREINADORES?$
+
+[Text_WeHopeToSeeYouAgain2] 407712edb8
+Esperamos te ver de novo!$
+
+[Text_PleaseComeAgain] 7c3fb31d53
+Volte sempre!$
+
+[Text_BagItemCanBeRegistered] 0d286bda8d
+Dá pra registrar um item da BOLSA\nno SELECT, para usar mais rápido.$
+
+[Text_PlayerBootedUpPC] 65e0936607
+{PLAYER} ligou o PC.$
+
+[Text_WeHopeToSeeYouAgain] 407712edb8
+Esperamos te ver de novo!$
+
+[Text_WirelessClubUndergoingAdjustments] 68708d0cdc
+Sinto muito.\nO CLUBE SEM FIO POKéMON\lestá em manutenção agora.$
+
+[Text_AppearsToBeUndergoingAdjustments] 8d7dea7bd4
+Parece que está\nem manutenção…$
+
+[Text_HandedOverItem] b1004dd743
+{PLAYER} entregou o item\n{STR_VAR_1}.$
+
+[Text_GiveNicknameToThisMon] 87f0d70ff6
+Quer dar um apelido a\neste {STR_VAR_1}?$
+
+[Text_MonFlewAway] 30cf7e7f11
+{STR_VAR_1} foi embora voando!$
+
+[Text_MoveCanOnlyBeLearnedOnce] 6e788539a3
+Este golpe só pode ser ensinado\numa vez. Tudo bem?$

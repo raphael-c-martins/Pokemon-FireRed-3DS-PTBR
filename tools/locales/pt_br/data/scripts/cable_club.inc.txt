@@ -1,0 +1,185 @@
+[CableClub_Text_WelcomeWhichCableClubService] 10ded92965
+Boas-vindas ao CLUBE DO CABO\nPOKéMON.\pQual dos nossos serviços você\nquer usar?$
+
+[CableClub_Text_WhichService] ce7f8638f4
+Qual dos nossos serviços você\nquer usar?$
+
+[CableClub_Text_TradeMonsUsingLinkCable] 94e04c8fa7
+Troque POKéMON com outro jogador\nusando um cabo Game Link do GBA.$
+
+[CableClub_Text_BattleUsingLinkCable] a89c69f446
+Dá pra batalhar com outro TREINADOR\nusando um cabo Game Link do GBA.$
+
+[CableClub_Text_NeedTwoMonsForDoubleBattle] 8a7ef095e5
+Pra BATALHA DUPLA, você precisa\nter pelo menos dois POKéMON.$
+
+[CableClub_Text_NeedTwoMonsToTrade] 47b1df1a54
+Pra trocar, você precisa ter pelo\nmenos dois POKéMON com você.$
+
+[CableClub_Text_CantTradeEnigmaBerry] 417fb59248
+Um POKéMON segurando a FRUTA\n{STR_VAR_1} não pode ser trocado.$
+
+[CableClub_Text_PleaseWaitBCancel] d7862dfbb3
+Aguarde.\n… … Botão B: Cancelar$
+
+[CableClub_Text_WhenAllPlayersReadyAConfirmBCancel] 35d786a6ae
+Quando todos estiverem prontos…\nBotão A: Confirmar\lBotão B: Cancelar$
+
+[CableClub_Text_AwaitingLinkupBCancel] 8276d5b5c1
+Aguardando conexão…\n… … Botão B: Cancelar$
+
+[CableClub_Text_PleaseEnter] 6710d6ec43
+Pode entrar.$
+
+[CableClub_Text_DirectYouToYourRoom] f2cf687248
+Vou te levar até a sua sala agora.$
+
+[CableClub_Text_SomeoneIsNotReadyToLink] b0ac585bd0
+Alguém não está pronto pra conectar.\pVolte depois que todos\nestiverem prontos.$
+
+[CableClub_Text_LinkErrorPleaseReset] d3f2645065
+Desculpe, houve um erro de conexão…\nReinicie e tente de novo.$
+
+[CableClub_Text_PlayersMadeDifferentSelections] f44ebfc996
+Parece que os parceiros de conexão\nescolheram opções diferentes.$
+
+[CableClub_Text_PleaseVisitAgain] dca5d477be
+Volte sempre.$
+
+[CableClub_Text_IncorrectNumberOfParticipants] ebb9f01c75
+O número de participantes está\nerrado.$
+
+[CableClub_Text_NeedFourPlayers] e75442f3ef
+Este modo de batalha precisa\nde quatro jogadores.$
+
+[CableClub_Text_PleaseConfirmNumberAndRestart] abac3eaca4
+Confira o número de jogadores\ne comece de novo.$
+
+[Text_TerminateLinkIfYouLeaveRoom] 95a116a189
+A conexão vai ser encerrada se você\nsair da sala. Tudo bem?$
+
+[Text_TerminateLinkConfirmation] e80c802cfd
+Encerrando a conexão…\nVamos te acompanhar até a saída.\lAguarde.$
+
+[Text_TrainerTooBusyToNotice] cae0b90a38
+Esse TREINADOR está ocupado demais\npra notar…$
+
+[Text_LookedAtPlayersTrainerCard] 00c5c0086f
+Oba! Deu pra ver o CARTÃO DE\nTREINADOR de {STR_VAR_1}!$
+
+[Text_LookedAtPlayersTrainerCardColored] da2e4a473e
+Oba! Deu pra ver o CARTÃO DE\nTREINADOR de {STR_VAR_1}!\pÉ um cartão {STR_VAR_2}!$
+
+[Text_TakeSeatStartTrade] 1db1b8702b
+Sente-se e comece\na troca.$
+
+[CableClub_Text_TrainerCardDataOverwritten] cf7d061df7
+Os dados do CARTÃO DE TREINADOR\nvão ser substituídos.$
+
+[CableClub_Text_HopeToSeeYouAgain] 013831f0c2
+Espero te ver de novo!$
+
+[CableClub_Text_NotSetUpForFarAwayRegion] 51d4f787d3
+Sinto muitíssimo.\pAinda não estamos preparados pra\ntrocas com TREINADORES de outra\lregião distante…$
+
+[CableClub_Text_OtherTrainerNotReady] 65687457df
+O outro TREINADOR não está pronto.$
+
+[CableClub_Text_YouHaveAMonThatCantBeTaken] e4ba442817
+Você tem pelo menos um POKéMON\nque não pode ser levado.$
+
+[CableClub_Text_AdapterNotConnected] 702f99735a
+O Adaptador Sem Fio não está\nconectado direito.$
+
+[CableClub_Text_ParticipantsStepUpToCounter] 5959f79326
+Pedimos aos participantes que\nvenham até o balcão.$
+
+[CableClub_Text_YouMayTradeHere] 4252712074
+Aqui você pode trocar POKéMON\ncom outro TREINADOR.$
+
+[CableClub_Text_YouMayBattleHere] 11312fffc1
+Aqui você pode batalhar com os\nseus amigos.$
+
+[CableClub_Text_CanMakeBerryPowder] 236495d946
+De dois a cinco TREINADORES podem\nfazer PÓ DE FRUTA juntos.$
+
+[CableClub_Text_CancelSelectedItem] d1b38e71e6
+Cancela a opção escolhida do MENU.$
+
+[CableClub_Text_NeedBerryForBerryCrush] 41ebf21b59
+Pra usar o TRITURA FRUTAS, você\nprecisa ter pelo menos uma FRUTA.$
+
+[CableClub_Text_NeedTwoMonsForUnionRoom] 2edccaa8c1
+Pra entrar na SALA UNIÃO, você\nprecisa ter pelo menos dois POKéMON.$
+
+[CableClub_Text_NoEnigmaBerryInUnionRoom] 5f89adb5bf
+Nenhum POKéMON segurando a FRUTA\n{STR_VAR_1} entra na SALA UNIÃO.$
+
+[CableClub_Text_UnionRoomAdapterNotConnected] a93b21f1f9
+Esta é a SALA UNIÃO do CLUBE\nSEM FIO POKéMON.\pInfelizmente, o seu Adaptador\nSem Fio não está conectado direito.\pVolte outra hora.$
+
+[Text_PlayerIsPlayingRightNowGoForIt] fc0b8d1bba
+Parece que {STR_VAR_1} está jogando\nagora mesmo.\lVai lá!$
+
+[Text_DescribeWhichGame] f88cc047f8
+Posso explicar as regras dos jogos,\nse você quiser.\pQual jogo eu explico?$
+
+[Text_DodrioBerryPickingInfo] fd9a41b9e3
+“COLHEITA DO DODRIO”\pComande as três cabeças do DODRIO\npra pegar as FRUTAS que caem.\pAperte direita, cima ou esquerda no\ndirecional {PLUS} pra mexer as cabeças.\pPra jogar, você precisa ter\num DODRIO.$
+
+[CableClub_Text_ComeAgain] 26c1d2e029
+Beleza, volte sempre!$
+
+[Text_PlayWhichGame] 466fc3cbf0
+Beleza, qual jogo você quer\njogar?$
+
+[Text_EnterWhichPokemon] 2c7c24da29
+Qual POKéMON você quer\ninscrever?$
+
+[Text_AllGoodToGo] 8b01a99d98
+Certo, tudo pronto.\nNão deixe os outros te vencerem!$
+
+[EventScript_ExplainPokemonJumpRequirements] 43505af198
+Parece que você não tem nenhum\nPOKéMON que possa participar…\pQuer que eu explique que tipo\nde POKéMON pode participar?$
+
+[Text_ShortJumpingPokemonAllowed] 1590119657
+O “PULO POKéMON” é aberto a POKéMON\nde uns 70 cm ou menos.\pNão podem entrar os POKéMON\nque não pulam.\pSabe, tipo os POKéMON que só\nnadam, cavam ou voam.\pÉ só isso que você precisa saber.$
+
+[CableClub_Text_WelcomeWhichDirectCornerRoom] 67782d6e56
+Boas-vindas ao CANTO DIRETO do\nCLUBE SEM FIO POKéMON.\pAqui você pode interagir direto\ncom os seus amigos.\pEm qual sala você quer\nentrar?$
+
+[CableClub_Text_TradePokemon] 51416fc9a5
+Quer trocar POKéMON?$
+
+[CableClub_Text_PlayWhichBattleMode] 435b2c816e
+Qual modo de batalha você quer\njogar?$
+
+[CableClub_Text_UseBerryCrush] 2e56ce53e1
+Quer usar o sistema\nTRITURA FRUTAS?$
+
+[CableClub_Text_ChooseGroupLeaderOfTwo] f2ec546f29
+Decidam qual de vocês dois\nvai ser o LÍDER.\pO outro jogador deve então\nescolher “ENTRAR NO GRUPO”.$
+
+[CableClub_Text_ChooseGroupLeaderOfFour] c44e2ca71d
+Decidam qual de vocês quatro\nvai ser o LÍDER DO GRUPO.\pOs outros jogadores devem então\nescolher “ENTRAR NO GRUPO”.$
+
+[CableClub_Text_ChooseGroupLeader] 8160cd76d1
+Decidam quem de vocês vai ser\no LÍDER DO GRUPO.\pOs outros jogadores devem\nescolher “ENTRAR NO GRUPO”.$
+
+[CableClub_Text_WelcomeUnionRoomEnter] 9277fc773d
+Boas-vindas à SALA UNIÃO do\nCLUBE SEM FIO POKéMON.\pAqui você pode interagir direto\ncom outros TREINADORES, até\lcom quem você nem conhece.\pQuer entrar na SALA?$
+
+[CableClub_Text_UnionRoomInfo] 556f0640b8
+Os TREINADORES da SALA UNIÃO\nsão os jogadores perto de você\lque também entraram na SALA.\pAqui você pode fazer de tudo,\ncomo trocar cumprimentos.\pPode inscrever dois POKéMON de até\nNv. 30 pra uma batalha um contra um.\pPode participar de um bate-papo\ncom duas a cinco pessoas.\pOu pode registrar um POKéMON\npra troca.\pQuer entrar na SALA?$
+
+[CableClub_Text_EnjoyUnionRoom] e782149d84
+Espero que você curta o seu tempo\nna SALA UNIÃO.$
+
+[CableClub_Text_FirstTimeRightThisWay] c09bd165d7
+Olá!\nMeu nome é TEALA.\pDeve ser a sua primeira vez\naqui em cima.\pVou te mostrar como funciona o\nSistema de Comunicação Sem Fio.\pPrimeiro, preciso te mostrar este\nandar do nosso CENTRO POKéMON.\pPor aqui, por favor.$
+
+[CableClub_Text_AskAboutLinking] faf59b82ad
+Olá, {PLAYER}!\pSou eu, TEALA, a atendente do\n2º andar do CENTRO POKéMON.\pPrecisa me perguntar alguma\ncoisa sobre conexão?$
+
+[CableClub_Text_HopeYouEnjoyWirelessSystem] bc895cfbb6
+Espero que você curta o Sistema\nde Comunicação Sem Fio.$

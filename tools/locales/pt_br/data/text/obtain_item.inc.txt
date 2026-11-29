@@ -1,0 +1,20 @@
+[Text_ObtainedTheX] 93580f3714
+Obteve {STR_VAR_2}!$
+
+[Text_BagIsFull] b547b9c2c4
+A BOLSA está cheia…$
+
+[Text_FoundOneItem] 1fdc249f79
+{PLAYER} achou {STR_VAR_2}!$
+
+[Text_TooBadBagFull] 9b81d84920
+Que pena!\nA BOLSA está cheia…$
+
+[Text_ObtainedTheDecor] 93580f3714
+Obteve {STR_VAR_2}!$
+
+[Text_NoRoomForAnotherDecor] 114dee2f5e
+Que pena! Não há espaço para\nmais um(a) {STR_VAR_2}…$
+
+[Text_DecorTransferredToPC] b3d55a8913
+{STR_VAR_2} foi enviado(a)\npara o PC.$

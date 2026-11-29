@@ -1,0 +1,206 @@
+[sEasyChatWord_Meet] e6e3ef5c1e width=72
+ENCONTRAR
+
+[sEasyChatWord_Play] 42c5cda0ff width=72
+BRINCAR
+
+[sEasyChatWord_Hurried] aa5391af61 width=72
+APRESSADO
+
+[sEasyChatWord_Goes] 641dc80ac4 width=72
+VAI
+
+[sEasyChatWord_Giddy] e2d182c47e width=72
+EUFÓRICO
+
+[sEasyChatWord_Happy] 309e84e747 width=72
+FELIZ
+
+[sEasyChatWord_Happiness] 7764cb92a9 width=72
+FELICIDADE
+
+[sEasyChatWord_Excite] d1cdeddee0 width=72
+ANIMAR
+
+[sEasyChatWord_Important] 58bf20abc8 width=72
+IMPORTANTE
+
+[sEasyChatWord_Funny] a7db31891b width=72
+ENGRAÇADO
+
+[sEasyChatWord_Got] de49aad8c8 width=72
+CONSEGUIU
+
+[sEasyChatWord_GoHome] 64812fe8b3 width=72
+IR PRA CASA
+
+[sEasyChatWord_Disappointed] 0f85184508 width=72
+DECEPCIONADO
+
+[sEasyChatWord_Disappoints] fb4549654c width=72
+DECEPCIONA
+
+[sEasyChatWord_Sad] c4c997f696 width=72
+TRISTE
+
+[sEasyChatWord_Try] 51baf72a38 width=72
+TENTAR
+
+[sEasyChatWord_Tries] cbc6169c9c width=72
+TENTA
+
+[sEasyChatWord_Hears] 4da2b7fe27 width=72
+OUVE
+
+[sEasyChatWord_Think] e1d5e6ffa7 width=72
+PENSAR
+
+[sEasyChatWord_Hear] d3a0a98a99 width=72
+OUVIR
+
+[sEasyChatWord_Wants] b4a85047c2 width=72
+QUER
+
+[sEasyChatWord_Misheard] 5f03bd05e7 width=72
+OUVIU MAL
+
+[sEasyChatWord_Dislike] f07e9e0e3c width=72
+NÃO GOSTAR
+
+[sEasyChatWord_Angry] d5d8bd5bbe width=72
+BRAVO
+
+[sEasyChatWord_Anger] 4ba0b888a0 width=72
+RAIVA
+
+[sEasyChatWord_Scary] 6ace5aa259 width=72
+ASSUSTADOR
+
+[sEasyChatWord_Lonesome] 9dbe14b01f width=72
+SOLITÁRIO
+
+[sEasyChatWord_Disappoint] ab9de04a71 width=72
+DECEPCIONAR
+
+[sEasyChatWord_Joy] 16dc18f900 width=72
+ALEGRIA
+
+[sEasyChatWord_Gets] 9079fa1c21 width=72
+CONSEGUE
+
+[sEasyChatWord_Never] f8ed30c200 width=72
+NUNCA
+
+[sEasyChatWord_Darn] 7428134434 width=72
+DROGA
+
+[sEasyChatWord_Downcast] 14c5c3f56a width=72
+ABATIDO
+
+[sEasyChatWord_Incredible] 84560cd808 width=72
+INCRÍVEL
+
+[sEasyChatWord_Likes] ea62ff9942 width=72
+GOSTA
+
+[sEasyChatWord_Dislikes] 963fe60cc5 width=72
+NÃO GOSTA
+
+[sEasyChatWord_Boring] d89f1a596a width=72
+CHATO
+
+[sEasyChatWord_Care] 5f93388d9c width=72
+LIGAR
+
+[sEasyChatWord_Cares] 8ba2d75a17 width=72
+LIGA
+
+[sEasyChatWord_AllRight] 3f27c4535f width=72
+TUDO BEM
+
+[sEasyChatWord_Adore] 787be2830c width=72
+ADORAR
+
+[sEasyChatWord_Disaster] 97e7075b86 width=72
+DESASTRE
+
+[sEasyChatWord_Enjoy] 9c3f6b721c width=72
+CURTIR
+
+[sEasyChatWord_Enjoys] 0b0eef169d width=72
+CURTE
+
+[sEasyChatWord_Eat] 12ef1e2dc4 width=72
+COMER
+
+[sEasyChatWord_Lacking] ab9805b7c3 width=72
+FALTANDO
+
+[sEasyChatWord_Bad] 28f6edbb2a width=72
+RUIM
+
+[sEasyChatWord_Hard] a06a582e9d width=72
+DIFÍCIL
+
+[sEasyChatWord_Terrible] 677bcde1fd width=72
+TERRÍVEL
+
+[sEasyChatWord_Should] 4a05221946 width=72
+DEVERIA
+
+[sEasyChatWord_Nice] 6ae12d1c10 width=72
+LEGAL
+
+[sEasyChatWord_Drink] 4d48a05bb7 width=72
+BEBER
+
+[sEasyChatWord_Surprise] 8753a1765f width=72
+SURPRESA
+
+[sEasyChatWord_Fear] 75eb3ddd7f width=72
+MEDO
+
+[sEasyChatWord_Want] f50a84b00b width=72
+QUERER
+
+[sEasyChatWord_Wait] c26d74df88 width=72
+ESPERAR
+
+[sEasyChatWord_Satisfied] 00f3e1ce6d width=72
+SATISFEITO
+
+[sEasyChatWord_See] 6f97367b2e width=72
+VER
+
+[sEasyChatWord_Rare] 647bf4ae5c width=72
+RARO
+
+[sEasyChatWord_Negative] fe31337a17 width=72
+NEGATIVO
+
+[sEasyChatWord_Done] e782e7728e width=72
+FEITO
+
+[sEasyChatWord_Danger] 9330c1e312 width=72
+PERIGO
+
+[sEasyChatWord_Defeated] 7fdf5e523f width=72
+DERROTADO
+
+[sEasyChatWord_Beat] d1f90e62ad width=72
+VENCER
+
+[sEasyChatWord_Great] da3f9e988f width=72
+ÓTIMO
+
+[sEasyChatWord_Romantic] 98016b81d2 width=72
+ROMÂNTICO
+
+[sEasyChatWord_Question] dcf89b04f7 width=72
+PERGUNTA
+
+[sEasyChatWord_Understand] d95b59d8a6 width=72
+ENTENDER
+
+[sEasyChatWord_Understands] 425f96d7ba width=72
+ENTENDE

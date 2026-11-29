@@ -1,0 +1,26 @@
+[Text_DadLetterArrivedForYouPlayer] 278c7b2188
+PAPAI: “{PLAYER}! Que bom que veio!\nChegou uma carta para {PLAYER}.”$
+
+[Text_DadPassForShipNeverSeenBefore] 4f99447fe4
+PAPAI: “É uma passagem de navio\nque nunca vi antes…\lMelhor ir até LILYCOVE.”$
+
+[Text_FerryToSlateportOhThatPass] bc11631ac7
+Balsa com destino a SLATEPORT…\pOra?\nEssa passagem é…!$
+
+[Text_YoureOneWhoBroughtOddPass] 0431995187
+Foi você quem trouxe aquela\npassagem esquisita?\pPara onde você vai é uma ilhota\nperdida lá nos confins do sul…\pNinguém faz ideia do que acontece\npor lá…\lHmph, meu sangue de marujo ferve!\pVamos, suba a bordo!$
+
+[Text_NothingHereSailBackToLilycove] fd74b4c9d9
+Não tem nada nesta ilhota vazia…\nVamos voltar para LILYCOVE?$
+
+[Text_SailHomeWeWill] c79a9036f7
+Certo! Vamos voltar pra casa!$
+
+[Text_AsYouLikeThen] c8fcdee434
+Entendi.\nPois bem, faça como quiser.$
+
+[SouthernIsland_Interior_Text_Sign] 9f5fd86db7
+Todos os sonhos são apenas outra\nrealidade. Jamais se esqueça disso…$
+
+[SouthernIsland_Exterior_Text_Sign] 1df96d1318
+Aquele cuja memória desvanece\ndeseja gravá-la no coração…$

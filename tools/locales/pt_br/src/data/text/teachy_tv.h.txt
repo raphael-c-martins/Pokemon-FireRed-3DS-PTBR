@@ -1,0 +1,2 @@
+[gTeachyTvString_Cancel] 1507c40f04 width=72
+CANCELAR

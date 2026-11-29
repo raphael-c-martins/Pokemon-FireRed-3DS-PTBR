@@ -1,0 +1,5 @@
+[SafariZone_Text_WouldYouLikeToExit] c15e7ffa73
+Quer sair da ZONA DE SAFÁRI\nagora mesmo?$
+
+[SafariZone_Text_ExcuseMeYourPCBoxIsFull] b263689612
+Com licença!\nA sua CAIXA do PC está cheia.$

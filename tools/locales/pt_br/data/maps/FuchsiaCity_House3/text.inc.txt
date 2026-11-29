@@ -1,0 +1,11 @@
+[FuchsiaCity_House3_Text_WhichMoveShouldBeForgotten] 022372a9d5
+Que golpe deve ser esquecido?$
+
+[FuchsiaCity_House3_Text_MonsMoveShouldBeForgotten] 604e961790
+Hum! {STR_VAR_2} de {STR_VAR_1}?\nEsse golpe deve ser esquecido?$
+
+[FuchsiaCity_House3_Text_MonHasForgottenMoveCompletely] 3dd52fde80
+Funcionou perfeitamente!\p{STR_VAR_1} esqueceu\n{STR_VAR_2} completamente.$
+
+[FuchsiaCity_House3_Text_NoEggShouldKnowMoves] ab5c07b506
+Quê?\nOVO nenhum deveria saber golpes.$

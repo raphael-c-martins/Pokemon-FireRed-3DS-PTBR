@@ -1,0 +1,185 @@
+[sEasyChatWord_MatchUp] b2f336131b width=72
+CONFRONTO
+
+[sEasyChatWord_Go] f63f96efcf width=72
+VAI
+
+[sEasyChatWord_No1] 2bd8d3e7d0 width=72
+Nº 1
+
+[sEasyChatWord_Decide] 02977df2c2 width=72
+DECIDIR
+
+[sEasyChatWord_LetMeWin] e4e4b12302 width=72
+DEIXA GANHAR
+
+[sEasyChatWord_Wins] 725ac89c26 width=72
+VENCE
+
+[sEasyChatWord_Win] 662fae5f62 width=72
+VENCER
+
+[sEasyChatWord_Won] d72fe13093 width=72
+VENCEU
+
+[sEasyChatWord_IfIWin] 622040a7c9 width=72
+SE EU VENCER
+
+[sEasyChatWord_WhenIWin] 250d47a4ab width=72
+AO VENCER
+
+[sEasyChatWord_CantWin] 422be98d79 width=72
+NÃO VENÇO
+
+[sEasyChatWord_CanWin] 89990960ec width=72
+POSSO VENCER
+
+[sEasyChatWord_NoMatch] df02320017 width=72
+SEM CHANCE
+
+[sEasyChatWord_Spirit] 9ee6f5d16c width=72
+ESPÍRITO
+
+[sEasyChatWord_Decided] e51756cf3f width=72
+DECIDIDO
+
+[sEasyChatWord_TrumpCard] 845f6ddb8d width=72
+TRUNFO
+
+[sEasyChatWord_TakeThat] 84ed085000 width=72
+TOMA ESSA
+
+[sEasyChatWord_ComeOn] 0a8665e24c width=72
+VAMOS LÁ
+
+[sEasyChatWord_Attack] df86d4b6db
+ATAQUE
+
+[sEasyChatWord_Surrender] 31f550ac3f width=72
+RENDER
+
+[sEasyChatWord_Gutsy] 73c9980780 width=72
+CORAJOSO
+
+[sEasyChatWord_Talent] fcbfa876c2 width=72
+TALENTO
+
+[sEasyChatWord_Strategy] b571d21b72 width=72
+ESTRATÉGIA
+
+[sEasyChatWord_Smite] bae09f13a2 width=72
+GOLPEAR
+
+[sEasyChatWord_Match] ce71241b2a width=72
+PARTIDA
+
+[sEasyChatWord_Victory] 6f5794b900 width=72
+VITÓRIA
+
+[sEasyChatWord_Offensive] bd311e2ff2 width=72
+OFENSIVO
+
+[sEasyChatWord_Sense] 173d63cb15 width=72
+SENTIDO
+
+[sEasyChatWord_Versus] db2cccb472 width=72
+CONTRA
+
+[sEasyChatWord_Fights] 44f17af7e2 width=72
+LUTA
+
+[sEasyChatWord_Power] c2b6b521a7 width=72
+PODER
+
+[sEasyChatWord_Challenge] e9166b5b8a width=72
+DESAFIO
+
+[sEasyChatWord_Strong] f38464c067 width=72
+FORTE
+
+[sEasyChatWord_TooStrong] b0f34480e1 width=72
+FORTE DEMAIS
+
+[sEasyChatWord_GoEasy] 6e99587706 width=72
+PEGA LEVE
+
+[sEasyChatWord_Foe] 7a6f74ccd8 width=72
+OPONENTE
+
+[sEasyChatWord_Genius] 331e71d760 width=72
+GÊNIO
+
+[sEasyChatWord_Legend] b9da8246f5 width=72
+LENDA
+
+[sEasyChatWord_Escape] ac47189c97 width=72
+FUGIR
+
+[sEasyChatWord_Aim] e9a0764143 width=72
+MIRA
+
+[sEasyChatWord_Battle] ce9e1aaf32 width=72
+BATALHA
+
+[sEasyChatWord_Resuscitate] 98974c3766 width=72
+REANIMAR
+
+[sEasyChatWord_Points] 4c6c9e97e2 width=72
+PONTOS
+
+[sEasyChatWord_Serious] 41e4df808c width=72
+SÉRIO
+
+[sEasyChatWord_GiveUp] e85153af7a width=72
+DESISTIR
+
+[sEasyChatWord_Loss] 72ab4b12b8 width=72
+DERROTA
+
+[sEasyChatWord_IfILose] 4ec8ec7126 width=72
+SE EU PERDER
+
+[sEasyChatWord_Lost] 29494e88e9 width=72
+PERDEU
+
+[sEasyChatWord_Lose] 8df6be46fc width=72
+PERDER
+
+[sEasyChatWord_Guard] 3174d87eba width=72
+DEFESA
+
+[sEasyChatWord_Partner] b51dab963d width=72
+PARCEIRO
+
+[sEasyChatWord_Reject] 40c5a5dedb width=72
+REJEITAR
+
+[sEasyChatWord_Accept] 514158e803 width=72
+ACEITAR
+
+[sEasyChatWord_Invincible] aaaff748ef width=72
+INVENCÍVEL
+
+[sEasyChatWord_Received] a7503f744a width=72
+RECEBEU
+
+[sEasyChatWord_Easy] 493f11f4dd width=72
+FÁCIL
+
+[sEasyChatWord_Weak] ad3bf419c6 width=72
+FRACO
+
+[sEasyChatWord_TooWeak] fa5f60724e width=72
+FRACO DEMAIS
+
+[sEasyChatWord_Pushover] ea8d216c17 width=72
+MOLEZA
+
+[sEasyChatWord_Leader] b9f1c90aaa width=72
+LÍDER
+
+[sEasyChatWord_Rule] aaa398a28b width=72
+REGRA
+
+[sEasyChatWord_Move] 3bf08a84f1 width=72
+GOLPE

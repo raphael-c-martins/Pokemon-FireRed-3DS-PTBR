@@ -1,0 +1,161 @@
+[sEasyChatWord_UhOh] d2cfaa1761 width=72
+IH, NÃO
+
+[sEasyChatWord_Waaah] a9d33427b8 width=72
+BUÁÁÁ
+
+[sEasyChatWord_Ahaha] a1fc74370c width=72
+AHAHA
+
+[sEasyChatWord_OhQues] cd963294e1 width=72
+HÃ?
+
+[sEasyChatWord_Nope] 0bf3c3d382 width=72
+NÃÃO
+
+[sEasyChatWord_Urgh] be4c4992c3 width=72
+ARGH
+
+[sEasyChatWord_Hmm] a4a616525a width=72
+HUMM
+
+[sEasyChatWord_Whoah] 52a2100150 width=72
+UAU!
+
+[sEasyChatWord_WroooaarExcl] cd4b063beb width=72
+GRRRAAAR!
+
+[sEasyChatWord_Wow] eef81420a3 width=72
+UAU
+
+[sEasyChatWord_Giggle] f1f7affb14 width=72
+RISADINHA
+
+[sEasyChatWord_Sigh] bdedbbabc6 width=72
+SUSPIRO
+
+[sEasyChatWord_Unbelievable] b8829ce170 width=72
+SURREAL
+
+[sEasyChatWord_Cries] 341f1ea3c5 width=72
+CHORA
+
+[sEasyChatWord_Agree] 2fb7c47c43 width=72
+CONCORDO
+
+[sEasyChatWord_EhQues] 5831b746ea width=72
+HEIN?
+
+[sEasyChatWord_Cry] 2d82e9c303 width=72
+CHORAR
+
+[sEasyChatWord_Ehehe] 5aa4bc0fe7 width=72
+EHEHE
+
+[sEasyChatWord_OiOiOi] d056df8693 width=72
+EI, EI, EI
+
+[sEasyChatWord_OhYeah] 14dfd9af43 width=72
+AH, SIM
+
+[sEasyChatWord_Oh] 184460b947 width=72
+OH
+
+[sEasyChatWord_Oops] 6ad21d0a20 width=72
+OPS
+
+[sEasyChatWord_Shocked] 5382bb9b85 width=72
+CHOCADO
+
+[sEasyChatWord_Eek] 1ac80603d8 width=72
+IIH
+
+[sEasyChatWord_Graaah] 42c3e9451f width=72
+GRAAAH
+
+[sEasyChatWord_Gwahahaha] 58a7db81d0 width=72
+GUAHAHAHA
+
+[sEasyChatWord_Way] 2ad160e3d5 width=72
+JEITO
+
+[sEasyChatWord_Tch] 58e7d51438 width=72
+TSC
+
+[sEasyChatWord_Hehe] 8427fc76f0 width=72
+HEHE
+
+[sEasyChatWord_Hah] eaad9c4b96 width=72
+HÁ
+
+[sEasyChatWord_Yup] 03ebe81611 width=72
+UHUM
+
+[sEasyChatWord_Hahaha] 92e9fd1a04 width=72
+HAHAHA
+
+[sEasyChatWord_Aiyeeh] 7cde0b22ed width=72
+AIIIÊ
+
+[sEasyChatWord_Hiyah] d54832b3de width=72
+RIÁÁ
+
+[sEasyChatWord_Fufufu] 1f38054264 width=72
+FUFUFU
+
+[sEasyChatWord_Lol] 8a30407962 width=72
+KKK
+
+[sEasyChatWord_Snort] 27512a5c43 width=72
+BUFO
+
+[sEasyChatWord_Humph] 7946c5716e width=72
+HUMF
+
+[sEasyChatWord_Hehehe] f3f665443e width=72
+HEHEHE
+
+[sEasyChatWord_Heh] 2ad74d51d6 width=72
+HEH
+
+[sEasyChatWord_Hohoho] acc72f6222 width=72
+HOHOHO
+
+[sEasyChatWord_UhHuh] 917424f4b6 width=72
+AHÃ
+
+[sEasyChatWord_OhDear] 995752b5e5 width=72
+AI, AI
+
+[sEasyChatWord_Arrgh] ca0ff33da9 width=72
+ARRGH
+
+[sEasyChatWord_Mufufu] b5cd52599d width=72
+MUFUFU
+
+[sEasyChatWord_Mmm] 251f18d4e6 width=72
+HMMM
+
+[sEasyChatWord_OhKay] a38a6203f3 width=72
+TÁ BOM
+
+[sEasyChatWord_Okay] 7ae4a90c64 width=72
+OKAY
+
+[sEasyChatWord_Lalala] e0f0d17d40 width=72
+LALALÁ
+
+[sEasyChatWord_Yay] 09c150cda7 width=72
+ÊÊ
+
+[sEasyChatWord_Aww] b3c5450036 width=72
+OWN
+
+[sEasyChatWord_Wowee] 9cd3f51d1a width=72
+NOSSA
+
+[sEasyChatWord_Gwah] a63091a507 width=72
+GUAH
+
+[sEasyChatWord_Wahahaha] 4b71322cad width=72
+UAHAHAHA

@@ -8,6 +8,7 @@
 #include "3ds_audio.h"
 #include "3ds_video.h"
 #include "3ds_assets.h"
+#include "3ds_locale.h"
 #include "voxel/ctr_voxel.h"
 /* The bottom-screen diagnostic overlay: off, and no longer toggled by SELECT.
  * The figures it showed are still logged periodically to the SD card. */
@@ -499,7 +500,7 @@ void CtrPlatform_ShowDataError(const char *title, const char *detail)
         printf(" %.*s\n", length, line);
         line = end ? end + 1 : NULL;
     }
-    printf("\n\n Press START to exit.");
+    printf("\n\n %s", CTR_TEXT_PT("Press START to exit.", "Aperte START para sair."));
     while (aptMainLoop())
     {
         hidScanInput();

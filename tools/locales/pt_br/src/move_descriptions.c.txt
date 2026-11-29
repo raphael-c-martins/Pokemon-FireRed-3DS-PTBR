@@ -1,0 +1,1061 @@
+[gMoveDescription_Pound] b415e2f913
+Bate no alvo com\nas patas ou com a\ncauda.
+
+[gMoveDescription_KarateChop] d7c6216cd3
+Um golpe de caratê\ncom alta chance de\ncrítico.
+
+[gMoveDescription_DoubleSlap] 4bd95012af
+Estapeia o alvo de\n2 a 5 vezes\nseguidas.
+
+[gMoveDescription_CometPunch] ae8dd6a272
+Soca o alvo de 2 a\n5 vezes seguidas.
+
+[gMoveDescription_MegaPunch] e0732b35e9
+Um soco dado com\numa força incrível.
+
+[gMoveDescription_PayDay] 00c76d3789
+Atira moedas no\nalvo. O dinheiro\nvolta depois.
+
+[gMoveDescription_FirePunch] 287fec8bce
+Um soco de fogo\nque pode queimar o\nalvo.
+
+[gMoveDescription_IcePunch] 86bf968806
+Um soco gelado que\npode congelar o\nalvo.
+
+[gMoveDescription_ThunderPunch] 1e83f59d4e
+Um soco elétrico\nque pode paralisar\no alvo.
+
+[gMoveDescription_Scratch] 7711cae278
+Arranha o alvo com\ngarras afiadas.
+
+[gMoveDescription_ViceGrip] 07e246b778
+Prende o alvo com\npinças grandes e\nfortes.
+
+[gMoveDescription_Guillotine] 9b86be30a7
+Um ataque de pinça\nque pode nocautear\nde vez.
+
+[gMoveDescription_RazorWind] 78db403bc2
+Golpe de 2 turnos\nque atinge no 2º\nturno.
+
+[gMoveDescription_SwordsDance] 72d0de0eb6
+Uma dança de luta\nque sobe muito o\nATAQUE.
+
+[gMoveDescription_Cut] 9d84fa5087
+Corta o alvo com\nfoices, garras etc.
+
+[gMoveDescription_Gust] ed8b937d17
+Atinge o alvo com\numa rajada de\nvento das asas.
+
+[gMoveDescription_WingAttack] 732de684f3
+Atinge o alvo com\nas asas bem\nabertas.
+
+[gMoveDescription_Whirlwind] 6207e52405
+Sopra o alvo para\nlonge e acaba a\nbatalha.
+
+[gMoveDescription_Fly] f182cf0c98
+Voa no 1º turno e\nataca no turno\nseguinte.
+
+[gMoveDescription_Bind] 1ee05cc782
+Prende e aperta o\nalvo por 2 a 5\nturnos.
+
+[gMoveDescription_Slam] cf8d440f05
+Bate no alvo com\numa cauda\ncomprida, cipó etc.
+
+[gMoveDescription_VineWhip] bfbefa2ba0
+Chicoteia o alvo\ncom cipós finos e\nlongos.
+
+[gMoveDescription_Stomp] b4c13f2019
+Pisa no alvo com\nforça. Pode\nfazê-lo hesitar.
+
+[gMoveDescription_DoubleKick] e0a101367e
+Um chute duplo que\nacerta o alvo 2\nvezes.
+
+[gMoveDescription_MegaKick] daae846d2b
+Um chute\nfortíssimo, dado\ncom muita força.
+
+[gMoveDescription_JumpKick] 3304dd322b
+Um chute com pulo.\nSe errar, fere o\nusuário.
+
+[gMoveDescription_RollingKick] f47595d2c0
+Um chute rápido\ndado depois de um\ngiro.
+
+[gMoveDescription_SandAttack] 66a34d3f31
+Joga areia na cara\ndo alvo e baixa a\nPRECISÃO.
+
+[gMoveDescription_Headbutt] 78d2b1ebbf
+Uma cabeçada que\npode fazer o alvo\nhesitar.
+
+[gMoveDescription_HornAttack] f869918a0e
+Fura o alvo com\nchifres afiados.
+
+[gMoveDescription_FuryAttack] 0283c6cb06
+Fura o alvo de 2 a\n5 vezes com chifres\netc.
+
+[gMoveDescription_HornDrill] 17abb35757
+Nocaute de um\ngolpe só, com um\nchifre-broca.
+
+[gMoveDescription_Tackle] 2b8ec22f9d
+Avança no alvo com\no corpo inteiro.
+
+[gMoveDescription_BodySlam] 424159be89
+Uma pancada com o\ncorpo que pode\nparalisar.
+
+[gMoveDescription_Wrap] f4c2b7bdb0
+Enrola e aperta o\nalvo de 2 a 5\nvezes.
+
+[gMoveDescription_TakeDown] 16378b1dce
+Uma investida doida\nque também fere o\nusuário.
+
+[gMoveDescription_Thrash] 0abb87a577
+Fúria de 2 a 3\nturnos que confunde\no usuário.
+
+[gMoveDescription_DoubleEdge] af7e698a15
+Investida arriscada\nque também fere o\nusuário.
+
+[gMoveDescription_TailWhip] 2ab1bed821
+Abana a cauda para\nbaixar a DEFESA do\nalvo.
+
+[gMoveDescription_PoisonSting] a39e195fa0
+Ferroada tóxica\nque pode\nenvenenar.
+
+[gMoveDescription_Twineedle] 9c84241f1e
+Ferrões nas patas\nfuram o alvo 2\nvezes.
+
+[gMoveDescription_PinMissile] cafd3b9476
+Dispara espinhos\nque acertam de 2 a\n5 vezes.
+
+[gMoveDescription_Leer] 731fd8fbd5
+Encara o alvo para\nbaixar a DEFESA.
+
+[gMoveDescription_Bite] df4bf181a4
+Morde com presas\ncruéis. Pode fazer\nhesitar.
+
+[gMoveDescription_Growl] 610b82a567
+Rosna fofinho para\nbaixar o ATAQUE do\nalvo.
+
+[gMoveDescription_Roar] 6207e52405
+Espanta o alvo e\nacaba a batalha.
+
+[gMoveDescription_Sing] 76a4e95e3e
+Uma canção suave\nque faz o alvo\ndormir pesado.
+
+[gMoveDescription_Supersonic] 17dbfed235
+Ondas sonoras\nestranhas que\npodem confundir.
+
+[gMoveDescription_SonicBoom] 303571b030
+Ondas de choque\nque sempre tiram 20\nPS.
+
+[gMoveDescription_Disable] 86cba4328c
+Bloqueia com a\nmente um dos\ngolpes do alvo.
+
+[gMoveDescription_Acid] 9a8e41009a
+Jato de ácido\ncorrosivo. Pode\nbaixar a DEFESA.
+
+[gMoveDescription_Ember] 5cd02323ea
+Um ataque de fogo\nfraco que pode\nqueimar.
+
+[gMoveDescription_Flamethrower] 6e55678a4a
+Um ataque de fogo\nforte que pode\nqueimar.
+
+[gMoveDescription_Mist] b2167d39e0
+Cria uma névoa que\nimpede a queda dos\natributos.
+
+[gMoveDescription_WaterGun] dfc7d4ece8
+Esguicha água para\natacar o alvo.
+
+[gMoveDescription_HydroPump] 39d63ba029
+Dispara água com\nmuita força contra\no alvo.
+
+[gMoveDescription_Surf] bf88eb4bad
+Cria uma onda\nenorme e a joga\nsobre o alvo.
+
+[gMoveDescription_IceBeam] 17ba5fb49f
+Raio gelado contra\no alvo. Pode\ncongelar.
+
+[gMoveDescription_Blizzard] b88d6bdfc3
+Atinge com uma\ntempestade gelada.\nPode congelar.
+
+[gMoveDescription_Psybeam] 9ba68019e8
+Dispara um raio\nestranho que pode\nconfundir.
+
+[gMoveDescription_BubbleBeam] 3fd7aa3546
+Jato forte de\nbolhas. Pode baixar\na VELOC.
+
+[gMoveDescription_AuroraBeam] 70c101abbc
+Raio da cor do\narco-íris. Pode\nbaixar o ATAQUE.
+
+[gMoveDescription_HyperBeam] 74665337e9
+Forte, mas o\nusuário fica parado\nno turno seguinte.
+
+[gMoveDescription_Peck] 812c2a06fc
+Ataca o alvo com\nbicadas.
+
+[gMoveDescription_DrillPeck] 85d2387750
+Ataque giratório,\ncom o bico como\numa broca.
+
+[gMoveDescription_Submission] 47934d7360
+Pancada imprudente\nque também fere o\nusuário.
+
+[gMoveDescription_LowKick] 683e21c6ca
+Um chute que dá\nmais dano em alvos\npesados.
+
+[gMoveDescription_Counter] 6717ae604b
+Devolve um golpe\nfísico com o dobro\nda força.
+
+[gMoveDescription_SeismicToss] f02237a725
+Tira tantos PS\nquanto o nível do\nusuário.
+
+[gMoveDescription_Strength] 60ae632f75
+Acumula força\nenorme e acerta o\nalvo.
+
+[gMoveDescription_Absorb] 86e9a1689a
+Um ataque que\nabsorve metade do\ndano causado.
+
+[gMoveDescription_MegaDrain] 4cbff2a0b1
+Um ataque que\nabsorve metade do\ndano causado.
+
+[gMoveDescription_LeechSeed] 69e1dc0f03
+Planta uma semente\nque rouba PS todo\nturno.
+
+[gMoveDescription_Growth] d9e7297969
+Faz o corpo\ncrescer e sobe o\nAT. ESP.
+
+[gMoveDescription_RazorLeaf] 1cdc3a062f
+Corta o alvo com\nfolhas. Alta chance\nde crítico.
+
+[gMoveDescription_SolarBeam] 0d4dda1b65
+Absorve luz num\nturno e ataca no\nseguinte.
+
+[gMoveDescription_PoisonPowder] 19bda4c621
+Espalha um pó\ntóxico que pode\nenvenenar.
+
+[gMoveDescription_StunSpore] 55eac4ecfc
+Espalha um pó que\npode paralisar o\nalvo.
+
+[gMoveDescription_SleepPowder] a1e0cc7349
+Espalha um pó que\npode fazer o alvo\ndormir.
+
+[gMoveDescription_PetalDance] 6fab73abe6
+Fúria de 2 a 3\nturnos que confunde\no usuário.
+
+[gMoveDescription_StringShot] bc045c058f
+Enrola o alvo com\nfios para baixar a\nVELOC.
+
+[gMoveDescription_DragonRage] 70495550c4
+Ondas de choque\nque sempre tiram 40\nPS.
+
+[gMoveDescription_FireSpin] d47eef1615
+Prende o alvo num\nanel de fogo por 2\na 5 turnos.
+
+[gMoveDescription_ThunderShock] 3b8e08ddbe
+Ataque elétrico que\npode paralisar o\nalvo.
+
+[gMoveDescription_Thunderbolt] e77c55b001
+Ataque elétrico\nforte que pode\nparalisar.
+
+[gMoveDescription_ThunderWave] 7905023184
+Um choque fraco\nque paralisa o\nalvo.
+
+[gMoveDescription_Thunder] f6a8a1f122
+Um raio que pode\nparalisar o alvo.
+
+[gMoveDescription_RockThrow] 3872e5e329
+Atira pedrinhas\npara atingir o\nalvo.
+
+[gMoveDescription_Earthquake] 3ed4f1ef2d
+Um terremoto forte,\nsem efeito em alvos\nvoadores.
+
+[gMoveDescription_Fissure] a1ed4560e5
+Nocaute de um\ngolpe só que abre\numa fenda.
+
+[gMoveDescription_Dig] de6a2ac7a4
+Cava no 1º turno e\nataca no turno\nseguinte.
+
+[gMoveDescription_Toxic] e26736a98a
+Envenena o alvo\ncom uma toxina que\nvai piorando.
+
+[gMoveDescription_Confusion] 27a12abd8e
+Ataque psíquico\nque pode confundir.
+
+[gMoveDescription_Psychic] d52a654f8e
+Ataque psíquico\nforte. Pode baixar\na DEF. ESP.
+
+[gMoveDescription_Hypnosis] 6932008f8e
+Um golpe hipnótico\nque pode fazer\ndormir.
+
+[gMoveDescription_Meditate] 8984fafda4
+Medita em paz para\nsubir o ATAQUE.
+
+[gMoveDescription_Agility] 2c6c53d9e4
+Relaxa o corpo\npara subir muito a\nVELOCIDADE.
+
+[gMoveDescription_QuickAttack] d0a1ba59c8
+Um ataque\nrapidíssimo que\nsempre vem\nprimeiro.
+
+[gMoveDescription_Rage] 009c053110
+Sobe o ATAQUE do\nusuário cada vez\nque é atingido.
+
+[gMoveDescription_Teleport] a405bf9ec0
+Golpe psíquico\npara fugir da\nbatalha na hora.
+
+[gMoveDescription_NightShade] b3292f9886
+Tira tantos PS\nquanto o nível do\nusuário.
+
+[gMoveDescription_Mimic] 03a13b2e37
+Copia um golpe do\nalvo durante a\nbatalha.
+
+[gMoveDescription_Screech] 7001be7b6b
+Um grito que baixa\nmuito a DEFESA do\nalvo.
+
+[gMoveDescription_DoubleTeam] d6f4a34126
+Cria cópias\nilusórias para fugir\ndos golpes.
+
+[gMoveDescription_Recover] 5dee503e8b
+Recupera até\nmetade dos PS\nmáximos do usuário.
+
+[gMoveDescription_Harden] fa563f62ea
+Enrijece os\nmúsculos para subir\na DEFESA.
+
+[gMoveDescription_Minimize] d5ad4940da
+Diminui de tamanho\npara fugir dos\ngolpes.
+
+[gMoveDescription_Smokescreen] 4fc36a9a13
+Baixa a PRECISÃO\ndo alvo com\nfumaça, tinta etc.
+
+[gMoveDescription_ConfuseRay] b49d70bb2a
+Um raio sinistro que\nconfunde o alvo.
+
+[gMoveDescription_Withdraw] 1ba7aac2ae
+Se esconde no\ncasco duro para\nsubir a DEFESA.
+
+[gMoveDescription_DefenseCurl] fc8e2e9b2d
+Se enrola para\nesconder os pontos\nfracos.
+
+[gMoveDescription_Barrier] 37caa08d80
+Cria uma barreira\nque sobe muito a\nDEFESA.
+
+[gMoveDescription_LightScreen] 729a76f069
+Parede de luz que\nreduz o dano\nespecial.
+
+[gMoveDescription_Haze] 9ce408218b
+Névoa negra que\ndesfaz as mudanças\nde atributos.
+
+[gMoveDescription_Reflect] b925a9c79e
+Parede de luz que\nreduz o dano\nfísico.
+
+[gMoveDescription_FocusEnergy] 3d710f1a0e
+Concentra a força\npara subir a chance\nde crítico.
+
+[gMoveDescription_Bide] a445d9dc28
+Aguenta golpes 2\nturnos e devolve o\ndobro.
+
+[gMoveDescription_Metronome] c6c07bfd2c
+Balança o dedo e\nusa um golpe\nqualquer, ao\nacaso.
+
+[gMoveDescription_MirrorMove] 4499320cf9
+Responde ao ataque\ndo alvo com o\nmesmo golpe.
+
+[gMoveDescription_SelfDestruct] e831344ff2
+Dano enorme, mas\nfaz o usuário\ndesmaiar.
+
+[gMoveDescription_EggBomb] 7009c3c79f
+Arremessa um ovo\ncom força contra o\nalvo.
+
+[gMoveDescription_Lick] 853962b94f
+Lambe com uma\nlíngua comprida.\nPode paralisar.
+
+[gMoveDescription_Smog] 95cfbc5b9f
+Ataque de gás\ntóxico que pode\nenvenenar.
+
+[gMoveDescription_Sludge] 1ab8f49aff
+Arremessa lodo\ncontra o alvo.\nPode envenenar.
+
+[gMoveDescription_BoneClub] 016cd31632
+Bate com um osso.\nPode fazer o alvo\nhesitar.
+
+[gMoveDescription_FireBlast] c848a6e345
+Incinera o que\natinge. Pode\nqueimar.
+
+[gMoveDescription_Waterfall] b721020dc0
+Avança com a força\nde quem sobe\ncachoeiras.
+
+[gMoveDescription_Clamp] 6c6aefc42b
+Prende e aperta o\nalvo por 2 a 5\nturnos.
+
+[gMoveDescription_Swift] dd52c3b69f
+Raios em forma de\nestrela que nunca\nerram.
+
+[gMoveDescription_SkullBash] 0802d0d8dc
+Abaixa a cabeça e\nataca no turno\nseguinte.
+
+[gMoveDescription_SpikeCannon] 37a2983f6c
+Dispara espinhos\nque acertam de 2 a\n5 vezes.
+
+[gMoveDescription_Constrict] 8d2a608135
+Aperta o alvo com\nforça. Pode baixar\na VELOC.
+
+[gMoveDescription_Amnesia] 2dc24f31f8
+Esquece algo e\nsobe muito a DEF.\nESP.
+
+[gMoveDescription_Kinesis] 58dbe1d852
+Distrai o alvo.\nPode baixar a\nPRECISÃO.
+
+[gMoveDescription_SoftBoiled] 688878c0f8
+Recupera até\nmetade dos PS\nmáximos do usuário.
+
+[gMoveDescription_HiJumpKick] d26e6b7368
+Joelhada com pulo.\nSe errar, fere o\nusuário.
+
+[gMoveDescription_Glare] 3e4163a848
+Intimida e assusta\no alvo até\nparalisá-lo.
+
+[gMoveDescription_DreamEater] f531ef2310
+Rouba metade do\ndano de um alvo\nadormecido.
+
+[gMoveDescription_PoisonGas] 0e8bc87672
+Envolve o alvo num\ngás tóxico. Pode\nenvenenar.
+
+[gMoveDescription_Barrage] 3ee172d00a
+Atira objetos\nredondos de 2 a 5\nvezes.
+
+[gMoveDescription_LeechLife] 86e9a1689a
+Um ataque que\nrouba metade do\ndano causado.
+
+[gMoveDescription_LovelyKiss] 44523616db
+Pede um beijo com\ncara feia e faz\ndormir.
+
+[gMoveDescription_SkyAttack] 4a0a731cbc
+Procura pontos\nfracos e ataca no\nturno seguinte.
+
+[gMoveDescription_Transform] d550d37f56
+Muda as células e\nvira uma cópia do\nalvo.
+
+[gMoveDescription_Bubble] 0ba1e7f6a6
+Ataque com bolhas.\nPode baixar a\nVELOC. do alvo.
+
+[gMoveDescription_DizzyPunch] 8e4ad2d2e9
+Um soco ritmado\nque pode confundir\no alvo.
+
+[gMoveDescription_Spore] a98cf5031c
+Nuvem de esporos\nque sempre faz\ndormir.
+
+[gMoveDescription_Flash] 6d28b033ce
+Solta um clarão\nforte que baixa a\nPRECISÃO.
+
+[gMoveDescription_Psywave] aff2e35e12
+Ataca com uma onda\npsíquica de força\nvariada.
+
+[gMoveDescription_Splash] 7c760b4255
+É só um borrifo...\nNão faz nada de\nnada.
+
+[gMoveDescription_AcidArmor] de9beb3b7a
+Liquefaz o corpo\npara subir muito a\nDEFESA.
+
+[gMoveDescription_Crabhammer] 17c9727f64
+Martela com a\npinça. Tem alta\nchance de crítico.
+
+[gMoveDescription_Explosion] 7e1c88ee94
+Dano enorme, mas\nfaz o usuário\ndesmaiar.
+
+[gMoveDescription_FurySwipes] ef0077c424
+Arranha o alvo de\n2 a 5 vezes com\ngarras etc.
+
+[gMoveDescription_Bonemerang] 6542a0e545
+Atira um osso\nbumerangue que\nacerta 2 vezes.
+
+[gMoveDescription_Rest] cba46c4be5
+Dorme 2 turnos e\nrecupera PS e\nstatus.
+
+[gMoveDescription_RockSlide] 2978b618c7
+Arremessa rochas\nenormes. Pode fazer\nhesitar.
+
+[gMoveDescription_HyperFang] f307198ee4
+Ataca com presas\nafiadas. Pode fazer\nhesitar.
+
+[gMoveDescription_Sharpen] c21a670829
+Reduz os polígonos\ne sobe o ATAQUE.
+
+[gMoveDescription_Conversion] 4048db6954
+Muda o tipo do\nusuário para o de\num golpe seu.
+
+[gMoveDescription_TriAttack] 7dc9e0eea4
+Dispara três tipos\nde raio ao mesmo\ntempo.
+
+[gMoveDescription_SuperFang] 84ecbb9a35
+Morde com presas\nafiadas e corta\nmetade dos PS.
+
+[gMoveDescription_Slash] fc39936cb7
+Corta com garras\netc. Tem alta\nchance de crítico.
+
+[gMoveDescription_Substitute] 1ac4c81743
+Cria um boneco\nusando 1/4 dos PS\nmáximos.
+
+[gMoveDescription_Struggle] cd6d13c78a
+Só quando os PP\nacabam. Também\nfere o usuário.
+
+[gMoveDescription_Sketch] a49c3c18f9
+Copia para sempre\no último golpe do\nalvo.
+
+[gMoveDescription_TripleKick] 11c6c6a06c
+Chuta 3 vezes\nseguidas, cada vez\nmais forte.
+
+[gMoveDescription_Thief] 8773188079
+Ao atacar, pode\nroubar o item do\nalvo.
+
+[gMoveDescription_SpiderWeb] c56b35c7c4
+Enreda o alvo para\nque não fuja nem\ntroque.
+
+[gMoveDescription_MindReader] 6f84fd9828
+Lê as ações do\nalvo para o\npróximo golpe\nacertar.
+
+[gMoveDescription_Nightmare] 336609bd91
+Tira 1/4 dos PS de\num alvo adormecido\npor turno.
+
+[gMoveDescription_FlameWheel] 77a6a007c3
+Avanço em chamas\nque pode queimar o\nalvo.
+
+[gMoveDescription_Snore] 1ad7564677
+Um ataque\nbarulhento que só\nfunciona dormindo.
+
+[gMoveDescription_Curse] 92bee4c0b0
+Um golpe que\nfunciona diferente\nno tipo FANTASMA.
+
+[gMoveDescription_Flail] 71937c8220
+Mais dano quanto\nmenos PS o usuário\ntiver.
+
+[gMoveDescription_Conversion2] 0505b40d6e
+Resiste ao tipo do\núltimo ataque\nrecebido.
+
+[gMoveDescription_Aeroblast] f13c801288
+Rajada de ar no\nvácuo. Alta chance\nde crítico.
+
+[gMoveDescription_CottonSpore] da214dcf24
+Esporos grudam no\nalvo e baixam muito\na VELOC.
+
+[gMoveDescription_Reversal] ae22386556
+Mais dano quanto\nmenos PS o usuário\ntiver.
+
+[gMoveDescription_Spite] 94addcd0f7
+Por rancor, corta\nos PP do último\ngolpe do alvo.
+
+[gMoveDescription_PowderSnow] d494db1ab3
+Atinge com neve\ngelada. Pode\ncongelar.
+
+[gMoveDescription_Protect] 5e15d19371
+Evita ataques, mas\npode falhar se\nusado seguido.
+
+[gMoveDescription_MachPunch] b2a53c4ede
+Um soco tão rápido\nque sempre vem\nprimeiro.
+
+[gMoveDescription_ScaryFace] 138c30f4f3
+Faz cara feia e\nbaixa muito a\nVELOC. do alvo.
+
+[gMoveDescription_FaintAttack] 31b2641e89
+Atrai o alvo e\nataca sem nunca\nerrar.
+
+[gMoveDescription_SweetKiss] 095ce26202
+Pede um beijo com\ncara fofa. Pode\nconfundir.
+
+[gMoveDescription_BellyDrum] 73e0b7ee0c
+Leva o ATAQUE ao\nmáximo em troca de\nPS.
+
+[gMoveDescription_SludgeBomb] e860a0398e
+Arremessa lodo\ncontra o alvo.\nPode envenenar.
+
+[gMoveDescription_MudSlap] e30d41e451
+Joga lama na cara\ndo alvo e baixa a\nPRECISÃO.
+
+[gMoveDescription_Octazooka] 5e3e27dc14
+Atira tinta que\nfere e baixa a\nPRECISÃO.
+
+[gMoveDescription_Spikes] 237e5c4090
+Espalha espinhos\nque ferem quem\nentra.
+
+[gMoveDescription_ZapCannon] d9142c35f6
+Forte e sempre\nparalisa, mas tem\npouca PRECISÃO.
+
+[gMoveDescription_Foresight] 0d0844b017
+Anula a esquiva\nextra do alvo.
+
+[gMoveDescription_DestinyBond] 897e77c66b
+Se o usuário\ndesmaiar, o alvo\ndesmaia junto.
+
+[gMoveDescription_PerishSong] ebc37fc75b
+Quem ouve esta\ncanção desmaia em\n3 turnos.
+
+[gMoveDescription_IcyWind] 214ba58ceb
+Um ataque gelado\nque baixa a VELOC.\ndo alvo.
+
+[gMoveDescription_Detect] 5e15d19371
+Evita ataques, mas\npode falhar se\nusado seguido.
+
+[gMoveDescription_BoneRush] 5228f0b75f
+Bate no alvo com\num osso de 2 a 5\nvezes.
+
+[gMoveDescription_LockOn] faaed4ecd9
+Mira no alvo para o\npróximo golpe\nacertar.
+
+[gMoveDescription_Outrage] 909f47f548
+Fúria de 2 a 3\nturnos que confunde\no usuário.
+
+[gMoveDescription_Sandstorm] 876fbb03f3
+Causa uma\ntempestade de areia\npor vários turnos.
+
+[gMoveDescription_GigaDrain] ac53a9380b
+Um ataque que\nrouba metade do\ndano causado.
+
+[gMoveDescription_Endure] 7f4a5e9cd6
+Aguenta 1 turno\ncom pelo menos 1\nPS.
+
+[gMoveDescription_Charm] ba99e582f1
+Encanta o alvo e\nbaixa muito o\nATAQUE dele.
+
+[gMoveDescription_Rollout] 20c36a54c2
+Ataque de 5 turnos,\ncada vez mais\nforte.
+
+[gMoveDescription_FalseSwipe] e2e7d3b325
+Um ataque que\ndeixa o alvo com\npelo menos 1 PS.
+
+[gMoveDescription_Swagger] 4b885ff350
+Confunde o alvo,\nmas sobe muito o\nATAQUE dele.
+
+[gMoveDescription_MilkDrink] 688878c0f8
+Recupera até\nmetade dos PS\nmáximos do usuário.
+
+[gMoveDescription_Spark] ebf1a12dab
+Investida elétrica\nque pode paralisar\no alvo.
+
+[gMoveDescription_FuryCutter] e5ab5b996d
+Um ataque mais\nforte a cada\nacerto seguido.
+
+[gMoveDescription_SteelWing] c3d080dcea
+Atinge o alvo com\nasas duras bem\nabertas.
+
+[gMoveDescription_MeanLook] e99acf7282
+Um olhar malvado\nque impede a fuga.
+
+[gMoveDescription_Attract] e435184e9a
+O sexo oposto fica\ncom menos vontade\nde atacar.
+
+[gMoveDescription_SleepTalk] 55790defb0
+Usa ao acaso um\ngolpe seu enquanto\ndorme.
+
+[gMoveDescription_HealBell] 907ad89946
+Um sino suave que\ncura todos os\nproblemas.
+
+[gMoveDescription_Return] 906c13369a
+Um ataque mais\nforte quanto maior\na amizade.
+
+[gMoveDescription_Present] c5bbe71420
+Um presente que é\numa bomba. Pode\ncurar PS.
+
+[gMoveDescription_Frustration] 9fffdcdc99
+Mais forte se o\nPOKéMON não gosta\ndo TREINADOR.
+
+[gMoveDescription_Safeguard] aa6eb6a994
+Uma força mística\nque impede\nproblemas de\nstatus.
+
+[gMoveDescription_PainSplit] 50f81fef75
+Soma os PS do\nusuário e do alvo\ne divide igual.
+
+[gMoveDescription_SacredFire] 81d476b7ee
+Ataque de fogo\nmístico que pode\nqueimar.
+
+[gMoveDescription_Magnitude] 8f3d0ec16e
+Um tremor de terra\ncom força ao\nacaso.
+
+[gMoveDescription_DynamicPunch] bcb3f5cf41
+Forte e sempre\nconfunde, mas tem\npouca PRECISÃO.
+
+[gMoveDescription_Megahorn] d861945a84
+Uma chifrada brutal\ncom os chifres para\nfrente.
+
+[gMoveDescription_DragonBreath] 5cb1de1713
+Atinge o alvo com\num sopro incrível.
+
+[gMoveDescription_BatonPass] 733f1962fb
+Troca o usuário,\nmas os efeitos\ncontinuam.
+
+[gMoveDescription_Encore] 496f1b1c98
+O alvo repete o\núltimo golpe por 2\na 6 turnos.
+
+[gMoveDescription_Pursuit] 07c69ff862
+Dano maior num alvo\nque está saindo da\nbatalha.
+
+[gMoveDescription_RapidSpin] 0db753d05a
+Gira o corpo bem\nrápido para atingir\no alvo.
+
+[gMoveDescription_SweetScent] 7dbe12fbfc
+Atrai o alvo e\nreduz a esquiva\ndele.
+
+[gMoveDescription_IronTail] 5600cd65a9
+Ataca com cauda\ndura como pedra.\nPode baixar a DEF.
+
+[gMoveDescription_MetalClaw] 45e697f97a
+Ataque com garras\nque pode subir o\nATAQUE.
+
+[gMoveDescription_VitalThrow] d8d88907fb
+O golpe vem por\núltimo, mas nunca\nerra.
+
+[gMoveDescription_MorningSun] 0ad83117e7
+Recupera PS. A\nquantia depende do\nclima.
+
+[gMoveDescription_Synthesis] 0ad83117e7
+Recupera PS. A\nquantia depende do\nclima.
+
+[gMoveDescription_Moonlight] 0ad83117e7
+Recupera PS. A\nquantia depende do\nclima.
+
+[gMoveDescription_HiddenPower] f273792458
+O efeito varia de\nPOKéMON para\nPOKéMON.
+
+[gMoveDescription_CrossChop] 3c38054fed
+Um golpe cruzado\nduplo. Alta chance\nde crítico.
+
+[gMoveDescription_Twister] c5e5544847
+Cria um tornado\nviolento que atinge\no alvo.
+
+[gMoveDescription_RainDance] c7449eb02e
+Sobe o poder dos\ngolpes de ÁGUA por\n5 turnos.
+
+[gMoveDescription_SunnyDay] bd482b8585
+Sobe o poder dos\ngolpes de FOGO por\n5 turnos.
+
+[gMoveDescription_Crunch] 6c3fc4d4ec
+Mastiga com presas\nafiadas. Pode\nbaixar a DEF. ESP.
+
+[gMoveDescription_MirrorCoat] a90fab391a
+Devolve um ataque\nespecial com o\ndobro da força.
+
+[gMoveDescription_PsychUp] a12277333b
+Copia os efeitos do\nalvo para o\nusuário.
+
+[gMoveDescription_ExtremeSpeed] a2ae40102b
+Um ataque\nrapidíssimo e muito\nforte.
+
+[gMoveDescription_AncientPower] c07a4abbca
+Um ataque que pode\nsubir todos os\natributos.
+
+[gMoveDescription_ShadowBall] 9654713b05
+Atira uma massa\nnegra que pode\nbaixar a DEF. ESP.
+
+[gMoveDescription_FutureSight] c83e9e394c
+Concentra o poder\npara atacar 2\nturnos depois.
+
+[gMoveDescription_RockSmash] 5409a8fae3
+Um ataque que\nquebra pedras.\nPode baixar a DEF.
+
+[gMoveDescription_Whirlpool] 6fd9fccaad
+Prende o alvo num\nredemo- inho por 2\na 5 turnos.
+
+[gMoveDescription_BeatUp] b84728c887
+Chama a equipe\npara participar do\nataque.
+
+[gMoveDescription_FakeOut] 6b17e875c9
+Ataca primeiro no\n1º turno e faz o\nalvo hesitar.
+
+[gMoveDescription_Uproar] 46265957bd
+Faz barulho por 2\na 5 turnos e impede\no sono.
+
+[gMoveDescription_Stockpile] fb1730f209
+Acumula força por\naté 3 turnos.
+
+[gMoveDescription_SpitUp] 74af707a43
+Solta a força\nacumulada (quanto\nmais, melhor).
+
+[gMoveDescription_Swallow] 24a445e957
+Absorve a força\nacumulada e\nrecupera PS.
+
+[gMoveDescription_HeatWave] 14187d9f35
+Sopra ar quente no\nalvo. Pode queimar.
+
+[gMoveDescription_Hail] 4189b0adff
+Chama uma chuva de\ngranizo que fere\npor turno.
+
+[gMoveDescription_Torment] 667ec7be1f
+Atormenta o alvo,\nque não repete o\nmesmo golpe.
+
+[gMoveDescription_Flatter] 4841a9498f
+Confunde o alvo,\nmas sobe o AT.\nESP. dele.
+
+[gMoveDescription_WillOWisp] 81d672f18a
+Queima o alvo com\num fogo intenso.
+
+[gMoveDescription_Memento] 30bba07139
+O usuário desmaia e\nbaixa os atributos\ndo alvo.
+
+[gMoveDescription_Facade] fe95fd3b2f
+Sobe o ATAQUE se\ntiver queimadura,\nparalisia etc.
+
+[gMoveDescription_FocusPunch] 7bf25f1ca4
+Um soco fortíssimo.\nFalha se o usuário\nfor atingido.
+
+[gMoveDescription_SmellingSalt] c51348686f
+Forte contra alvos\npara- lisados, mas\nos cura.
+
+[gMoveDescription_FollowMe] 5fda9843f6
+Chama a atenção\npara que só\nataquem o usuário.
+
+[gMoveDescription_NaturePower] 3816e677e5
+O tipo do ataque\nmuda conforme o\nlugar.
+
+[gMoveDescription_Charge] 47b98b226c
+Carrega energia\npara o próximo\ngolpe elétrico.
+
+[gMoveDescription_Taunt] d0fbd270aa
+Provoca o alvo,\nque só pode usar\ngolpes de ataque.
+
+[gMoveDescription_HelpingHand] 39247a8a2e
+Sobe o poder dos\ngolpes do parceiro.
+
+[gMoveDescription_Trick] 1e27657c88
+Engana o alvo e\ntroca os itens\nsegurados.
+
+[gMoveDescription_RolePlay] eb159bfff4
+Imita o alvo e\ncopia a habilidade\ndele.
+
+[gMoveDescription_Wish] e5b2c822ae
+Um desejo que\nrecupera PS.\nDemora a fazer\nefeito.
+
+[gMoveDescription_Assist] cbc3b67be5
+Ataca com um golpe\nqualquer da\nequipe.
+
+[gMoveDescription_Ingrain] 373e3e5afd
+Cria raízes que\ncuram PS. O usuário\nnão pode trocar.
+
+[gMoveDescription_Superpower] 97bc3bcec8
+Sobe muito a força,\nmas baixa os\natributos.
+
+[gMoveDescription_MagicCoat] c72ad141e4
+Devolve efeitos\nespeciais para quem\nos usou.
+
+[gMoveDescription_Recycle] 5b825af63b
+Recicla um item\nusado para usá-lo\nde novo.
+
+[gMoveDescription_Revenge] e46d6b7702
+Fica mais forte se\no usuário já foi\nferido.
+
+[gMoveDescription_BrickBreak] 83d27268e0
+Quebra barreiras\ncomo REFLETIR e\ncausa dano.
+
+[gMoveDescription_Yawn] 09c61c3e8f
+Faz o alvo bocejar\ne dormir no turno\nseguinte.
+
+[gMoveDescription_KnockOff] ca4ef6bcb3
+Derruba o item do\nalvo para que não\no use.
+
+[gMoveDescription_Endeavor] 5d0b71c97b
+Mais forte se os PS\ndo usuário forem\nmenores.
+
+[gMoveDescription_Eruption] 511c12f42c
+Quanto mais PS o\nusuário tiver, maior\no dano.
+
+[gMoveDescription_SkillSwap] 0b826482ae
+O usuário troca de\nhabilidade com o\nalvo.
+
+[gMoveDescription_Imprison] ea8b5de0ea
+Impede o alvo de\nusar os golpes que\no usuário sabe.
+
+[gMoveDescription_Refresh] 134f799789
+Cura envenenamento,\nparalisia ou\nqueimadura.
+
+[gMoveDescription_Grudge] 240f901e8d
+Se desmaiar, zera\nos PP do último\ngolpe do alvo.
+
+[gMoveDescription_Snatch] cb14e2c21f
+Rouba o efeito do\ngolpe que o alvo\nvai usar.
+
+[gMoveDescription_SecretPower] 70b2a7f60f
+Um ataque com\nefeitos que variam\ncom o lugar.
+
+[gMoveDescription_Dive] d83d44eee1
+Mergulha no 1º\nturno e ataca no\nturno seguinte.
+
+[gMoveDescription_ArmThrust] f0373de7f4
+Golpes de braço\nreto que acertam\nde 2 a 5 vezes.
+
+[gMoveDescription_Camouflage] 33de837c83
+Muda o tipo do\nPOKéMON conforme o\nlugar.
+
+[gMoveDescription_TailGlow] 95f11a3bcf
+Solta uma luz que\nsobe muito o AT.\nESP.
+
+[gMoveDescription_LusterPurge] 3c791e1778
+Ataca com uma luz\nforte. Pode baixar\na DEF. ESP.
+
+[gMoveDescription_MistBall] a86700f941
+Ataca com penugem.\nPode baixar o AT.\nESP.
+
+[gMoveDescription_FeatherDance] 0ff14ee345
+Cobre o alvo de\npenas e baixa muito\no ATAQUE.
+
+[gMoveDescription_TeeterDance] 68382c41ea
+Confunde todos os\nPOKéMON em campo.
+
+[gMoveDescription_BlazeKick] c4ec65e03e
+Chute com alta\nchance de crítico.\nPode queimar.
+
+[gMoveDescription_MudSport] cacff98bca
+Se cobre de lama\npara resistir à\neletricidade.
+
+[gMoveDescription_IceBall] 0a3bdf8f5a
+Ataque de 5 turnos\nque fica mais forte\na cada vez.
+
+[gMoveDescription_NeedleArm] f0acaa2107
+Ataca com braços\nde espinho. Pode\nfazer hesitar.
+
+[gMoveDescription_SlackOff] 76f6f9e602
+Fica de boa e\nrecupera metade\ndos PS máximos.
+
+[gMoveDescription_HyperVoice] 36680a9c06
+Ataque barulhento\nque fere com ondas\nsonoras.
+
+[gMoveDescription_PoisonFang] 2ea3c704e0
+Mordida com presas.\nPode envenenar\nfeio.
+
+[gMoveDescription_CrushClaw] eceb9a70d5
+Rasga com garras\nafiadas. Pode\nbaixar a DEFESA.
+
+[gMoveDescription_BlastBurn] 7002ec811b
+Forte, mas o\nusuário fica parado\nno turno seguinte.
+
+[gMoveDescription_HydroCannon] e55031ea5e
+Forte, mas o\nusuário fica parado\nno turno seguinte.
+
+[gMoveDescription_MeteorMash] 30931cccb5
+Um soco como um\nmeteoro. Pode subir\no ATAQUE.
+
+[gMoveDescription_Astonish] d88ee3ea22
+Um ataque que\nassusta e pode\nfazer o alvo\nhesitar.
+
+[gMoveDescription_WeatherBall] f12fd0c695
+O tipo e o poder\nmudam conforme o\nclima.
+
+[gMoveDescription_Aromatherapy] 546a6ecba1
+Um aroma suave que\ncura todos os\nproblemas.
+
+[gMoveDescription_FakeTears] 8f36162be0
+Finge chorar e\nbaixa muito a DEF.\nESP. do alvo.
+
+[gMoveDescription_AirCutter] c1b5ac0262
+Corta com vento\nafiado. Alta chance\nde crítico.
+
+[gMoveDescription_Overheat] 08d8aeaad1
+Ataque com força\ntotal, mas baixa\nmuito o AT. ESP.
+
+[gMoveDescription_OdorSleuth] 0d0844b017
+Anula a esquiva\nextra do alvo.
+
+[gMoveDescription_RockTomb] 05263ebfb8
+Prende o alvo com\npedras e baixa a\nVELOC.
+
+[gMoveDescription_SilverWind] 2addbc7798
+Um ataque de pó\nque pode subir os\natributos.
+
+[gMoveDescription_MetalSound] c25879910b
+Um ruído horrível\nque baixa muito a\nDEF. ESP.
+
+[gMoveDescription_GrassWhistle] 32dc0c64d6
+Faz o alvo dormir\ncom uma melodia\ngostosa.
+
+[gMoveDescription_Tickle] f3bb292b2f
+Faz o alvo rir e\nbaixa o ATAQUE e a\nDEFESA.
+
+[gMoveDescription_CosmicPower] a17cdf088f
+Sobe a DEFESA e a\nDEF. ESP. com um\npoder místico.
+
+[gMoveDescription_WaterSpout] 511c12f42c
+Mais dano quanto\nmais PS o usuário\ntiver.
+
+[gMoveDescription_SignalBeam] 9356138077
+Um raio estranho\nque pode confundir\no alvo.
+
+[gMoveDescription_ShadowPunch] 3cc2e36144
+Um soco das\nsombras que não dá\npara desviar.
+
+[gMoveDescription_Extrasensory] 2ef886e623
+Um poder estranho\nque pode fazer o\nalvo hesitar.
+
+[gMoveDescription_SkyUppercut] 43e80c2680
+Um gancho dado\ncomo se pulasse\npara o céu.
+
+[gMoveDescription_SandTomb] 971946c0f5
+Prende o alvo em\nareia movediça por\n2 a 5 turnos.
+
+[gMoveDescription_SheerCold] fe8f75e2fa
+Um ataque gelado\nque, se acertar,\nnocauteia.
+
+[gMoveDescription_MuddyWater] 02e509fba0
+Ataca com água\nbarrenta. Pode\nbaixar a PRECISÃO.
+
+[gMoveDescription_BulletSeed] 59f544bc5c
+Dispara de 2 a 5\nsementes seguidas\nno alvo.
+
+[gMoveDescription_AerialAce] 7bf173fa9d
+Um ataque\nrapidíssimo que não\ndá para desviar.
+
+[gMoveDescription_IcicleSpear] a4879ddcfd
+Dispara de 2 a 5\npingentes de gelo\nseguidos.
+
+[gMoveDescription_IronDefense] baf4ff5f30
+Endurece o corpo\npara subir muito a\nDEFESA.
+
+[gMoveDescription_Block] 5a3ea714ae
+Fecha o caminho do\nalvo para impedir a\nfuga.
+
+[gMoveDescription_Howl] 90ad709a84
+Uiva para se animar\ne sobe o ATAQUE.
+
+[gMoveDescription_DragonClaw] 6b962d4337
+Corta o alvo com\ngarras afiadas.
+
+[gMoveDescription_FrenzyPlant] 1dc42b8a96
+Forte, mas o\nusuário fica parado\nno turno seguinte.
+
+[gMoveDescription_BulkUp] 7a00345a54
+Infla os músculos e\nsobe o ATAQUE e a\nDEFESA.
+
+[gMoveDescription_Bounce] cdb0ea0e05
+Pula e cai no turno\nseguinte. Pode\nparalisar.
+
+[gMoveDescription_MudShot] db11e7d9b0
+Atira lama no alvo\ne baixa a VELOC.
+
+[gMoveDescription_PoisonTail] 7e0f68e914
+Alta chance de\ncrítico. Pode\nenvenenar.
+
+[gMoveDescription_Covet] d94b1481de
+Pede com jeitinho o\nitem que o alvo\nsegura.
+
+[gMoveDescription_VoltTackle] 613c23b440
+Investida arriscada\nque fere um pouco\no usuário.
+
+[gMoveDescription_MagicalLeaf] fa7d708f70
+Ataca com uma\nfolha estranha que\nnunca erra.
+
+[gMoveDescription_WaterSport] b38b6ab829
+Se encharca para\nresistir ao fogo.
+
+[gMoveDescription_CalmMind] 71fc4a769c
+Concentra a mente e\nsobe o AT. ESP. e\na DEF. ESP.
+
+[gMoveDescription_LeafBlade] 9f9f9d6000
+Corta com uma\nfolha afiada. Alta\nchance de crítico.
+
+[gMoveDescription_DragonDance] 47470ba8ad
+Uma dança mística\nque sobe ATAQUE e\nVELOC.
+
+[gMoveDescription_RockBlast] fbdf20373a
+Arremessa rochas no\nalvo de 2 a 5\nvezes seguidas.
+
+[gMoveDescription_ShockWave] 4ce38f4602
+Um ataque elétrico\nrápido que não dá\npara desviar.
+
+[gMoveDescription_WaterPulse] 9868a5447a
+Ataca com ondas\nultras- sônicas.\nPode confundir.
+
+[gMoveDescription_DoomDesire] e322b7e7d4
+Chama a luz do sol\npara atacar 2\nturnos depois.
+
+[gMoveDescription_PsychoBoost] 08d8aeaad1
+Ataque com força\ntotal, mas baixa\nmuito o AT. ESP.

@@ -1,0 +1,233 @@
+[sEasyChatWord_Meets] 348c29f9cb width=72
+ENCONTRA
+
+[sEasyChatWord_Concede] a45a9e2c7a width=72
+CEDE
+
+[sEasyChatWord_Give] a5fae5b4e2 width=72
+DAR
+
+[sEasyChatWord_Gives] 1a07becab1 width=72
+DÁ
+
+[sEasyChatWord_Played] 03598adb2c width=72
+JOGOU
+
+[sEasyChatWord_Plays] e24caa3345 width=72
+JOGA
+
+[sEasyChatWord_Collect] 88b53a3018 width=72
+JUNTAR
+
+[sEasyChatWord_Walking] a7473727c5 width=72
+ANDANDO
+
+[sEasyChatWord_Walks] 93065bd1a9 width=72
+ANDA
+
+[sEasyChatWord_Says] d9ee397507 width=72
+DIZ
+
+[sEasyChatWord_Went] f64d6d1608 width=72
+FOI
+
+[sEasyChatWord_Said] b40daa8a8b width=72
+DISSE
+
+[sEasyChatWord_WakeUp] 0e07674988 width=72
+ACORDAR
+
+[sEasyChatWord_WakesUp] 19f5fc1803 width=72
+ACORDA
+
+[sEasyChatWord_Angers] 4a9dbf9e61 width=72
+IRRITA
+
+[sEasyChatWord_Teach] 02c534f2f9 width=72
+ENSINAR
+
+[sEasyChatWord_Teaches] a620a44bbe width=72
+ENSINA
+
+[sEasyChatWord_Please] 03657eb5a2 width=72
+POR FAVOR
+
+[sEasyChatWord_Learn] 9345269c1a width=72
+APRENDER
+
+[sEasyChatWord_Change] 07b1468122 width=72
+MUDAR
+
+[sEasyChatWord_Story] 64ed8dd185 width=72
+HISTÓRIA
+
+[sEasyChatWord_Trust] 7e826f7af3 width=72
+CONFIAR
+
+[sEasyChatWord_Lavish] aceb8fbb40 width=72
+ESBANJAR
+
+[sEasyChatWord_Listens] b267c903c4 width=72
+ESCUTA
+
+[sEasyChatWord_Hearing] 066e3aeecc width=72
+OUVINDO
+
+[sEasyChatWord_Trains] d6be0c4966 width=72
+TREINA
+
+[sEasyChatWord_Choose] 9fd8325fca width=72
+ESCOLHER
+
+[sEasyChatWord_Come] 27edce01a5 width=72
+VIR
+
+[sEasyChatWord_Came] 75f5f5633f width=72
+VEIO
+
+[sEasyChatWord_Search] a62a7a3d23 width=72
+PROCURAR
+
+[sEasyChatWord_Make] 5f4395a75c width=72
+FAZER
+
+[sEasyChatWord_Cause] 5b4f5ac2ca width=72
+CAUSAR
+
+[sEasyChatWord_Know] 36d7bfbbb6 width=72
+SABER
+
+[sEasyChatWord_Knows] 6c52a9f35e width=72
+SABE
+
+[sEasyChatWord_Refuse] cfe7187ddd width=72
+RECUSAR
+
+[sEasyChatWord_Stores] 8406f68746 width=72
+GUARDA
+
+[sEasyChatWord_Brag] 526d008b8a width=72
+GABAR
+
+[sEasyChatWord_Ignorant] 36a84c31d4 width=72
+IGNORANTE
+
+[sEasyChatWord_Thinks] c9fb6d4b97 width=72
+ACHA
+
+[sEasyChatWord_Believe] f970be348c width=72
+ACREDITAR
+
+[sEasyChatWord_Slide] f0a6df9ec7 width=110
+ESCORREGADOR
+
+[sEasyChatWord_Eats] d2ac4fe694 width=72
+COME
+
+[sEasyChatWord_Use] 7dcf46a0ef width=72
+USAR
+
+[sEasyChatWord_Uses] b4cd077d7d width=72
+USA
+
+[sEasyChatWord_Using] b0138e4f9d width=72
+USANDO
+
+[sEasyChatWord_Couldnt] f94c813993 width=72
+NÃO PÔDE
+
+[sEasyChatWord_Capable] 0b994acb9f width=72
+CAPAZ
+
+[sEasyChatWord_Disappear] 03690b8db1 width=72
+SUMIR
+
+[sEasyChatWord_Appear] 0ec30b68ca width=72
+APARECER
+
+[sEasyChatWord_Throw] bb85491176 width=72
+JOGAR
+
+[sEasyChatWord_Worry] 4383a6b2a6 width=72
+PREOCUPAR
+
+[sEasyChatWord_Slept] d954494ffb width=72
+DORMIU
+
+[sEasyChatWord_Sleep] 76995f08e2 width=72
+DORMIR
+
+[sEasyChatWord_Release] f73b278fda width=72
+SOLTAR
+
+[sEasyChatWord_Drinks] a5f798ed8e width=72
+BEBE
+
+[sEasyChatWord_Runs] 0558cf1f34 width=72
+CORRE
+
+[sEasyChatWord_Run] ad173e04d8 width=72
+CORRER
+
+[sEasyChatWord_Works] e576403823 width=72
+TRABALHA
+
+[sEasyChatWord_Working] 92263e0878 width=72
+TRABALHANDO
+
+[sEasyChatWord_Talking] d38164301c width=72
+FALANDO
+
+[sEasyChatWord_Talk] 911e4cb35f width=72
+FALAR
+
+[sEasyChatWord_Sink] 70616ea46c width=72
+AFUNDAR
+
+[sEasyChatWord_Smack] 422e445dd2 width=72
+PANCADA
+
+[sEasyChatWord_Pretend] 8da8a9b8b8 width=72
+FINGIR
+
+[sEasyChatWord_Praise] 7bc7cd9bad width=72
+ELOGIAR
+
+[sEasyChatWord_Overdo] 543f16ed7a width=72
+EXAGERAR
+
+[sEasyChatWord_Show] 40ae6fd23e width=72
+MOSTRAR
+
+[sEasyChatWord_Looks] 61c4487d7c width=72
+PARECE
+
+[sEasyChatWord_Sees] 6fed7a760a width=72
+VÊ
+
+[sEasyChatWord_Seek] f2bfda8167 width=72
+BUSCAR
+
+[sEasyChatWord_Own] 3f5bd9a4b9 width=72
+TER
+
+[sEasyChatWord_Take] 06614e39f2 width=72
+PEGAR
+
+[sEasyChatWord_Allow] 2b95120ccb width=72
+DEIXAR
+
+[sEasyChatWord_Forget] 7b025f3e0b width=72
+ESQUECER
+
+[sEasyChatWord_Forgets] 67f6b8b829 width=72
+ESQUECE
+
+[sEasyChatWord_Appears] eea9ed4fd7 width=72
+APARECE
+
+[sEasyChatWord_Faint] 0b752a4240 width=72
+DESMAIAR
+
+[sEasyChatWord_Fainted] e87dd0aec8 width=72
+DESMAIOU

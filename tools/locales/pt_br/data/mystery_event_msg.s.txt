@@ -1,0 +1,23 @@
+[sText_MysteryGiftStampCard] bdb81b4766
+Obrigado por usar o sistema do\nCARTÃO DE SELOS.\pFaltam {STR_VAR_1} selos pra\ncompletar o seu CARTÃO DE SELOS.$
+
+[sText_FullParty] 872c05e245
+Ih, parece que a sua equipe\ntá cheia.\pGuarde um POKéMON no PC\ne volte aqui.$
+
+[sText_MysteryGiftBattleCountCard] cec5d57755
+Obrigado por usar o sistema de\nPRESENTE MISTERIOSO.\pO seu CARTÃO DE BATALHAS guarda\no placar das batalhas contra\lTREINADORES com o mesmo CARTÃO.\pProcure e enfrente TREINADORES\nque tenham o mesmo CARTÃO.\pDá pra ver o ranking geral\nnas NOTÍCIAS.\pExperimente!$
+
+[sText_MysteryGiftBattleCountCard_2] 167eaf1c9f
+Obrigado por usar o sistema de\nPRESENTE MISTERIOSO.\pParabéns!\pVocê ganhou um prêmio por\nvencer três batalhas!\pTomara que isso te anime a\nbatalhar ainda mais.$
+
+[sText_AuroraTicket1] 4742421319
+Obrigado por usar o sistema de\nPRESENTE MISTERIOSO.\pVocê deve ser {PLAYER}.\nTem um bilhete aqui pra você.$
+
+[sText_AuroraTicketGot] d213ee074c
+Obrigado por usar o sistema de\nPRESENTE MISTERIOSO.$
+
+[sText_MysticTicket2] 4742421319
+Obrigado por usar o sistema de\nPRESENTE MISTERIOSO.\pVocê deve ser {PLAYER}.\nTem um bilhete aqui pra você.$
+
+[sText_MysticTicketGot] d213ee074c
+Obrigado por usar o sistema de\nPRESENTE MISTERIOSO.$

@@ -1,0 +1,2 @@
+[PewterCity_Text_SwitchedShoesWithRunningShoes] b1bbbe2394
+{PLAYER} trocou os sapatos pelo\nTÊNIS DE CORRER.$

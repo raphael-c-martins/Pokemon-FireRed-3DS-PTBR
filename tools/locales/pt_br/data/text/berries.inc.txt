@@ -1,0 +1,122 @@
+[PetalburgCity_Gym_Text_GiveEnigmaBerry] 7b3377b938
+PAPAI: “Oi, {PLAYER}!\pConsegui uma FRUTA rara e\nquero dar de presente pra você!”$
+
+[Route104_Text_PlantBerriesInSoilTakeThis] a9cdacbacb
+Pode pegar à vontade as FRUTAS\nque crescem na terra fofa, mas…\pDeixar uma plantada no mesmo\nlugar é questão de educação.\pTome, vou dividir isto com você.$
+
+[Route104_Text_TrainersOftenMakeMonHoldBerries] a3deec0d6c
+Pelo jeito, você é TREINADOR, né?\pTREINADORES costumam dar FRUTAS\npara seus POKéMON segurarem.\pPlantar ou usar fica a seu critério.$
+
+[Route111_Text_WateredPlantsEveryDayTakeBerry] 66df3ddf5a
+Eu sempre regava as plantas e\nas flores brotaram aos montes!\pE aí deu um montão de FRUTAS!\pAqui!\nPode ficar com esta.$
+
+[Route111_Text_TryToMakeRedPokeblock] da84b07c5f
+Vou fazer um POKéBLOCO vermelho!\nDê o seu melhor também,\l{STR_VAR_1}!$
+
+[Route111_Text_WhatColorBerriesToLookForToday] 208ff3300e
+Que cor de FRUTA será que eu\nprocuro hoje?$
+
+[Route114_Text_GatheringBerriesForContest] 399b0a6e7e
+Estou juntando FRUTAS para vencer\nos CONCURSOS POKéMON.\pSe quiser, divido com você!$
+
+[Route114_Text_GoodLuckToYouToo] b988e60dfa
+Boa sorte para você também!$
+
+[Route114_Text_WhatBerriesShouldIPlantToday] 6fa8c02aae
+Qual FRUTA devo plantar hoje…\nE que cor de POKéBLOCO fazer…\pAté escolher já é divertido.$
+
+[Route120_Text_PokeblocksExpressionOfLove] 5b49d6f168
+Um POKéBLOCO que sai quando você\nagita o estojo…\pE o POKéMON que pega no ar\ne come tudinho…\pIsso é amor, não é?$
+
+[Route120_Text_YouUnderstandTakeThis] 677f81eaef
+Sim, sim!\nSabia que você ia entender!\pFique com isto.$
+
+[Route120_Text_OwnImpressionsImportantTakeThis] 069b2cb210
+Entendo…\nMas ter opinião própria também\lé importante. Pegue isto.$
+
+[Route120_Text_BerryIsRareRaiseItWithCare] 160ee84e04
+Essa FRUTA parece ser bem rara,\nentão cuide dela com carinho!$
+
+[Route120_Text_IllGetMoreBerriesFromBerryMaster] 7711497d06
+Vou pedir mais FRUTAS ao\nMESTRE DAS FRUTAS depois.$
+
+[LilycoveCity_Text_BerrySuitsYou] 3efdf37124
+Pois é…\pAssim como um terno combina comigo,\na brisa combina com o mar,\le uma FRUTA combina com você…\pPor que será?$
+
+[LilycoveCity_Text_BecauseYoureTrainer] 2a3bfbc219
+Com certeza é porque…\pVocê é um TREINADOR!$
+
+[LilycoveCity_Text_PokeblocksSuitPokemon] 44c393e424
+Pois é…\pAssim como simplicidade combina\ncomigo, POKéBLOCOS combinam\lcom POKéMON.$
+
+[Route123_BerryMastersHouse_Text_YoureDeservingOfBerry] bf8826943b
+Me chamam de MESTRE DAS FRUTAS.\pCultivo FRUTAS e saio distribuindo\npara encher o mundo inteiro com\lflores maravilhosas!\pVou dar uma FRUTA pra você também!$
+
+[Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother] f89ddf18cf
+Ora, não faça cerimônia!\nLeve mais uma!$
+
+[Route123_BerryMastersHouse_Text_VisitPrettyPetalFlowerShop] e8d31ed8b5
+Visite também a floricultura\nBELAS PÉTALAS, perto de RUSTBORO.\pVamos encher o mundo de flores!$
+
+[Route123_BerryMastersHouse_Text_DoneForToday] 9e731b6c41
+Por hoje já deu.\nVolte outro dia!\pVamos encher o mundo de flores!$
+
+[Route123_BerryMastersHouse_Text_HeardAGoodSayingLately] 53e0c29cb3
+O jeito do meu marido cultivar\nFRUTAS é o melhor do mundo!\pTenho muito orgulho dele.\pAliás, você ouviu alguma frase\nbonita ultimamente?$
+
+[Route123_BerryMastersHouse_Text_InspirationalTakeThis] ac705ddd2a
+Oh! Que frase inspiradora!\nFiquei até emocionada!\pTome, pode levar isto!$
+
+[Route123_BerryMastersHouse_Text_GoodSayingTakeThis] cbb58522cf
+Oh! Uma ótima frase mesmo!\nVocê manda bem!\pTome, pode levar isto!$
+
+[Route123_BerryMastersHouse_Text_JoyNeverGoesOutOfMyLife] e739e98003
+Nossos quatro netos vão superar\naté o avô e ser grandes figuras!\pA alegria nunca falta na minha vida!$
+
+[Route123_BerryMastersHouse_Text_Ah] beb211389b
+Humm…$
+
+[Route104_PrettyPetalFlowerShop_Text_ThisIsPrettyPetalFlowerShop] 5a48014fa9
+Olá!\pEsta é a floricultura BELAS PÉTALAS,\nespalhando flores pelo mundo!$
+
+[Route104_PrettyPetalFlowerShop_Text_LearnAboutBerries] 088ec950e8
+{PLAYER}{KUN}, quer aprender sobre\nas FRUTAS?$
+
+[Route104_PrettyPetalFlowerShop_Text_IntroLearnAboutBerries] 001c5f5ddd
+Seu nome é…\p{PLAYER}{KUN}, né?\nQue nome lindo!\l{PLAYER}{KUN}, quer saber das FRUTAS?$
+
+[Route104_PrettyPetalFlowerShop_Text_BerriesExplanation] bb539fe805
+FRUTAS crescem às vezes em\nterra fofa e escura.\lE sabe…\pQuando colher, plante uma de volta!\pAssim, daquela FRUTA sai um broto,\nque vira caule, dá flor\le gera novas FRUTAS!\pMultiplicar flores assim e cobrir\no mundo inteiro com elas\lé o meu grande sonho!\pEntão, {PLAYER}{KUN}, plante FRUTAS e\nencha o mundo de flores também!$
+
+[Route104_PrettyPetalFlowerShop_Text_FlowersBringHappiness] 264229130c
+As flores trazem tanta alegria\npara a gente, não é?$
+
+[Route104_PrettyPetalFlowerShop_Text_YouCanHaveThis] 83e72ecc08
+Olá!\pQuanto mais você cuida das flores,\nmais lindas elas desabrocham.\pDeu vontade de cuidar também, né?\nPode ficar com isto!$
+
+[Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation] 2671b02979
+Regue suas FRUTAS com o regador\nconforme forem crescendo!\pAh, e sabia?\pSe deixar uma FRUTA por muito tempo,\nela acaba caindo no chão.\lMas aí nasce outro broto dela!\pIncrível, né?\nÉ a força da vida agindo!$
+
+[Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers] 96d23e10d2
+Estou seguindo o exemplo das minhas\nirmãs e cultivando flores!\pAqui! É pra você!$
+
+[Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries] e8d1f1bd79
+Dá pra plantar FRUTAS para crescerem\nou dá-las a um POKéMON.\pMas parece que agora existe uma\nmáquina que mistura várias FRUTAS\le faz docinhos de POKéMON!\pEu também quero docinhos!$
+
+[SootopolisCity_Text_NameIsKiriHaveOneOfThese] 1c0fbf3df5
+{STR_VAR_1}, qual é o seu nome?\p… … …\nAh, que legal!\pO meu nome é KIRI.\pPapai e mamãe escolheram desejando\nque eu crescesse saudável e me\ltornasse uma garota de bom coração!\pToma isto aqui, {STR_VAR_1}!$
+
+[SootopolisCity_Text_GiveYouThisBerryToo] b3842e3ade
+E pra {STR_VAR_1}, a KIRI também\nvai dar esta FRUTA que ela adora!$
+
+[SootopolisCity_Text_WhatKindOfWishInYourName] 57c5d1c788
+Que desejo existe por trás do\nnome de {STR_VAR_1}?$
+
+[SootopolisCity_Text_LikeSeasonBornIn] 245bddf776
+Primavera, verão, outono, inverno.\nQuem nasce na primavera ama a\lprimavera e quem nasce no verão…?$
+
+[SootopolisCity_Text_ThenILoveAutumn] be07cee32a
+Então a KIRI nasceu no outono,\npor isso adora o outono!\pDe qual estação {STR_VAR_1} gosta?$
+
+[SootopolisCity_Text_OhDoesntMatter] e18f9d5c91
+Ah…\nEntão não tem nada a ver…\pQuanta coisa ainda quero descobrir!$

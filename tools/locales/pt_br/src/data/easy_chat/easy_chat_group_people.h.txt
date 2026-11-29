@@ -1,0 +1,224 @@
+[sEasyChatWord_Opponent] 9749741ff0 width=72
+OPONENTE
+
+[sEasyChatWord_I] ca73ab6556 width=72
+EU
+
+[sEasyChatWord_You] af319eaa7d width=72
+VOCÊ
+
+[sEasyChatWord_Yours] 25b8673c57 width=72
+SEU
+
+[sEasyChatWord_Son] e01927c1e5 width=72
+FILHO
+
+[sEasyChatWord_Your] 44f8ed00b3 width=72
+TEU
+
+[sEasyChatWord_Youre] 2655b4a3c4 width=72
+VOCÊ É
+
+[sEasyChatWord_Youve] d758a8e5cc width=72
+VOCÊ TEM
+
+[sEasyChatWord_Mother] e84950a2fd width=72
+MÃE
+
+[sEasyChatWord_Grandfather] 6c0d6831f5 width=72
+AVÔ
+
+[sEasyChatWord_Uncle] bb2f5307be width=72
+TIO
+
+[sEasyChatWord_Father] 0128860a58 width=72
+PAI
+
+[sEasyChatWord_Boy] 0858b75d3b width=72
+GAROTO
+
+[sEasyChatWord_Adult] e48969c468 width=72
+ADULTO
+
+[sEasyChatWord_Brother] bde0dc2907 width=72
+IRMÃO
+
+[sEasyChatWord_Sister] d14baf2654 width=72
+IRMÃ
+
+[sEasyChatWord_Grandmother] 778aef8293 width=72
+AVÓ
+
+[sEasyChatWord_Aunt] 6f24627ca6 width=72
+TIA
+
+[sEasyChatWord_Parent] f14bb8d473 width=72
+PAIS
+
+[sEasyChatWord_Man] 56ceb16862 width=72
+HOMEM
+
+[sEasyChatWord_Me] b4d362cfcf width=72
+MIM
+
+[sEasyChatWord_Girl] 333d234676 width=72
+GAROTA
+
+[sEasyChatWord_Babe] 53110bf724 width=72
+GATINHA
+
+[sEasyChatWord_Family] d77ba39cee width=72
+FAMÍLIA
+
+[sEasyChatWord_Her] 0fb91ddda3 width=72
+ELA
+
+[sEasyChatWord_Him] e91e1b3075 width=72
+ELE
+
+[sEasyChatWord_He] f089f13a04 width=72
+ELE
+
+[sEasyChatWord_Place] 1127ccbfa2 width=72
+LUGAR
+
+[sEasyChatWord_Daughter] 8426078482 width=72
+FILHA
+
+[sEasyChatWord_His] 9cd673a96e width=72
+DELE
+
+[sEasyChatWord_Hes] f92cd7e199 width=72
+ELE É
+
+[sEasyChatWord_Arent] 85c642038f width=72
+NÃO SÃO
+
+[sEasyChatWord_Siblings] 22d61b8ddc width=72
+IRMÃOS
+
+[sEasyChatWord_Kid] 1c5040a41d width=72
+CRIANÇA
+
+[sEasyChatWord_Children] 5d5bd101ec width=72
+CRIANÇAS
+
+[sEasyChatWord_Mr] c55fb312c6 width=72
+SR.
+
+[sEasyChatWord_Mrs] 7c20675f03 width=72
+SRA.
+
+[sEasyChatWord_Myself] 0083d0a825 width=72
+EU MESMO
+
+[sEasyChatWord_IWas] 64eb7e190a width=72
+EU ERA
+
+[sEasyChatWord_ToMe] 9c1b85fc23 width=72
+PARA MIM
+
+[sEasyChatWord_My] 83b07b919d width=72
+MEU
+
+[sEasyChatWord_IAm] f1c5def963 width=72
+EU SOU
+
+[sEasyChatWord_Ive] f74bf76b33 width=72
+EU TENHO
+
+[sEasyChatWord_Who] 66be473b78 width=72
+QUEM
+
+[sEasyChatWord_Someone] ba303ef75f width=72
+ALGUÉM
+
+[sEasyChatWord_WhoWas] cd138323db width=72
+QUEM ERA
+
+[sEasyChatWord_ToWhom] 7c36154249 width=72
+PARA QUEM
+
+[sEasyChatWord_Whose] bb9781f09e width=72
+DE QUEM
+
+[sEasyChatWord_WhoIs] dfd972853a width=72
+QUEM É
+
+[sEasyChatWord_Its] b2c8c78bbb width=72
+É
+
+[sEasyChatWord_Lady] 4ad5b57870 width=72
+MOÇA
+
+[sEasyChatWord_Friend] 1ea03fc165 width=72
+AMIGO
+
+[sEasyChatWord_Ally] f5802d0c76 width=72
+ALIADO
+
+[sEasyChatWord_Person] 1a25d6db02 width=72
+PESSOA
+
+[sEasyChatWord_Dude] 71352f97dc
+CARA
+
+[sEasyChatWord_They] 723524b052 width=72
+ELES
+
+[sEasyChatWord_TheyWere] 9a816cfde3 width=72
+ELES ERAM
+
+[sEasyChatWord_ToThem] 8e80bdf536 width=72
+PARA ELES
+
+[sEasyChatWord_Their] bcdc44c286 width=72
+DELES
+
+[sEasyChatWord_Theyre] 467f8f8385 width=72
+ELES SÃO
+
+[sEasyChatWord_Theyve] 1f72576cfc width=72
+ELES TÊM
+
+[sEasyChatWord_We] 114aef5274 width=72
+NÓS
+
+[sEasyChatWord_Been] f90466bbf0 width=72
+ESTIVE
+
+[sEasyChatWord_ToUs] c711572874 width=72
+PARA NÓS
+
+[sEasyChatWord_Our] ff57d6a9d0 width=72
+NOSSO
+
+[sEasyChatWord_WeAre] 9bd5e5144f width=72
+NÓS SOMOS
+
+[sEasyChatWord_Rival] fc89e199b4 width=72
+RIVAL
+
+[sEasyChatWord_Weve] e8f0dd4eb0 width=72
+NÓS TEMOS
+
+[sEasyChatWord_Woman] 4de964a1b9 width=72
+MULHER
+
+[sEasyChatWord_She] 71ec162334 width=72
+ELA
+
+[sEasyChatWord_SheWas] d7dbe9852d width=72
+ELA ERA
+
+[sEasyChatWord_ToHer] 8c3c8ce3e4 width=72
+PARA ELA
+
+[sEasyChatWord_Hers] 6d40e13103 width=72
+DELA
+
+[sEasyChatWord_SheIs] 600ea2ab6c width=72
+ELA É
+
+[sEasyChatWord_Some] 9313a4b219 width=72
+ALGUNS

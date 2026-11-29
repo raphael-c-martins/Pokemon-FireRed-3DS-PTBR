@@ -1,0 +1,5 @@
+[TwoIsland_House_Text_TutorWhichMon] af92a75bff
+Qual POKéMON vai ter aula?$
+
+[TwoIsland_House_Text_TeachWhichMove] d4c4f66972
+Que golpe eu devo ensinar?$

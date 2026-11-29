@@ -1,0 +1,134 @@
+[sEasyChatWord_Chores] 2263d31542 width=72
+TAREFAS
+
+[sEasyChatWord_Home] 7731962fb1 width=72
+CASA
+
+[sEasyChatWord_Money] 6bfef49ec2 width=72
+DINHEIRO
+
+[sEasyChatWord_Allowance] aef09d0b13 width=72
+MESADA
+
+[sEasyChatWord_Bath] 07cef740c7 width=72
+BANHO
+
+[sEasyChatWord_Conversation] 2897a7efa1 width=72
+CONVERSA
+
+[sEasyChatWord_School] ce10ad44f3 width=72
+ESCOLA
+
+[sEasyChatWord_Commemorate] 9cf18866b0 width=72
+CELEBRAR
+
+[sEasyChatWord_Habit] 9db13b49a0 width=72
+HÁBITO
+
+[sEasyChatWord_Group] ea5a383494 width=72
+GRUPO
+
+[sEasyChatWord_Word] 986b96d045 width=72
+PALAVRA
+
+[sEasyChatWord_Store] a022ae64c8 width=72
+LOJA
+
+[sEasyChatWord_Service] 5f5cdfd63a width=72
+SERVIÇO
+
+[sEasyChatWord_Work] ebc6242725 width=72
+TRABALHO
+
+[sEasyChatWord_System] 29d43743c4 width=72
+SISTEMA
+
+[sEasyChatWord_Train] 0cfd28214c width=72
+TREM
+
+[sEasyChatWord_Class] bb95f17d92 width=72
+AULA
+
+[sEasyChatWord_Lessons] cc12839571 width=72
+LIÇÕES
+
+[sEasyChatWord_Information] b8ff98db93 width=72
+INFORMAÇÃO
+
+[sEasyChatWord_Living] 0e36bc5e95 width=72
+VIVER
+
+[sEasyChatWord_Teacher] a4e8dcd362 width=72
+PROFESSOR
+
+[sEasyChatWord_Tournament] 48860f9260 width=72
+TORNEIO
+
+[sEasyChatWord_Letter] 6dda178917 width=72
+CARTA
+
+[sEasyChatWord_Event] 7c90977a1d width=72
+EVENTO
+
+[sEasyChatWord_Digital] 3260cdea5a width=72
+DIGITAL
+
+[sEasyChatWord_Test] 984816fd32 width=72
+PROVA
+
+[sEasyChatWord_DeptStore] 2deaeecc3c width=72
+MAGAZINE
+
+[sEasyChatWord_Television] 9520661f5d width=72
+TELEVISÃO
+
+[sEasyChatWord_Phone] 34139ab68d width=72
+TELEFONE
+
+[sEasyChatWord_Item] e849c5f964 width=72
+ITEM
+
+[sEasyChatWord_Name] a9d371451b width=72
+NOME
+
+[sEasyChatWord_News] 9f621eb5fd width=72
+NOTÍCIAS
+
+[sEasyChatWord_Popular] 18b9eed74b width=72
+POPULAR
+
+[sEasyChatWord_Party] aa17c13223 width=72
+FESTA
+
+[sEasyChatWord_Study] 8dc71f9da2 width=72
+ESTUDAR
+
+[sEasyChatWord_Machine] 1d6e327716 width=72
+MÁQUINA
+
+[sEasyChatWord_Mail] 0d8e8b084c width=72
+CORREIO
+
+[sEasyChatWord_Message] cfc6df9231 width=72
+MENSAGEM
+
+[sEasyChatWord_Promise] 90630d91cd width=72
+PROMESSA
+
+[sEasyChatWord_Dream] 7765286b20 width=72
+SONHO
+
+[sEasyChatWord_Kindergarten] fb8d481747 width=72
+JARDIM
+
+[sEasyChatWord_Life] 13a0b72ce4 width=72
+VIDA
+
+[sEasyChatWord_Radio] dc282bb7d7 width=72
+RÁDIO
+
+[sEasyChatWord_Rental] 11a17a4910 width=72
+ALUGUEL
+
+[sEasyChatWord_World] 1a5db92679 width=72
+MUNDO

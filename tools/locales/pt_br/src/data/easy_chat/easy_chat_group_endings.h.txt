@@ -1,0 +1,206 @@
+[sEasyChatWord_Will] 7389d63e2f width=72
+VAI
+
+[sEasyChatWord_WillBeHere] 8dbe7d0ac2 width=72
+ESTARÁ AQUI
+
+[sEasyChatWord_Or] f579c52396 width=72
+OU
+
+[sEasyChatWord_Times] 098fa67dec width=72
+VEZES
+
+[sEasyChatWord_Wonder] 336a115f4d width=72
+SERÁ
+
+[sEasyChatWord_IsItQues] ce824fed0f width=72
+É MESMO?
+
+[sEasyChatWord_Be] 3472ff5765 width=72
+SER
+
+[sEasyChatWord_Gimme] d11f4a1809 width=72
+ME DÁ
+
+[sEasyChatWord_Could] 7c8bc842f5 width=72
+PODERIA
+
+[sEasyChatWord_LikelyTo] 9f8ff14a76 width=72
+DEVE
+
+[sEasyChatWord_Would] a6c8aa671e width=72
+IRIA
+
+[sEasyChatWord_Is] ec4a2a5056 width=72
+É
+
+[sEasyChatWord_IsntItQues] 8231b99b19 width=72
+NÃO É?
+
+[sEasyChatWord_Lets] d3a071cb2e width=72
+VAMOS
+
+[sEasyChatWord_Other] 957c024b38 width=72
+OUTRO
+
+[sEasyChatWord_Are] c75343feaa width=72
+SÃO
+
+[sEasyChatWord_Was] fca8e05c6f width=72
+ERA
+
+[sEasyChatWord_Were] 2a5a5bd58d width=72
+ERAM
+
+[sEasyChatWord_Those] 7b280dd23f width=72
+AQUELES
+
+[sEasyChatWord_Isnt] 42f4299ad4 width=72
+NÃO É
+
+[sEasyChatWord_Wont] db75d1b430 width=72
+NÃO VAI
+
+[sEasyChatWord_Cant] 0a426506fe width=72
+NÃO PODE
+
+[sEasyChatWord_Can] aa884ac537 width=72
+PODE
+
+[sEasyChatWord_Dont] fc92a7267e width=72
+NÃO
+
+[sEasyChatWord_Do] 8feb29077a width=72
+FAZ
+
+[sEasyChatWord_Does] 02f41a4450 width=72
+FAZEM
+
+[sEasyChatWord_Whom] b3e329f0b9 width=72
+QUEM
+
+[sEasyChatWord_Which] ab31531272 width=72
+QUAL
+
+[sEasyChatWord_Wasnt] 54b14d221e width=72
+NÃO ERA
+
+[sEasyChatWord_Werent] a26e9fad8c width=72
+NÃO ERAM
+
+[sEasyChatWord_Have] 3eeb2596cd width=72
+TEMOS
+
+[sEasyChatWord_Havent] b9ca9edb72 width=72
+NÃO TEMOS
+
+[sEasyChatWord_A] 6dcd4ce23d width=72
+UM
+
+[sEasyChatWord_An] bce92920ac width=72
+UMA
+
+[sEasyChatWord_Not] 969e7d8dee width=72
+NEM
+
+[sEasyChatWord_There] 76a80340f8 width=72
+LÁ
+
+[sEasyChatWord_OkQues] 8fa4a19cbd width=72
+OK?
+
+[sEasyChatWord_So] 2290cf6ba4 width=72
+ENTÃO
+
+[sEasyChatWord_Maybe] f6fdca81ca width=72
+TALVEZ
+
+[sEasyChatWord_About] 4012d26e8e width=72
+SOBRE
+
+[sEasyChatWord_Over] cc11826689 width=72
+ACABOU
+
+[sEasyChatWord_It] 5422031a52 width=72
+ISSO
+
+[sEasyChatWord_All] 6b42874e3c width=72
+TODOS
+
+[sEasyChatWord_For] cffc20d5a5 width=72
+PARA
+
+[sEasyChatWord_On] 387d7a59db width=72
+EM CIMA
+
+[sEasyChatWord_Off] ad50489054 width=72
+DESLIGADO
+
+[sEasyChatWord_As] d00bb3f3b7 width=72
+COMO
+
+[sEasyChatWord_To] 15f51444be width=72
+A
+
+[sEasyChatWord_With] 7913945997 width=72
+COM
+
+[sEasyChatWord_Better] 3bb9cdac38 width=72
+MAIS
+
+[sEasyChatWord_Ever] f7561734ae width=72
+JÁ
+
+[sEasyChatWord_Since] 61fbacff67 width=72
+DESDE
+
+[sEasyChatWord_Of] 0cf81c47ab width=72
+DE
+
+[sEasyChatWord_BelongsTo] 0e2f69ba57 width=72
+É DE
+
+[sEasyChatWord_At] 031fd11ba8 width=72
+NO
+
+[sEasyChatWord_In] 6fca55ca3c width=72
+DENTRO
+
+[sEasyChatWord_Out] 5d84eb9e92 width=72
+FORA
+
+[sEasyChatWord_Too] c05d52a37f width=72
+TAMBÉM
+
+[sEasyChatWord_Like] 5ddf6f0473 width=72
+TIPO
+
+[sEasyChatWord_Did] f182818856 width=72
+FEZ
+
+[sEasyChatWord_Didnt] eca4c44c96 width=72
+NÃO FEZ
+
+[sEasyChatWord_Doesnt] ed338753c0 width=72
+NÃO FAZ
+
+[sEasyChatWord_Without] 56fbadc8d9 width=72
+SEM
+
+[sEasyChatWord_After] aedfd73052 width=72
+DEPOIS
+
+[sEasyChatWord_Before] 90a72ea1d2 width=72
+ANTES
+
+[sEasyChatWord_While] 9916238294 width=72
+ENQUANTO
+
+[sEasyChatWord_Than] a89df9b6ec width=72
+DO QUE
+
+[sEasyChatWord_Once] adef8c4522 width=72
+UMA VEZ
+
+[sEasyChatWord_Anywhere] e25b3b0064 width=72
+ONDE FOR

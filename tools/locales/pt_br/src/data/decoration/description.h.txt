@@ -1,0 +1,200 @@
+[DecorDesc_SMALL_DESK] 5cb06b971e width=105
+Uma mesa pequena\nfeita para um.
+
+[DecorDesc_POKEMON_DESK] e8f70b5a35 width=105
+Uma mesa pequena\ncom o formato de\numa POKé BOLA.
+
+[DecorDesc_HEAVY_DESK] 7f59531dcf width=105
+Uma mesa grande de\naço. Ponha\ndecorações nela.
+
+[DecorDesc_RAGGED_DESK] 87bfc41860 width=105
+Uma mesa grande de\nmadeira. Ponha\ndecorações nela.
+
+[DecorDesc_COMFORT_DESK] e9ff0e2470 width=105
+Uma mesa grande de\nfolhas. Ponha\ndecorações nela.
+
+[DecorDesc_CAMP_DESK] 81ca19716c width=105
+Uma mesa enorme de\ntroncos. Cabem\nmuitas decorações.
+
+[DecorDesc_PRETTY_FLOWERS] cd14e91dd3 width=105
+Um vaso de flores\nlindas.
+
+[DecorDesc_COLORFUL_PLANT] fc7a95fa5c width=105
+Um vaso grande com\nmuitas flores\ncoloridas.
+
+[DecorDesc_BIG_PLANT] d63bbc1268 width=105
+Uma planta grande\nem forma de\nguarda-chuva.
+
+[DecorDesc_RED_BALLOON] 51f0c132dd width=105
+Um balão vermelho\ncheio de água.\nEstoura se pisado.
+
+[DecorDesc_YELLOW_BALLOON] 3a8b58a862 width=105
+Um balão amarelo\ncheio de água.\nEstoura se pisado.
+
+[DecorDesc_BLUE_TENT] c8b81744d6 width=105
+Uma barraca azul\ngrande. Dá para\nentrar nela.
+
+[DecorDesc_SOLID_BOARD] 5ac01e4b92 width=105
+Ponha sobre um\nburaco para passar\nao outro lado.
+
+[DecorDesc_FENCE_LENGTH] 524b3157fc width=105
+Uma cerca pequena\nque bloqueia a\npassagem.
+
+[DecorDesc_FENCE_WIDTH] 524b3157fc width=105
+Uma cerca pequena\nque bloqueia a\npassagem.
+
+[DecorDesc_STAND] 2e85c53437 width=105
+Um pedestal grande\ncom degraus.
+
+[DecorDesc_MUD_BALL] dae4d3b955 width=105
+Uma bola grande de\nlama. Desmancha se\npisada.
+
+[DecorDesc_BREAKABLE_DOOR] 2a80519c4a width=105
+Uma porta estranha\nque dá para\natravessar.
+
+[DecorDesc_SILVER_SHIELD] d94ee36bfb width=105
+Por 50 vitórias\nseguidas na TORRE\nDE BATALHA.
+
+[DecorDesc_GOLD_SHIELD] 8752c2c684 width=105
+Por 100 vitórias\nseguidas na TORRE\nDE BATALHA.
+
+[DecorDesc_GLITTER_MAT] db0f132d48 width=105
+Um tapete estranho\nque brilha quando\npisado.
+
+[DecorDesc_D_NOTE_MAT] 16e0ad33c2 width=105
+Um tapete que toca\num RÉ quando\npisado.
+
+[DecorDesc_E_NOTE_MAT] 8b26c9e074 width=105
+Um tapete que toca\num MI quando\npisado.
+
+[DecorDesc_F_NOTE_MAT] fea4111cc1 width=105
+Um tapete que toca\num FÁ quando\npisado.
+
+[DecorDesc_G_NOTE_MAT] eb4f250731 width=105
+Um tapete que toca\num SOL quando\npisado.
+
+[DecorDesc_A_NOTE_MAT] 998b4d69db width=105
+Um tapete que toca\num LÁ quando\npisado.
+
+[DecorDesc_B_NOTE_MAT] 4d09153ba5 width=105
+Um tapete que toca\num SI quando\npisado.
+
+[DecorDesc_BALL_POSTER] 40646e2437 width=105
+Um pôster pequeno\ncom POKé BOLAS.
+
+[DecorDesc_GREEN_POSTER] 238e37627d width=105
+Um pôster pequeno\ncom um TREECKO.
+
+[DecorDesc_RED_POSTER] 9260cf97e7 width=105
+Um pôster pequeno\ncom um TORCHIC.
+
+[DecorDesc_BLUE_POSTER] 142d2730e0 width=105
+Um pôster pequeno\ncom um MUDKIP.
+
+[DecorDesc_CUTE_POSTER] 56b58360ce width=105
+Um pôster pequeno\ncom um AZURILL.
+
+[DecorDesc_PIKA_POSTER] 632b047004 width=105
+Um pôster grande\ncom PIKACHU e\nPICHU.
+
+[DecorDesc_LONG_POSTER] 05f15ee6df width=105
+Um pôster grande\ncom um SEVIPER.
+
+[DecorDesc_SEA_POSTER] 1e3fd993ec width=105
+Um pôster grande\ncom um RELICANTH.
+
+[DecorDesc_SKY_POSTER] 2dc2fe0a0e width=105
+Um pôster grande\ncom um WINGULL.
+
+[DecorDesc_KISS_POSTER] 9f93199c59 width=105
+Um pôster grande\ncom um SMOOCHUM.
+
+[DecorDesc_PICHU_DOLL] 6bca14d450 width=105
+Boneco de PICHU.\nVai num tapete ou\nmesa.
+
+[DecorDesc_MARILL_DOLL] 572654addf width=105
+Boneco de MARILL.\nVai num tapete ou\nmesa.
+
+[DecorDesc_TOGEPI_DOLL] e8a92c99cf width=105
+Boneco de TOGEPI.\nVai num tapete ou\nmesa.
+
+[DecorDesc_CYNDAQUIL_DOLL] a9fb850560 width=105
+Boneco de\nCYNDAQUIL. Vai num\ntapete ou mesa.
+
+[DecorDesc_CHIKORITA_DOLL] d476faf688 width=105
+Boneco de\nCHIKORITA. Vai num\ntapete ou mesa.
+
+[DecorDesc_MEOWTH_DOLL] eaa1b9445d width=105
+Boneco de MEOWTH.\nVai num tapete ou\nmesa.
+
+[DecorDesc_DITTO_DOLL] c9f84efef5 width=105
+Boneco de DITTO.\nVai num tapete ou\nmesa.
+
+[DecorDesc_MUDKIP_DOLL] deff331dab width=105
+Boneco de MUDKIP.\nVai num tapete ou\nmesa.
+
+[DecorDesc_WYNAUT_DOLL] 88e47a6666 width=105
+Boneco de WYNAUT.\nVai num tapete ou\nmesa.
+
+[DecorDesc_BALTOY_DOLL] cd23480422 width=105
+Boneco de BALTOY.\nVai num tapete ou\nmesa.
+
+[DecorDesc_SKITTY_DOLL] c1418243a2 width=105
+Boneco de SKITTY.\nVai num tapete ou\nmesa.
+
+[DecorDesc_SWABLU_DOLL] 1cbdc3c76a width=105
+Boneco de SWABLU.\nVai num tapete ou\nmesa.
+
+[DecorDesc_GULPIN_DOLL] 6c299f99a7 width=105
+Boneco de GULPIN.\nVai num tapete ou\nmesa.
+
+[DecorDesc_LOTAD_DOLL] f57dc84295 width=105
+Boneco de LOTAD.\nVai num tapete ou\nmesa.
+
+[DecorDesc_SEEDOT_DOLL] 9a24429046 width=105
+Boneco de SEEDOT.\nVai num tapete ou\nmesa.
+
+[DecorDesc_PIKA_CUSHION] 16e4efe038 width=105
+Almofada de\nPIKACHU. Vai num\ntapete ou mesa.
+
+[DecorDesc_KISS_CUSHION] 1c787a47fb width=105
+Almofada de\nSMOOCHUM. Vai num\ntapete ou mesa.
+
+[DecorDesc_ZIGZAG_CUSHION] 0bb938c4af width=105
+Almofada de\nZIGZAGOON. Vai num\ntapete ou mesa.
+
+[DecorDesc_DIAMOND_CUSHION] 7ab36df579 width=105
+Almofada de\nSABLEYE. Vai num\ntapete ou mesa.
+
+[DecorDesc_BALL_CUSHION] 67b002780f width=105
+Almofada de BOLA.\nVai num tapete ou\nmesa.
+
+[DecorDesc_SNORLAX_DOLL] 3a7a1e78d9 width=105
+Um boneco grande.\nVai num tapete ou\nmesa.
+
+[DecorDesc_RHYDON_DOLL] 3a7a1e78d9 width=105
+Um boneco grande.\nVai num tapete ou\nmesa.
+
+[DecorDesc_LAPRAS_DOLL] 3a7a1e78d9 width=105
+Um boneco grande.\nVai num tapete ou\nmesa.
+
+[DecorDesc_VENUSAUR_DOLL] 3a7a1e78d9 width=105
+Um boneco grande.\nVai num tapete ou\nmesa.
+
+[DecorDesc_CHARIZARD_DOLL] 3a7a1e78d9 width=105
+Um boneco grande.\nVai num tapete ou\nmesa.
+
+[DecorDesc_BLASTOISE_DOLL] 3a7a1e78d9 width=105
+Um boneco grande.\nVai num tapete ou\nmesa.
+
+[DecorDesc_WAILMER_DOLL] 3a7a1e78d9 width=105
+Um boneco grande.\nVai num tapete ou\nmesa.
+
+[DecorDesc_REGIROCK_DOLL] 3a7a1e78d9 width=105
+Um boneco grande.\nVai num tapete ou\nmesa.
+
+[DecorDesc_REGICE_DOLL] 3a7a1e78d9 width=105
+Um boneco grande.\nVai num tapete ou\nmesa.
+
+[DecorDesc_REGISTEEL_DOLL] 3a7a1e78d9 width=105
+Um boneco grande.\nVai num tapete ou\nmesa.

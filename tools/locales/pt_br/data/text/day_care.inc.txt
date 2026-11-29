@@ -1,0 +1,89 @@
+[DayCare_Text_YourMonIsDoingFine] b19199e545
+Ah, é você! Que bom te ver.\nSeu {STR_VAR_1} tá muito bem.$
+
+[DayCare_Text_IllKeepIt] 125eb27e0d
+Então eu fico com ele.\nValeu!$
+
+[DayCare_Text_YouHaveNoRoomForIt] eb20a87b0d
+Você não tem espaço pra ele…\nVolta quando abrir espaço.$
+
+[DayCare_Text_ReceivedEgg] 1dafe4a4f1
+{PLAYER} recebeu o OVO do\ndono do CENTRO DE CUIDADOS.$
+
+[DayCare_Text_TakeGoodCareOfIt] 2c5004b5c4
+Cuida bem dele.$
+
+[DayCare_Text_YourMonsAreDoingFine] c10ec20d7f
+Ah, é você! {STR_VAR_1} e\n{STR_VAR_2} tão muito bem.$
+
+[DayCare_Text_IWillKeepDoYouWantIt] 1120a67d5a
+Olha que eu fico com ele mesmo.\nVocê quer, né?$
+
+[DayCare_Text_WouldYouLikeUsToRaiseMon] b30ea43a1f
+Eu cuido do CENTRO DE CUIDADOS.\pA gente pode criar POKéMON\npra você.\pQuer deixar um com a gente?$
+
+[DayCare_Text_WhichMonShouldWeRaise] 060710fe8e
+Qual POKéMON a gente vai criar\npra você?$
+
+[DayCare_Text_WellRaiseYourMon] 0ff1118d56
+Certo, a gente cuida do seu\n{STR_VAR_1} por um tempo.\pVolta pra buscar depois.$
+
+[DayCare_Text_HusbandWasLookingForYou] af3d326cb6
+Meu marido tava te procurando.$
+
+[DayCare_Text_FineThenComeAgain] 39fa607b48
+Ah, tudo bem, então.\nVolte sempre.$
+
+[DayCare_Text_NotEnoughMoney] d9a092107c
+Você não tem dinheiro suficiente…$
+
+[DayCare_Text_TakeOtherOneBackToo] 298c595aa3
+Vai levar o outro também?$
+
+[DayCare_Text_ComeAgain] 61a0eea496
+Tudo bem.\nVolte sempre.$
+
+[DayCare_Text_YourMonHasGrownXLevels] e57b34ef68
+Seu {STR_VAR_1} subiu\n{STR_VAR_2} de nível.$
+
+[DayCare_Text_HeresYourMon] 91465178ba
+Perfeito!\nAqui tá seu POKéMON.$
+
+[DayCare_Text_TookBackMon] 4d38483e76
+{PLAYER} buscou {STR_VAR_1}\nno CENTRO DE CUIDADOS.$
+
+[DayCare_Text_YouHaveJustOneMon] 4312d92451
+Ué? Mas você só tem um\nPOKéMON.\pVolta outra hora.$
+
+[DayCare_Text_TakeYourMonBack] 35a8f4b834
+Vai levar seu POKéMON de volta?$
+
+[DayCare_Text_WhatWillYouBattleWith] fc16299c71
+Se deixar esse POKéMON comigo,\nvai batalhar com o quê?\pVolta outra hora.$
+
+[DayCare_Text_Huh] 7ba16a5b28
+Hã?$
+
+[DayCare_Text_ImDaycareManSpeakToMyWife] ba973cbe31
+Sou o dono do CENTRO DE CUIDADOS.\pAjudo a cuidar dos preciosos\nPOKéMON dos TREINADORES.\pSe quiser que eu crie seu POKéMON,\nfale com a minha esposa.$
+
+[DayCare_Text_DoYouWantEgg] 127199c7a1
+Ah, é você!\pEstávamos cuidando dos seus POKéMON\ne, nossa, que surpresa levamos!\pSeu POKéMON botou um OVO!\pNão sabemos como foi parar lá,\nmas seu POKéMON estava com ele.\pVocê vai querer, não vai?$
+
+[DayCare_Text_SeeWifeIfYouWantToPickUpMon] b007a80d65
+Quando quiser pegar seu POKéMON\nde volta, fale com a minha esposa.$
+
+[DayCare_Text_WeCanRaiseOneMore] 80611d62c2
+Podemos criar dois dos seus POKéMON.\pGostaria que cuidássemos de mais\num POKéMON para você?$
+
+[DayCare_Text_GoodToSeeYou] d705baa392
+Ah, é você!\nQue bom te ver.\pSeu POKéMON só pode estar\nindo muito bem!$
+
+[DayCare_Text_YourPartyIsFull] 00fb2cdf43
+Sua equipe POKéMON está cheia.\nLibere um espaço e volte aqui.$
+
+[DayCare_Text_TakeBackWhichMon] 9f6010198e
+Qual POKéMON você quer pegar\nde volta?$
+
+[DayCare_Text_ItWillCostX] ec2943b31e
+Para buscar seu {STR_VAR_1},\nvai custar ¥{STR_VAR_2}.$

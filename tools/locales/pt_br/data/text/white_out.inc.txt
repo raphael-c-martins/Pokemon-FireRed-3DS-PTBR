@@ -1,0 +1,2 @@
+[Text_WhitedOut] fb2fabb2b9
+{PLAYER} não tem mais\nPOKéMON em condições de lutar!\p{PLAYER} apagou!$

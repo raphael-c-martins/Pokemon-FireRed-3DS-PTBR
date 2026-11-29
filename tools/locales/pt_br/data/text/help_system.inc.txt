@@ -1,0 +1,989 @@
+[Help_Text_WhatShouldIDo] 527d3282c7
+O que devo fazer nesta situação?$
+
+[Help_Text_HowDoIDoThis] 1eefdb6bf6
+Como eu faço isso?$
+
+[Help_Text_WhatDoesThisTermMean] 1ac9fddfff
+O que este termo significa?$
+
+[Help_Text_AboutThisGame] 3c80b22859
+Sobre este jogo$
+
+[Help_Text_TypeMatchupList] 849e7d28da
+Tabela de Vantagens de Tipo$
+
+[Help_Text_Exit] 440f7cc6e2
+SAIR$
+
+[Help_Text_Cancel] 9ca6cdbeab
+CANCELAR$
+
+[Help_Text_TryDoingItOnYourOwn] fc2fd78210
+Tente fazer por conta própria!$
+
+[Help_Text_DescWhatShouldIDo] 985fd593a8
+Selecione para obter dicas e\nsuperar situações difíceis.$
+
+[Help_Text_DescHowDoIDoThis] cf34c26559
+Instruções detalhadas são dadas\npara diversas funções.$
+
+[Help_Text_DescWhatDoesThisTermMean] 78247d65cd
+Explicações detalhadas sobre os\ntermos que aparecem no jogo.$
+
+[Help_Text_DescAboutThisGame] ef5a601a80
+Explicações detalhadas sobre\neste jogo.$
+
+[Help_Text_DescTypeMatchupList] b22ee9ad0d
+Mostra as vantagens entre tipos\nde POKéMON e golpes.$
+
+[Help_Text_DescExit] 0997276477
+Selecione para sair da AJUDA.$
+
+[Help_Text_Greetings] ff785136b8
+Olá! Este é o Sistema de AJUDA.\nChame-me quando e onde precisar\lapertando o Botão L ou R.\lAs mensagens mudam conforme a\lsituação, então confira sempre.$
+
+[Help_Text_PlayingForFirstTime] db73d4d715
+É minha primeira vez jogando. Ajuda!$
+
+[Help_Text_WhatShouldIBeDoing] 316fa7ea22
+O que devo fazer?$
+
+[Help_Text_CantGetOutOfRoom] 7f969b26d5
+Não consigo sair de uma sala!$
+
+[Help_Text_CantFindPersonIWant] 369e61962e
+Não acho a pessoa que procuro.$
+
+[Help_Text_TalkedToEveryoneNowWhat] 8c2b239cbe
+Falei com todos. E agora?$
+
+[Help_Text_SomeoneBlockingMyWay] 077166bbff
+Há alguém bloqueando o caminho!$
+
+[Help_Text_ICantGoOn] ea0a1d4501
+Não consigo avançar!$
+
+[Help_Text_OutOfThingsToDo] 2d46044b0b
+Não tenho mais o que fazer.$
+
+[Help_Text_WhatHappenedToItemIGot] dd4e08d3fb
+Onde foi parar o item que ganhei?$
+
+[Help_Text_WhatAreMyAdventureBasics] a699746525
+Qual é o básico da minha aventura?$
+
+[Help_Text_HowAreRoadsForestsDifferent] dcc28caf11
+Em que rotas e florestas diferem?$
+
+[Help_Text_HowAreCavesDifferent] a4c28af1b0
+Em que as cavernas são diferentes?$
+
+[Help_Text_HowDoIProgress] a293bb134e
+Como faço para avançar?$
+
+[Help_Text_WhenCanIUseItem] 2eb8c027de
+Quando posso usar itens?$
+
+[Help_Text_WhatsABattle] 8d2150a668
+O que é uma batalha?$
+
+[Help_Text_HowDoIPrepareForBattle] 9872decc3c
+Como me preparo para uma batalha?$
+
+[Help_Text_WhatIsAMonsVitality] bae5eed5c7
+O que é a vitalidade de um POKéMON?$
+
+[Help_Text_MyMonsAreHurt] 4317e56bb9
+Meus POKéMON estão feridos!$
+
+[Help_Text_WhatIsStatusProblem] 91c6255efc
+O que é um problema de status?$
+
+[Help_Text_WhatHappensIfAllMyMonsFaint] 73b1b719b0
+E se todos os POKéMON desmaiarem?$
+
+[Help_Text_CantCatchMons] ee065ddb6c
+Não consigo capturar POKéMON!$
+
+[Help_Text_RanOutOfPotions] f49afee590
+Fiquei sem POÇÕES.$
+
+[Help_Text_CanIBuyPokeBalls] 66c1be2f67
+Posso comprar POKé BOLAS?$
+
+[Help_Text_WhatsATrainer] 93366ee804
+O que é um TREINADOR?$
+
+[Help_Text_HowDoIWinAgainstTrainer] d9a5ec0f48
+Como vencer um TREINADOR?$
+
+[Help_Text_WhereDoMonsAppear] ec942f2eaf
+Onde os POKéMON aparecem?$
+
+[Help_Text_WhatAreMoves] 146cc3ef4e
+O que são golpes de POKéMON?$
+
+[Help_Text_WhatAreHiddenMoves] 1b38b0fb11
+O que são golpes OCULTOS?$
+
+[Help_Text_WhatMovesShouldIUse] 69939f5d97
+Quais golpes devo usar?$
+
+[Help_Text_WantToAddMoreMoves] 859c38de28
+Quero ensinar mais golpes.$
+
+[Help_Text_WantToMakeMonStronger] b3dcadff91
+Quero fortalecer meus POKéMON.$
+
+[Help_Text_FoeMonsTooStrong] 05f780beb0
+Os POKéMON inimigos são muito fortes!$
+
+[Help_Text_WhatDoIDoInCave] 56136a3075
+O que faço em uma caverna?$
+
+[Help_Text_NothingIWantToKnow] f0fc4075b7
+Não há nada que eu queira saber!$
+
+[Help_Text_WhatsPokemonCenter] 6be65279fc
+O que é um CENTRO POKéMON?$
+
+[Help_Text_WhatsPokemonMart] 2c1e4e6297
+O que é um POKé MART?$
+
+[Help_Text_WantToEndGame] 3c961f2a8d
+Quero encerrar o jogo.$
+
+[Help_Text_WhatsAMon] 81542bbab7
+O que é um POKéMON?$
+
+[Help_Text_WhatIsThatPersonLike] 242f7e8fef
+Como é aquela pessoa?$
+
+[Help_Text_WhatDoesHiddenMoveDo] 89fec2288a
+O que faz um golpe OCULTO?$
+
+[Help_Text_WhatDoIDoInSafari] 902c8dc4c1
+O que faço no JOGO DO SAFÁRI?$
+
+[Help_Text_WhatAreSafariRules] 63f30ae495
+Quais são as regras do SAFÁRI?$
+
+[Help_Text_WantToEndSafari] 42dcc65fbb
+Quero encerrar este SAFÁRI!$
+
+[Help_Text_WhatIsAGym] bc5ac09ff2
+O que é um GINÁSIO?$
+
+[Help_Text_AnswerPlayingForFirstTime] 0c9ff99739
+Você é o protagonista, explorando o\nmundo dos POKéMON.\lAo conversar com pessoas e desvendar\lmistérios, novos caminhos se abrirão.\lBusque seu objetivo junto com seus\lincríveis POKéMON.$
+
+[Help_Text_AnswerWhatShouldIBeDoing] 96413f3ade
+Ao encontrar alguém, aproxime-se e\naperte o Botão A.\lIsso fará a pessoa falar e interagir\lcom você. Também é possível examinar\lvários itens e objetos da mesma forma.\lConverse com as pessoas e examine\ltudo sempre para obter informações.$
+
+[Help_Text_AnswerCantGetOutOfRoom] 1d853c1c59
+Nas escadas ou saídas de um prédio,\nhá um tapete vermelho. Mova seu\lpersonagem até ficar sobre ele.\lAperte o direcional {PLUS} na direção\ldas escadas ou da saída para\lavançar.$
+
+[Help_Text_AnswerCantFindPersonIWant] 49e851de40
+Não se preocupe demais com isso.\nConverse com outras pessoas, leia\lplacas, examine coisas e assim por\ldiante.\lÀs vezes, basta seguir para uma nova\lcidade ou lugar.$
+
+[Help_Text_AnswerTalkedToEveryoneNowWhat] a7518a1cc8
+Tente seguir para uma nova rota,\ncidade ou lugar.$
+
+[Help_Text_AnswerSomeoneBlockingMyWay] a42df685fd
+Pode haver algo na cidade ou dentro\nde um prédio causando isso.\lTente falar de novo com as pessoas da\lárea. Se houver algum problema para\lresolver, você terá de ajudar.\lDepois, tente falar outra vez com\lquem bloqueava o caminho.$
+
+[Help_Text_AnswerICantGoOn] 7433c5d852
+Tente falar com as pessoas chegando\nperto e apertando o Botão A.\lExamine também árvores estranhas e\lpedras suspeitas com o Botão A.\lAperte o direcional {PLUS} e tente ir\la lugares que parecem fechados.$
+
+[Help_Text_AnswerOutOfThingsToDo] 6a023e4b76
+Tente ir a lugares que você ainda\nnão visitou.\lExamine também tudo o que parecer\lsuspeito apertando o Botão A.$
+
+[Help_Text_AnswerWhatHappenedToItemIGot] 11cbd320f0
+Todo item que você recebe de alguém\nvai para a sua BOLSA.\lO item é organizado e colocado em um\ldos três compartimentos.\lPara instruções sobre a BOLSA,\lconsulte a seção “Como faço isso?”\ldo Sistema de AJUDA.$
+
+[Help_Text_AnswerWhatAreMyAdventureBasics] 74323f35ef
+Se seus POKéMON se ferirem em luta,\nleve-os a um CENTRO POKéMON para\lserem curados pela equipe.\lCrie o hábito de salvar o jogo e\lregistrar seu progresso.\lCompre itens de cura nos POKé MARTS\lantes de viajar para longe.$
+
+[Help_Text_AnswerHowAreRoadsForestsDifferent] 8abad85772
+Florestas funcionam como rotas, mas\npodem parecer labirintos.\lTodas têm uma saída, então não\ldesista se acabar se perdendo.$
+
+[Help_Text_AnswerHowAreCavesDifferent] ef24175de4
+Cavernas são escuras e perigosas.\nPOKéMON selvagens surgem por toda\lparte. Em emergência, corra a um\lCENTRO POKéMON ou use itens.\lHá novas cidades esperando após\lalgumas cavernas, então não desista.$
+
+[Help_Text_AnswerHowDoIProgress] e74d4da695
+O objetivo do jogo é treinar seus\nPOKéMON e seguir adiante.\lReúna informações e resolva\lproblemas. Por exemplo: o que falta\lpara superar um obstáculo?\lO que faria aquela pessoa sair do\lseu caminho?$
+
+[Help_Text_AnswerWhenCanIUseItem] 0c738d0897
+Há vários tipos de itens.\nAlguns servem só fora de batalha.\lOutros são usados apenas em luta.\lAlguns podem ser usados sempre.\lTente usar um item: se não puder\lusá-lo, você receberá um aviso.$
+
+[Help_Text_AnswerWhatsABattle] 6833763a93
+Em batalha, os POKéMON tentam\nreduzir a vitalidade um do outro,\lexpressa em PS. Se o PS zerar, o\lPOKéMON desmaia e o outro vence.\lAo vencer, os POKéMON ganham\lPONTOS EXP., que os fazem subir de\lnível (ficar mais fortes).$
+
+[Help_Text_AnswerHowDoIPrepareForBattle] 016480f51f
+Primeiro, cure todos os POKéMON da\nsua equipe (os que vão com você) em\lum CENTRO POKéMON.\lCompre também itens de cura para\lemergências em um POKé MART.$
+
+[Help_Text_AnswerWhatIsAMonsVitality] 47f14edc49
+A vitalidade é medida em PS.\nSe um POKéMON se fere em batalha,\lseu PS diminui. Se chegar a zero,\lo POKéMON desmaia.\lCure POKéMON feridos ou desmaiados\lno CENTRO POKéMON ou com itens.$
+
+[Help_Text_AnswerMyMonsAreHurt] 9f2a94554b
+Um CENTRO POKéMON é como uma\npousada para POKéMON. Ele cura\lqualquer problema de status e restaura\ltodo o PS usando uma máquina.\lO serviço é gratuito, então crie o\lhábito de curar seus POKéMON sempre.$
+
+[Help_Text_AnswerWhatIsStatusProblem] 1b7e910681
+Um problema de status é uma condição\ncausada pelo ataque de um oponente.\lInclui queimadura, paralisia,\lenvenenamento, sono e congelamento.\lPodem ser curados indo a um CENTRO\lPOKéMON ou usando o item adequado.$
+
+[Help_Text_AnswerWhatHappensIfAllMyMonsFaint] 9fda8ff616
+Se todos os POKéMON da sua equipe\ndesmaiarem, você perde um pouco de\lDINHEIRO e volta para casa ou a um\lCENTRO POKéMON.\lPara evitar isso, visite CENTROS\lPOKéMON com frequência e crie o\lhábito de salvar o jogo sempre.$
+
+[Help_Text_AnswerCantCatchMons] fdfbe155dc
+Se um POKéMON selvagem escapar da\nPOKé BOLA, ainda está agitado.\lReduza mais o PS dele e enfraqueça-o\lcom paralisia ou sono antes de tentar\lcapturar de novo.\lSe a POKé BOLA balançar bastante,\lele está quase sendo capturado!$
+
+[Help_Text_AnswerRanOutOfPotions] ae007cb11f
+Existem lojas chamadas POKé MARTS\nque vendem itens.\lVocê não encontrará POKé MARTS em\lrotas, florestas ou cavernas.\lFaça estoque de itens necessários ao\lvisitar uma cidade com POKé MART.$
+
+[Help_Text_AnswerCanIBuyPokeBalls] ad9baa857c
+Você pode comprar POKé BOLAS em\nqualquer POKé MART nas cidades.\lNão há POKé MARTS em rotas,\lflorestas ou cavernas.\lFaça estoque de POKé BOLAS quando\lestiver numa cidade com POKé MART.$
+
+[Help_Text_AnswerWhatsATrainer] 1e0c8311a0
+Um TREINADOR é alguém que cria\nPOKéMON por meio de batalhas.\lTREINADORES vão desafiá-lo onde\lestiverem: em rotas, florestas,\lcavernas, em qualquer lugar.\lSe os olhares se cruzarem, terá de\laceitar o desafio. Tenha cuidado!$
+
+[Help_Text_AnswerHowDoIWinAgainstTrainer] f10879d24a
+Para vencer um TREINADOR, use\nPOKéMON com vantagem de tipo sobre\los do oponente. Você também pode\lusar POKéMON muito bem treinados\lcom força esmagadora. Ter mais\lPOKéMON que o rival também é uma\lótima tática.$
+
+[Help_Text_AnswerWhereDoMonsAppear] 6e6a72852d
+POKéMON selvagens surgem na grama\nalta, em rotas e florestas.\lEm cavernas escuras, surgem em toda\lparte. Não há POKéMON selvagens nem\lTREINADORES nas cidades.$
+
+[Help_Text_AnswerWhatAreMoves] e23729f8e3
+Um POKéMON pode aprender até quatro\ntécnicas, ou golpes. Há grande\lvariedade, incluindo ataques e golpes\lcom efeitos especiais. Os golpes\laprendidos variam para cada POKéMON.\lAlguns golpes podem ser ensinados\lpor máquinas.$
+
+[Help_Text_AnswerWhatAreHiddenMoves] 7b2a6b76dc
+Golpes OCULTOS são muito importantes\npara a sua aventura. Para usá-los\lfora de batalha, abra o MENU\l“POKéMON” e peça ao POKéMON que\lconhece o golpe para usá-lo.\lAté um POKéMON desmaiado pode\lusar um golpe OCULTO fora de luta.$
+
+[Help_Text_AnswerWhatMovesShouldIUse] 96d079f9c8
+Escolha “LUTAR” para abrir o MENU de\ngolpes. Leve em conta as vantagens\lde tipo e use os mais eficazes.\lVeja os efeitos abrindo “POKéMON”,\lescolhendo um POKéMON, abrindo\l“RESUMO” e depois “ATRIBUTOS”.$
+
+[Help_Text_AnswerWantToAddMoreMoves] 0eb0d78160
+Um POKéMON aprende no máximo quatro\ngolpes. Ele os aprende ao subir de\lnível, ou por meio de uma MT\l(Máquina Técnica) ou MO (Máquina\lOculta). Há também pessoas que\lensinam golpes.$
+
+[Help_Text_AnswerWantToMakeMonStronger] fe90423a52
+O segredo para fortalecer seus\nPOKéMON é lutar e vencer bastante.\lOs PONTOS EXP. (Experiência) ganhos\lnas vitórias se acumulam para subir\lo nível dos POKéMON participantes.\lEnfrente POKéMON selvagens sempre\lpara subir o nível da equipe.$
+
+[Help_Text_AnswerFoeMonsTooStrong] 6e0c3697b8
+Se os oponentes forem fortes demais,\ntente treinar mais seus POKéMON.\lVolte pelo caminho de onde veio e\lenfrente POKéMON selvagens para\lsubir de nível. Você também pode\lenfrentar TREINADORES inéditos.$
+
+[Help_Text_AnswerWhatDoIDoInCave] 84b9072cc7
+Diferente de rotas e florestas, nas\ncavernas há POKéMON por toda parte.\lSe seus POKéMON se ferirem lá dentro,\lcorra a um CENTRO POKéMON ou use\litens para curá-los logo. É muito\larriscado forçar a sorte em cavernas.$
+
+[Help_Text_AnswerNothingIWantToKnow] fae82f37a3
+Confie em seu saber e sua força.\nAcredite em si e siga seu caminho!$
+
+[Help_Text_AnswerWhatsPokemonCenter] 022533a554
+O CENTRO POKéMON tem telhado\nvermelho e a placa “P.C”. Todos\loferecem cura total dos POKéMON e\luso gratuito do PC, sendo essenciais\lnas viagens. No andar de cima ficam\las salas para conexão com amigos e\loutros jogadores.$
+
+[Help_Text_AnswerWhatsPokemonMart] 614da0ce2d
+Um POKé MART tem telhado azul e uma\nplaca “MART”.\lItens podem ser comprados e vendidos\lem qualquer POKé MART. Alguns têm\litens exclusivos de sua cidade.$
+
+[Help_Text_AnswerWantToEndGame] 3b754c2021
+Para encerrar com segurança, escolha\n“SALVAR” no MENU.\lApós salvar, você pode desligar o\laparelho sem risco. Ao ligar de novo,\lpoderá continuar exatamente de onde\lparou ao salvar.$
+
+[Help_Text_AnswerWhatsAMon] 916446e75f
+POKéMON são seres vivos cercados\nde muitos mistérios. Podem ser vistos\lna grama, no mar e em cavernas.\lEles costumam obedecer aos desejos\ldos TREINADORES que os capturam.$
+
+[Help_Text_AnswerWhatIsThatPersonLike] 647d57c3c3
+Use o CHECADOR DE FAMA entre os\nITENS-CHAVE da sua BOLSA.\lEle pode dar uma dica; experimente!$
+
+[Help_Text_AnswerWhatDoesHiddenMoveDo] b69da10609
+Um golpe OCULTO é ensinado a um\nPOKéMON por uma MO (Máquina Oculta).\lEle ajuda muito na sua aventura.\lPor exemplo, um ilumina cavernas\lescuras. Outro corta árvores\lpequenas. Há um para navegar na\lágua, entre outros.$
+
+[Help_Text_AnswerWhatDoIDoInSafari] a84d23c3d4
+Tente capturar POKéMON selvagens\njogando as BOLAS SAFÁRI especiais.\lItens que encontrar também são seus.$
+
+[Help_Text_AnswerWhatAreSafariRules] 3dc7fdd878
+Seu JOGO DO SAFÁRI acaba após\npercorrer certa distância ou jogar\ltodas as suas BOLAS SAFÁRI.\lAbra o MENU para ver os passos e as\lBOLAS SAFÁRI restantes.$
+
+[Help_Text_AnswerWantToEndSafari] ef71cb8bd7
+Se quiser encerrar seu JOGO DO\nSAFÁRI antes, abra o MENU e escolha\l“SAIR” no topo da lista.$
+
+[Help_Text_AnswerWhatIsAGym] 2b9c963c21
+GINÁSIOS POKéMON são mantidos pela\nLIGA POKéMON como centros de treino\lpara TREINADORES, espalhados por\ltodas as cidades e vilas.\lCada um tem um LÍDER, um TREINADOR\lmuito habilidoso. Vença o LÍDER para\lconquistar uma INSÍGNIA.$
+
+[Help_Text_UsingPokedex] 40419f9fc4
+ Usando “POKéDEX”$
+
+[Help_Text_UsingPokemon] 9f75b0e2a3
+ Usando “POKéMON”$
+
+[Help_Text_UsingSummary] 33386be7d0
+  Usando “RESUMO”$
+
+[Help_Text_UsingSwitch] 944a51d67b
+  Usando “TROCAR”$
+
+[Help_Text_UsingItem] 820abe613d
+  Usando “ITEM”$
+
+[Help_Text_UsingBag] 358a49b20d
+ Usando “BOLSA”$
+
+[Help_Text_UsingAnItem] 5b36d9c299
+  Usando um item$
+
+[Help_Text_UsingKeyItem] 46c59a0672
+  Usando um item-chave$
+
+[Help_Text_UsingPokeBall] b543c1c481
+  Usando uma POKé BOLA$
+
+[Help_Text_UsingPlayer] 62c83a0bf3
+ Usando “{PLAYER}”$
+
+[Help_Text_UsingSave] 9b5f4c72b2
+ Usando “SALVAR”$
+
+[Help_Text_UsingOption] 4731bb083c
+ Usando “OPÇÕES”$
+
+[Help_Text_UsingPotion] d1eb9ea29e
+    Usando uma POÇÃO$
+
+[Help_Text_UsingTownMap] f8a429ed52
+    Usando o MAPA$
+
+[Help_Text_UsingTM] 3770c24d96
+    Usando uma MT$
+
+[Help_Text_UsingHM] e632e07269
+    Usando uma MO$
+
+[Help_Text_UsingMoveOutsideOfBattle] 9d1a242122
+Usando um golpe fora de batalha$
+
+[Help_Text_RidingBicycle] 2f4ee4e4cc
+    Andando de BICICLETA$
+
+[Help_Text_EnteringName] 76479837bb
+Digitando um nome$
+
+[Help_Text_UsingPC] 1150f11ab3
+Usando um PC$
+
+[Help_Text_UsingBillsPC] c40411b214
+ Usando “PC DE {STR_VAR_1}”$
+
+[Help_Text_UsingWithdraw] eae8560efd
+  Usando “RETIRAR”$
+
+[Help_Text_UsingDeposit] c9e2da8fec
+  Usando “DEPOSITAR”$
+
+[Help_Text_UsingMove] fd26207aca
+  Usando “MOVER POKéMON”$
+
+[Help_Text_MovingItems] fc1612919c
+  Movendo itens$
+
+[Help_Text_UsingPlayersPC] 65341d044d
+ Usando “PC de {PLAYER}”$
+
+[Help_Text_UsingWithdrawItem] 2029b757c5
+  Usando “RETIRAR ITEM”$
+
+[Help_Text_UsingDepositItem] 7115739322
+  Usando “GUARDAR ITEM”$
+
+[Help_Text_UsingMailbox] d4cfb39e3b
+  Usando “CARTAS”$
+
+[Help_Text_UsingProfOaksPC] f05f9690f5
+ Usando “PC DO PROF. CARVALHO”$
+
+[Help_Text_OpeningMenu] 2ad32b0bfe
+Abrindo o MENU$
+
+[Help_Text_UsingFight] 44b7a6ac1a
+ Usando “LUTAR”$
+
+[Help_Text_UsingPokemon2] 9f75b0e2a3
+ Usando “POKéMON”$
+
+[Help_Text_UsingShift] d589eaf650
+  Usando “TROCAR”$
+
+[Help_Text_UsingSummary2] 33386be7d0
+  Usando “RESUMO”$
+
+[Help_Text_UsingBag2] 358a49b20d
+ Usando “BOLSA”$
+
+[Help_Text_ReadingPokedex] 954d03287f
+ Lendo a “POKéDEX”$
+
+[Help_Text_UsingHomePC] 9bbcb4c279
+Usando o PC de casa$
+
+[Help_Text_UsingItemStorage] 8541d38d94
+Usando os ITENS GUARDADOS$
+
+[Help_Text_UsingWithdrawItem2] 2029b757c5
+  Usando “RETIRAR ITEM”$
+
+[Help_Text_UsingDepositItem2] 7115739322
+  Usando “GUARDAR ITEM”$
+
+[Help_Text_UsingMailbox2] 2d0a92790a
+Usando a caixa de CARTAS$
+
+[Help_Text_UsingRun] 32db3f876f
+ Usando “FUGIR”$
+
+[Help_Text_RegisterKeyItem] 3cd29bb713
+  “REGISTRAR” um item-chave$
+
+[Help_Text_UsingBall] c72147e4b6
+ Usando “BOLA”$
+
+[Help_Text_UsingBait] ce7c10a355
+ Usando “ISCA”$
+
+[Help_Text_UsingRock] 25f349134e
+ Usando “PEDRA”$
+
+[Help_Text_UsingHallOfFame] c161a0e257
+ Usando “HALL DA FAMA”$
+
+[Help_Text_HowToUsePokedex] aa045ee7f2
+{CIRCLE_1} Escolha “POKéDEX” no MENU.\n{CIRCLE_2} Veja os POKéMON com opções como\n   “LISTA POKéMON”,\n   “HABITATS POKéMON” e\n   “PROCURAR”.\n{CIRCLE_3} Escolha um POKéMON para obter\n   informações detalhadas.$
+
+[Help_Text_HowToUsePokemon] 89ae5d2b94
+{CIRCLE_1} Escolha “POKéMON” no MENU.\n{CIRCLE_2} Escolha um POKéMON da equipe.\n{CIRCLE_3} Escolha “RESUMO”, “TROCAR”\n   ou “ITEM”.$
+
+[Help_Text_HowToUseSummary] 53ef67a2fd
+{CIRCLE_1} Escolha “RESUMO”.\n{CIRCLE_2} Aperte esquerda ou direita no\n   direcional {PLUS} para ver as páginas:\n   “INFO POKéMON”\n   “ATRIBUTOS”\n   “GOLPES CONHECIDOS”$
+
+[Help_Text_HowToUseSwitch] 9a22e819d6
+{CIRCLE_1} Escolha o POKéMON que deseja\n   mudar de posição.\n{CIRCLE_2} Selecione “TROCAR”.\n{CIRCLE_3} Escolha o POKéMON que vai\n   trocar de lugar com o primeiro.\nO POKéMON à esquerda da tela será\no primeiro a entrar em batalha.$
+
+[Help_Text_HowToUseItem] 09f50d815d
+{CIRCLE_1} Selecione “ITEM”.\n{CIRCLE_2} Escolha se quer “DAR” um item\n   para o POKéMON segurar ou\n   “PEGAR” o item que ele segura.\nUm POKéMON só pode segurar um\nitem por vez!$
+
+[Help_Text_HowToUseBag] 31dfc2d3d3
+{CIRCLE_1} Escolha “BOLSA” no MENU.\n{CIRCLE_2} Aperte esquerda ou direita no\n   direcional {PLUS} para ver as abas:\n   “ITENS”\n   “ITENS-CHAVE”\n   “POKé BOLAS”\n   Use cima ou baixo para escolher.$
+
+[Help_Text_HowToUseAnItem] ac3a594948
+{CIRCLE_1} Abra o bolso “ITENS”.\n{CIRCLE_2} Aperte cima ou baixo no\n   direcional {PLUS} para escolher.\n{CIRCLE_3} Selecione “USAR” para usar o item.\nAlguns itens não podem ser usados\ndependendo do lugar ou situação.$
+
+[Help_Text_HowToUseKeyItem] 7a330940db
+{CIRCLE_1} Abra o bolso “ITENS-CHAVE”.\n{CIRCLE_2} Aperte cima ou baixo no\n   direcional {PLUS} para escolher.\n{CIRCLE_3} Selecione “USAR” para usar o\n   item-chave escolhido.$
+
+[Help_Text_HowToUsePokeBall] 14095f005f
+{CIRCLE_1} Em luta com POKéMON selvagem,\n   abra o bolso “POKé BOLAS” da\n   BOLSA.\n{CIRCLE_2} Aperte cima ou baixo no\n   direcional {PLUS} para escolher.\n{CIRCLE_3} Selecione “USAR” para jogar a\n   POKé BOLA escolhida.$
+
+[Help_Text_HowToUsePlayer] 7c68a38f1a
+{CIRCLE_1} Selecione “{PLAYER}” no MENU.\n{CIRCLE_2} Seu CARTÃO DE TREINADOR abre\n   com dados básicos. Use o Botão A\n   para virar o CARTÃO.\n{CIRCLE_3} Vários outros dados aparecem no\n   verso do CARTÃO.$
+
+[Help_Text_HowToUseSave] 064f3e6b58
+{CIRCLE_1} Selecione “SALVAR” no MENU.\n{CIRCLE_2} Escolha “SIM” e seu progresso\n   será gravado no arquivo de save.\nApós salvar, você pode desligar o\njogo. Depois, poderá continuar de\nonde salvou.$
+
+[Help_Text_HowToUseOption] 1df05d542b
+{CIRCLE_1} Selecione “OPÇÕES” no MENU.\n{CIRCLE_2} Aperte cima ou baixo no\n   direcional {PLUS} para escolher uma\n   opção e esquerda ou direita para\n   mudar os ajustes.\n{CIRCLE_3} Escolha “CANCELAR” ou aperte o\n   Botão B após concluir os ajustes.$
+
+[Help_Text_HowToUsePotion] 7d98e0e89b
+{CIRCLE_1} Abra o MENU.\n{CIRCLE_2} Aperte cima ou baixo no\n   direcional {PLUS} e escolha “BOLSA”.\n{CIRCLE_3} Escolha “POÇÃO” no bolso\n   “ITENS”.\n{CIRCLE_4} Selecione “USAR”.\n{CIRCLE_5} Escolha o POKéMON a ser curado.$
+
+[Help_Text_HowToUseTownMap] e8d8170942
+{CIRCLE_1} Abra o MENU.\n{CIRCLE_2} Aperte cima ou baixo no\n   direcional {PLUS} e escolha “BOLSA”.\n{CIRCLE_3} Aperte esquerda ou direita até\n   “ITENS-CHAVE” e escolha “MAPA”.\n{CIRCLE_4} Selecione “USAR” para abrir o MAPA.$
+
+[Help_Text_HowToUseTM] 49c52e0e53
+{CIRCLE_1} Abra o MENU.\n{CIRCLE_2} Abra o bolso “ITENS-CHAVE” na\n   “BOLSA”.\n{CIRCLE_3} Escolha “ABRIR” no MT CASE.\n{CIRCLE_4} Selecione “USAR” em uma MT.\n{CIRCLE_5} Escolha um POKéMON que possa\n   aprender o golpe da MT.$
+
+[Help_Text_HowToUseHM] e7bb054e62
+{CIRCLE_1} Abra o MENU.\n{CIRCLE_2} Abra o bolso “ITENS-CHAVE” na\n   “BOLSA”.\n{CIRCLE_3} Escolha “ABRIR” no MT CASE.\n{CIRCLE_4} Selecione “USAR” em uma MO.\n{CIRCLE_5} Escolha quem possa aprendê-la.\nMOs dão trabalho ao apagar, cuidado!$
+
+[Help_Text_HowToUseMoveOutsideOfBattle] 7d58efbf0b
+{CIRCLE_1} Abra o MENU.\n{CIRCLE_2} Selecione “POKéMON”.\n{CIRCLE_3} Escolha um POKéMON com golpe de\n   MO. Os golpes de MO utilizáveis\n   aparecem em azul. Escolha e use o\n   golpe para abrir caminho, voar,\n   surfar, etc.$
+
+[Help_Text_HowToRideBicycle] 8d31609837
+{CIRCLE_1} No MENU, abra “ITENS-CHAVE” na\n   “BOLSA” e escolha a “BICICLETA”.\n{CIRCLE_2} Para pedalar, escolha “USAR”.\n   Pode também usar “REGISTRAR”\n   para usá-la rápido apertando\n   SELECT.$
+
+[Help_Text_HowToEnterName] 7463f0fe3c
+{CIRCLE_1} Leve o cursor até a letra desejada\n   com o direcional {PLUS} e aperte o\n   Botão A para inseri-la.\n{CIRCLE_2} Aperte o Botão B para apagar.\n{CIRCLE_3} Aperte SELECT para alternar entre\n   letras maiúsculas e minúsculas.\n{CIRCLE_4} Aperte o Botão A em “OK”.$
+
+[Help_Text_HowToUsePC] 72171a53d9
+{CIRCLE_1} Vá a um CENTRO POKéMON, chegue\n   perto do PC e aperte o Botão A.$
+
+[Help_Text_HowToUseBillsPC] 50b44e60a6
+{CIRCLE_1} Escolha “PC DE {STR_VAR_1}” no PC.\n{CIRCLE_2} Escolha uma das três primeiras\n   opções do MENU para abrir o Sistema\n   de Armazenamento de POKéMON.\nSe capturar um POKéMON já com seis na\nequipe, ele vai automaticamente para\numa CAIXA do Sistema!$
+
+[Help_Text_HowToUseWithdraw] c17de82266
+{CIRCLE_1} Escolha um POKéMON na CAIXA aberta\n   com o Direcional {PLUS}.\n{CIRCLE_2} Escolha “RETIRAR” para tirar o\n   POKéMON da CAIXA e colocá-lo na\n   sua equipe.\nNão é possível retirar um POKéMON se\nvocê já estiver com seis na equipe!$
+
+[Help_Text_HowToUseDeposit] db279f6e05
+{CIRCLE_1} Escolha um POKéMON da equipe com\n   o Direcional {PLUS}.\n{CIRCLE_2} Selecione “DEPOSITAR”.\n{CIRCLE_3} Escolha a CAIXA e aperte o Botão A\n   para guardar o POKéMON.\nSe você tiver só um POKéMON consigo,\nnão será possível guardá-lo!$
+
+[Help_Text_HowToUseMove] 6b1b494e83
+{CIRCLE_1} Escolha um POKéMON na CAIXA.\n{CIRCLE_2} Pegue o POKéMON em “MOVER” e\n   leve-o para qualquer lugar com o\n   Direcional {PLUS}.\n{CIRCLE_3} Leve o POKéMON até o nome da CAIXA\n   e aperte esquerda ou direita para\n   passá-lo para outra CAIXA.$
+
+[Help_Text_HowToMoveItems] c02cfb3746
+{CIRCLE_1} POKéMON semitransparentes podem\n   segurar um item se selecionados\n   com o Botão A.\n{CIRCLE_2} POKéMON nítidos podem entregar o\n   item que seguram a outro POKéMON\n   ou devolvê-lo à BOLSA com A.$
+
+[Help_Text_HowToUsePlayersPC] e57697e9ca
+{CIRCLE_1} Escolha “PC de {PLAYER}” no PC.\n{CIRCLE_2} Selecione “ITENS GUARDADOS” ou\n   “CARTAS”.\nVocê pode guardar coisas no seu PC\nse a BOLSA encher, ou retirar itens\nque estejam guardados lá.$
+
+[Help_Text_HowToUseWithdrawItem] 3ba3f20662
+{CIRCLE_1} Selecione “RETIRAR ITEM”.\n{CIRCLE_2} Escolha o item a ser retirado.\n{CIRCLE_3} O item pode ser retirado e posto\n   no bolso de ITENS da BOLSA.\n   Também pode ser entregue direto a\n   um POKéMON para segurar.$
+
+[Help_Text_HowToUseDepositItem] 01a6ada26a
+{CIRCLE_1} Selecione “GUARDAR ITEM”.\n{CIRCLE_2} Escolha na BOLSA o item que quer\n   guardar usando o Direcional {PLUS}.\n{CIRCLE_3} Se houver mais de uma unidade,\n   defina a quantia com o Direcional\n   {PLUS} e aperte o Botão A.$
+
+[Help_Text_HowToUseMailbox] b559c3f4de
+Ao tirar uma CARTA de um POKéMON,\nela vai para “CARTAS”. Sem cartas,\nessa opção não pode ser usada.\n{CIRCLE_1} Escolha “PC de {PLAYER}” no PC.\n{CIRCLE_2} Escolha “CARTAS” para lê-las ou\n   dar uma a um POKéMON.$
+
+[Help_Text_HowToUseProfOaksPC] 3be1c89ce3
+{CIRCLE_1} Escolha “PC DO PROF. CARVALHO”.\n{CIRCLE_2} O PROF. CARVALHO vai avaliar a\n   sua POKéDEX.\nAs avaliações dele trazem dicas\npara capturar mais POKéMON!$
+
+[Help_Text_HowToOpenMenu] e5550cbe3d
+{CIRCLE_1} Aperte START.\n{CIRCLE_2} O MENU abrirá no lado direito.\n{CIRCLE_3} Conforme a situação, o MENU pode\n   mostrar opções diferentes.\nO MENU não abre em certos momentos,\ncomo ao conversar, fazer algo,\nbatalhar, etc.$
+
+[Help_Text_HowToUseFight] 2257ca12bb
+{CIRCLE_1} Selecione “LUTAR”.\n{CIRCLE_2} Escolha um dos golpes exibidos\npara que ele seja usado!$
+
+[Help_Text_HowToUsePokemon2] a423254a43
+{CIRCLE_1} Selecione “POKéMON”.\n{CIRCLE_2} Escolha na sua equipe o POKéMON\n   que você quer usar.\n{CIRCLE_3} Se tiver dois ou mais POKéMON,\n   troque-os escolhendo “TROCAR”.\n   Veja os dados em “RESUMO”.$
+
+[Help_Text_HowToUseShift] 056d09e3b7
+Este comando troca o POKéMON em luta\npor outro da sua equipe.\n{CIRCLE_1} Escolha o POKéMON a enviar.\n{CIRCLE_2} Selecione “TROCAR”.\n{CIRCLE_3} O POKéMON escolhido entrará no\n   lugar daquele que está lutando!$
+
+[Help_Text_HowToUseSummary2] 53ef67a2fd
+{CIRCLE_1} Selecione “RESUMO”.\n{CIRCLE_2} Aperte esquerda ou direita no\n   Direcional {PLUS} para ver as abas:\n   “INFO POKéMON”\n   “ATRIBUTOS”\n   “GOLPES”$
+
+[Help_Text_HowToUseBag2] 8d93cad20b
+{CIRCLE_1} Selecione “BOLSA”.\n{CIRCLE_2} Aperte esquerda ou direita no\n   Direcional {PLUS} para mudar de aba:\n   “ITENS”\n   “ITENS-CHAVE”\n   “POKé BOLAS”\n   Aperte cima/baixo para escolher.$
+
+[Help_Text_HowToReadPokedex] 0d60402efa
+{CIRCLE_1} Os POKéMON capturados têm uma\n   marca de POKé BOLA na lista\n   da POKéDEX.\n{CIRCLE_2} Um POKéMON capturado exibe uma\n   grande variedade de dados.\n{CIRCLE_3} Escolha “PRÓX. DADOS” para ver\n   os habitats no MAPA.$
+
+[Help_Text_HowToUseHomePC] c26f99deee
+{CIRCLE_1} Aproxime-se do PC em casa e\n   aperte o Botão A.\n{CIRCLE_2} O PC vai ligar.\n{CIRCLE_3} Selecione “ITENS GUARDADOS” ou\n   “CARTAS”.$
+
+[Help_Text_HowToUseItemStorage] d15abfe216
+{CIRCLE_1} Escolha “RETIRAR ITEM” para pegar\n   um item guardado no seu PC.\n{CIRCLE_2} Escolha “GUARDAR ITEM” para pôr\n   um item da BOLSA no seu PC.$
+
+[Help_Text_HowToUseWithdrawItem2] 3ba3f20662
+{CIRCLE_1} Selecione “RETIRAR ITEM”.\n{CIRCLE_2} Escolha o item a ser retirado.\n{CIRCLE_3} O item pode ser retirado e posto\n   no bolso de ITENS da BOLSA.\n   Também pode ser entregue direto a\n   um POKéMON para segurar.$
+
+[Help_Text_HowToUseDepositItem2] d3689de74e
+{CIRCLE_1} Selecione “GUARDAR ITEM”.\n{CIRCLE_2} Escolha na BOLSA o item que quer\n   guardar usando o Direcional {PLUS}.\n{CIRCLE_3} Se não houver nada na BOLSA, este\n   comando não poderá ser usado!$
+
+[Help_Text_HowToUseMailbox2] cca7cd69d3
+Ao tirar uma CARTA de um POKéMON,\nela vai para “CARTAS”. Sem cartas,\nessa opção não pode ser usada.\n{CIRCLE_1} Escolha uma CARTA pelo nome para\n   lê-la ou dá-la a um POKéMON.$
+
+[Help_Text_HowToUseRun] ab83926824
+Você não pode “FUGIR” de batalhas\ncontra um TREINADOR!\n{CIRCLE_1} Você pode “FUGIR” de selvagens.\n{CIRCLE_2} Sua chance de escapar aumenta se\n   o seu POKéMON em luta for veloz.$
+
+[Help_Text_HowToRegisterKeyItem] cb61f1c0e1
+Você pode “REGISTRAR” um item-chave\npara usá-lo rápido apertando SELECT!\n{CIRCLE_1} Abra o bolso “ITENS-CHAVE”.\n{CIRCLE_2} Escolha o item-chave e depois\n   selecione “REGISTRAR”.$
+
+[Help_Text_HowToUseBall] cced9f24eb
+{CIRCLE_1} Selecione para lançar a POKé BOLA\n   exclusiva da ZONA DE SAFÁRI.\nQuando POKéMON selvagens surgirem,\nlance várias BOLAS SAFÁRI!$
+
+[Help_Text_HowToUseBait] 9bc0f57aae
+{CIRCLE_1} Selecione para jogar a comida\n   exclusiva da ZONA DE SAFÁRI.\nÉ ração POKéMON em bolinhas fáceis\nde comer. Ao jogar ISCA, o POKéMON\nselvagem pode se distrair com ela e\nficar sem fugir!$
+
+[Help_Text_HowToUseRock] 95e6251e5b
+{CIRCLE_1} Selecione para atirar uma pedra do\n   chão na ZONA DE SAFÁRI.\nAtirar uma pedra num POKéMON pode\nfazê-lo fugir, mas também o deixa\nmais fácil de capturar!$
+
+[Help_Text_HowToUseHallOfFame] 40d89b7045
+{CIRCLE_1} Escolha “HALL DA FAMA” no PC.\n{CIRCLE_2} Você poderá ver os POKéMON que\n   entraram para o HALL DA FAMA.$
+
+[Help_Text_HP] afbeaf653c
+PS$
+
+[Help_Text_EXP] fdf7b8567f
+EXP. {LEFT_PAREN}Pontos EXP.{RIGHT_PAREN}$
+
+[Help_Text_Moves] d6bd342a62
+GOLPES$
+
+[Help_Text_Attack] 870910a770
+ATAQUE$
+
+[Help_Text_Defense] 4141f11cc9
+DEFESA$
+
+[Help_Text_SpAtk] b133f207f1
+AT. ESP.$
+
+[Help_Text_SpDef] 3f3b56f55f
+DEF. ESP.$
+
+[Help_Text_Speed] 7e884e6571
+VELOCIDADE$
+
+[Help_Text_Level] 46492a5bc5
+Nv. {LEFT_PAREN}Nível{RIGHT_PAREN}$
+
+[Help_Text_Type] 84b804576d
+TIPO$
+
+[Help_Text_OT] 5aad19a827
+TO$
+
+[Help_Text_Item] 08f25e16f0
+ITEM$
+
+[Help_Text_Ability] b167c4caa4
+HABILIDADE$
+
+[Help_Text_Money] 4cc06ad352
+DINHEIRO$
+
+[Help_Text_MoveType] c53e636058
+TIPO DO GOLPE$
+
+[Help_Text_Nature] 68668366a8
+NATUREZA$
+
+[Help_Text_IDNo] 845b0ba76a
+Nº ID$
+
+[Help_Text_PP] bcfb4070fa
+PP$
+
+[Help_Text_Power] 327a3ae141
+PODER$
+
+[Help_Text_Accuracy] f58baada6c
+PRECISÃO$
+
+[Help_Text_FNT] 642c6b8fc7
+DES$
+
+[Help_Text_Items] c95578d11e
+ITENS$
+
+[Help_Text_KeyItems] 1a0b108d69
+ITENS-CHAVE$
+
+[Help_Text_PokeBalls] 997869bc95
+POKé BOLAS$
+
+[Help_Text_Pokedex] 67bc743b4a
+POKéDEX$
+
+[Help_Text_PlayTime] c4d6d2d0d0
+TEMPO DE JOGO$
+
+[Help_Text_Badges] 37d5653e78
+INSÍGNIAS$
+
+[Help_Text_TextSpeed] 9b9c330a75
+VEL. DO TEXTO$
+
+[Help_Text_BattleScene] 37183e9ae8
+CENA DE BATALHA$
+
+[Help_Text_BattleStyle] c62e83ff03
+ESTILO BATALHA$
+
+[Help_Text_Sound] 220d8ab49b
+SOM$
+
+[Help_Text_ButtonMode] 1c82682e12
+MODO DE BOTÃO$
+
+[Help_Text_Frame] 706619b8db
+MOLDURA$
+
+[Help_Text_Cancel2] 9ca6cdbeab
+CANCELAR$
+
+[Help_Text_TM] a0f962119e
+MT$
+
+[Help_Text_HM] 9e375099de
+MO$
+
+[Help_Text_HMMove] c839bd8dbf
+GOLPE DE MO$
+
+[Help_Text_Evolution] e8ec87d255
+EVOLUÇÃO$
+
+[Help_Text_StatusProblem] 2a737b568f
+PROBLEMA DE STATUS$
+
+[Help_Text_Pokemon] 6cb83ead8b
+POKéMON$
+
+[Help_Text_IDNo2] 845b0ba76a
+Nº ID$
+
+[Help_Text_Money2] 4cc06ad352
+DINHEIRO$
+
+[Help_Text_Badges2] 37d5653e78
+INSÍGNIAS$
+
+[Help_Text_DefineHP] 77fbb5f471
+PS indica a vitalidade de um POKéMON.\nSe o PS de um POKéMON cair a zero,\lele desmaia e não pode mais lutar.\lPor isso, o segredo na batalha é\lzerar o PS do inimigo.\lSe seus POKéMON se ferirem, cure o PS\ldeles num CENTRO POKéMON ou com itens.$
+
+[Help_Text_DefineEXP] 208643802a
+Pontos EXP. significa “Pontos de\nExperiência”. POKéMON ganham EXP. ao\lvencer batalhas em que participam.\lAo acumular EXP. suficiente, o POKéMON\lsobe de nível. A barra de EXP. mostra\lo progresso até o próximo nível e\lzera quando ele sobe de nível.$
+
+[Help_Text_DefineMoves] 3d20c3e9cf
+Um POKéMON pode aprender até quatro\ngolpes diferentes. Há vários tipos\lde golpes, incluindo ataques e golpes\lcom efeitos especiais. Os golpes que\lcada POKéMON aprende variam bastante.\lAlguns golpes podem ser ensinados\lcom itens.$
+
+[Help_Text_DefineAttack] eb83b8c374
+ATAQUE indica a força de um golpe\nfísico. Quanto maior esse atributo,\lmais forte será o ataque.\lEle vale para golpes dos tipos:\lNORMAL, VENENOSO, TERRESTRE,\lVOADOR, INSETO, LUTADOR, PEDRA,\lFANTASMA e AÇO.$
+
+[Help_Text_DefineDefense] 7e22badc8f
+DEFESA indica a resistência de um\nPOKéMON contra golpes físicos.\lQuanto maior esse atributo, menor\lserá o dano de ataques físicos.$
+
+[Help_Text_DefineSpAtk] 9576d75732
+AT. ESP. (Ataque Especial) indica a\nforça de um golpe especial. Quanto\lmaior esse atributo, mais poderoso\lserá o ataque especial.\lEle vale para golpes dos tipos:\lFOGO, ÁGUA, ELÉTRICO, PLANTA, GELO,\lPSÍQUICO, DRAGÃO e SOMBRIO.$
+
+[Help_Text_DefineSpDef] 94a2e1ae0d
+DEF. ESP. (Defesa Especial) indica a\nresistência de um POKéMON contra\lgolpes especiais. Quanto maior esse\latributo, menor será o dano recebido\lde um ataque especial inimigo.$
+
+[Help_Text_DefineSpeed] 9c22da234c
+VELOCIDADE indica a agilidade de um\nPOKéMON. Se esse atributo superar o do\ladversário na batalha, o POKéMON\lpoderá agir antes do oponente mais\llento.$
+
+[Help_Text_DefineLevel] 7cfb7d0d90
+Nv. (Nível) indica o crescimento e a\nforça de um POKéMON.\lEm geral, ao subir de nível, atributos\lcomo PS, ATAQUE e DEFESA aumentam,\ldeixando-o mais forte. Ele também\lpode aprender novos golpes ao subir.$
+
+[Help_Text_DefineType] 36386a3950
+POKéMON e golpes têm tipos próprios.\nCada tipo possui vantagens e\ldesvantagens contra outros tipos.\lComo num jogo de pedra, papel e\ltesoura, o tipo ÁGUA é forte contra\lo tipo FOGO e fraco contra o tipo\lPLANTA.$
+
+[Help_Text_DefineOT] c9869971a6
+TO significa “Treinador Original”,\no primeiro TREINADOR que capturou\lo POKéMON em questão.\lMesmo se o POKéMON for trocado, o\lnome do TO continuará o mesmo.$
+
+[Help_Text_DefineItem] 3b1e5c3e53
+Todo POKéMON pode segurar um item.\nAlguns itens são usados pelo próprio\lPOKéMON em certas situações.\lPara fazer um POKéMON segurar algo,\lescolha o item na BOLSA e use “DAR”\lpara entregá-lo ao POKéMON.$
+
+[Help_Text_DefineAbility] 4d21c15636
+Todo POKéMON tem uma HABILIDADE\nespecial. Há muitos tipos de\lhabilidades, usadas na batalha ou\lfora dela. Elas variam de espécie\lpara espécie, e algumas espécies\lpodem ter mais de uma habilidade.$
+
+[Help_Text_DefineMoney] 208eac7a5b
+Sempre que vencer uma batalha contra\num TREINADOR, você ganha dinheiro.\lGuarde o dinheiro das vitórias para\lfazer compras nos POKé MARTS!$
+
+[Help_Text_DefineMoveType] 63be3a5889
+Os golpes também têm tipos próprios.\nSe um POKéMON usar um golpe do seu\lpróprio tipo, o poder dele aumenta.\lSe o tipo do golpe tiver vantagem\lcontra o alvo, a eficácia dele\ltambém aumenta bastante.$
+
+[Help_Text_DefineNature] bf7c6191da
+Todo POKéMON tem uma personalidade,\nou “NATUREZA”. A natureza parece\linfluenciar como os atributos do\lPOKéMON crescem ao subir de nível.$
+
+[Help_Text_DefineIDNo] 45d07b13d9
+O Nº ID é um número especial ligado\nexclusivamente a você como TREINADOR.\lJunto com o nome do TO, o Nº ID\lidentifica com precisão quem é o\lTreinador Original.\lO Nº ID não muda mesmo que o POKéMON\lseja trocado.$
+
+[Help_Text_DefinePP] ef03f808bf
+PP significa “Pontos de Poder”.\nEle indica quantas vezes certo golpe\lpode ser usado em batalha.\lAssim como o PS, os PP podem ser\lrestaurados num CENTRO POKéMON ou\lusando certos itens.$
+
+[Help_Text_DefinePower] f57fcf499c
+PODER indica a força de um ataque.\nQuanto maior esse número, maior será\lo dano causado ao adversário!$
+
+[Help_Text_DefineAccuracy] 831fe0d0c4
+PRECISÃO indica a probabilidade de o\ngolpe acertar o adversário.\lQuanto maior esse número, maior é a\lchance de o golpe atingir o alvo.$
+
+[Help_Text_DefineFNT] 092f74f961
+DES significa “desmaiado”.\nUm POKéMON desmaia quando seu PS cai\la zero e não pode mais participar das\lbatalhas.\lCure um POKéMON desmaiado em um\lCENTRO POKéMON ou usando um item.$
+
+[Help_Text_DefineItems] 506e652929
+Itens comuns comprados em qualquer\nPOKé MART vão para o bolso de ITENS.\lEles podem ser usados, dados a um\lPOKéMON para segurar ou descartados.$
+
+[Help_Text_DefineKeyItems] 016ffbd247
+Itens importantes que você acha ou\nrecebe de pessoas ficam guardados no\lbolso de ITENS-CHAVE.\lEles podem ser usados ou registrados\lpara uso rápido com SELECT. Assim,\lvocê os usa sem abrir MENU e BOLSA.$
+
+[Help_Text_DefinePokeBalls] c4b8cb283a
+As POKé BOLAS, usadas para capturar\nselvagens, ficam guardadas no bolso\lde POKé BOLAS.\lVocê pode comprá-las em POKé MARTS,\lusá-las, dá-las para segurar ou\ldescartá-las.$
+
+[Help_Text_DefinePokedex] 3733fc117c
+Indica quantas espécies de POKéMON\nvocê já capturou e/ou evoluiu para\lpreencher a POKéDEX.\lEsforce-se para capturar todo tipo\lde POKéMON!$
+
+[Help_Text_DefinePlayTime] 2509012903
+Mostra o tempo total que você já\njogou nesta aventura.$
+
+[Help_Text_DefineBadges] 5a8e2b14c8
+Mostra as INSÍGNIAS da LIGA POKéMON\nque você conquistou.\lGanhe INSÍGNIAS derrotando LÍDERES\lDE GINÁSIO nas cidades e vilas.$
+
+[Help_Text_DefineTextSpeed] 3c650a4f65
+Ajusta a velocidade em que o texto\naparece na tela. Escolha entre\lLENTO, MÉDIO ou RÁPIDO.$
+
+[Help_Text_DefineBattleScene] 012c3b2597
+Permite escolher entre ativar (SIM)\nou desativar (NÃO) as animações de\lbatalha.$
+
+[Help_Text_DefineBattleStyle] 0b8d9e96c6
+Define se você poderá trocar de\nPOKéMON após derrotar um inimigo.\lEscolha “TROCAR” se quiser ter a\lchance de trocar de POKéMON quando\lum adversário desmaiar.$
+
+[Help_Text_DefineSound] 0332fc6995
+Permite escolher entre saída de som\nMONO ou ESTÉREO.$
+
+[Help_Text_DefineButtonMode] c3b0ef3d92
+Em “AJUDA”, os botões L e R exibem\nmensagens de ajuda.\lEm “LR”, os botões L e R trocam as\lpáginas da POKéDEX e bolsos da BOLSA.\lEm “L=A”, o botão L passa a funcionar\lcomo o Botão A.$
+
+[Help_Text_DefineFrame] 0d1d541134
+Você pode escolher o estilo da moldura\nao redor de certos menus. Experimente\las opções e veja qual prefere.$
+
+[Help_Text_DefineCancel2] 6d000e16ec
+As opções marcadas em vermelho serão\naplicadas e você voltará ao MENU.$
+
+[Help_Text_DefineTM] d6346406ad
+Uma MT (Máquina Técnica) serve para\nensinar um golpe a um POKéMON.\lExistem vários tipos diferentes.\lSó os compatíveis aprendem o golpe.\lA MT quebra após um único uso.$
+
+[Help_Text_DefineHM] f5f9ff5405
+Uma MO (Máquina Oculta) ensina um\ngolpe OCULTO a um POKéMON.\lSó os compatíveis podem aprender.\lAo contrário das MTs, uma MO pode ser\lusada várias vezes, mas é difícil para\lum POKéMON esquecer um golpe oculto.$
+
+[Help_Text_DefineHMMove] 7b2a6b76dc
+Golpes OCULTOS são essenciais para a\nsua aventura. Para usá-los fora da\lbatalha, abra o menu “POKéMON” e\lescolha o POKéMON que sabe o golpe.\lAté um POKéMON desmaiado pode usar\lum golpe OCULTO fora de batalha.$
+
+[Help_Text_DefineEvolution] aa61341d36
+Alguns POKéMON passam por grandes\nmudanças (evolução) ao atingirem\lcertos níveis. A evolução muda sua\lforma, seu nome e até os golpes que\lpodem aprender. Certos POKéMON\levoluem de formas além de subir nível.$
+
+[Help_Text_DefineStatusProblem] 6526b70e24
+Problemas de status incluem:\nSono: Impede de usar golpes.\lVeneno: Causa perda contínua de PS.\lParalisia: Pode impedir de atacar.\lQueimadura: Tira PS e baixa ATAQUE.\lCongelado: Impede de usar golpes.\lCure-os com itens ou no CENTRO.$
+
+[Help_Text_DefinePokemon] 40dd978453
+POKéMON é o nome dado às criaturas\nfascinantes que vivem por todo este\lmundo.\lAs pessoas criam POKéMON como amigos,\lbatalham com eles e muito mais.$
+
+[Help_Text_DefineIDNo2] 45d07b13d9
+O Nº ID é um número especial ligado\nexclusivamente a você como TREINADOR.\lJunto com o nome do TO, o Nº ID\lidentifica com precisão quem é o\lTreinador Original.\lO Nº ID não muda mesmo que o POKéMON\lseja trocado.$
+
+[Help_Text_DefineMoney2] 208eac7a5b
+Sempre que vencer uma batalha contra\num TREINADOR, você ganha dinheiro.\lGuarde o dinheiro das vitórias para\lfazer compras nos POKé MARTS!$
+
+[Help_Text_DefineBadges2] 74ff18b172
+Mostra quantas INSÍGNIAS da LIGA\nPOKéMON você já conquistou.\lGanhe INSÍGNIAS derrotando LÍDERES\lDE GINÁSIO nas cidades e vilas.$
+
+[Help_Text_TheHelpSystem] 7f005b501a
+O Sistema de AJUDA$
+
+[Help_Text_TheGame] 19901faf3e
+O jogo$
+
+[Help_Text_WirelessAdapter] bb418d72c1
+Adaptador Wireless$
+
+[Help_Text_GameFundamentals1] c3342dd828
+Noções básicas do jogo 1$
+
+[Help_Text_GameFundamentals2] 373de95cf5
+Noções básicas do jogo 2$
+
+[Help_Text_GameFundamentals3] 9b29e09377
+Noções básicas do jogo 3$
+
+[Help_Text_WhatArePokemon] 602cec15db
+O que são POKéMON?$
+
+[Help_Text_DescTheHelpSystem] e945f8a542
+As mensagens de ajuda mudam conforme\no seu progresso no jogo. Elas foram\lfeitas para auxiliar você sempre que\lprecisar. Se tiver alguma dúvida,\lconsulte o Sistema de AJUDA!$
+
+[Help_Text_DescTheGame] f1fbbeb974
+Você assume o papel principal para\nexplorar o mundo dos POKéMON!\lConversando com as pessoas e\ldesvendando mistérios, novos caminhos\lse abrirão. Alcance seu objetivo ao\llado dos seus incríveis POKéMON!$
+
+[Help_Text_DescWirelessAdapter] 19bef987c3
+Este jogo se comunica sem fios\nusando o Adaptador Wireless.\pJogue sem fio em qualquer lugar, a\nqualquer hora e com qualquer pessoa!\pExperimente jogar com o Adaptador\nWireless sempre conectado!$
+
+[Help_Text_DescGameFundamentals1] cfa1be0f7a
+Visite cada cidade e vila, percorra\ncada estrada, explore cada caverna e\lencare todo desafio enquanto busca se\ltornar o maior TREINADOR de POKéMON!$
+
+[Help_Text_DescGameFundamentals2] 9c88c5da0d
+Em sua aventura, você encontrará\nvários obstáculos. Cada um deles pode\lser superado fazendo algo ou\lresolvendo mistérios. Alguns dependem\lde algo que acontece bem longe dali.$
+
+[Help_Text_DescGameFundamentals3] 08356a0012
+Alguns dos obstáculos no caminho\npodem ser removidos quando seus\lPOKéMON aprendem certos golpes.$
+
+[Help_Text_DescWhatArePokemon] d9cede886c
+POKéMON são criaturas fascinantes\ncheias de mistério. Você pode\lencontrá-los pelo mundo todo… na\lgrama alta, cavernas, mares e mais.\lEles crescem obedientes aos\lTREINADORES que os capturam.$
+
+[Help_Text_UsingTypeMatchupList] ba07a7094c
+Usando a Tabela de Tipos$
+
+[Help_Text_OwnMoveDark] 319d6f2d7a
+Tipo do seu golpe: SOMBRIO$
+
+[Help_Text_OwnPokemonDark] beff93fd91
+Tipo do seu POKéMON: SOMBRIO$
+
+[Help_Text_OwnMoveRock] e477e9f0f2
+Tipo do seu golpe: PEDRA$
+
+[Help_Text_OwnPokemonRock] 9ab17fb327
+Tipo do seu POKéMON: PEDRA$
+
+[Help_Text_OwnMovePsychic] 48fe385421
+Tipo do seu golpe: PSÍQUICO$
+
+[Help_Text_OwnPokemonPsychic] 9c58ef9c3d
+Tipo do seu POKéMON: PSÍQUICO$
+
+[Help_Text_OwnMoveFighting] 9ab106b188
+Tipo do seu golpe: LUTADOR$
+
+[Help_Text_OwnPokemonFighting] f0de1bb319
+Tipo do seu POKéMON: LUTADOR$
+
+[Help_Text_OwnMoveGrass] 6305629ae6
+Tipo do seu golpe: PLANTA$
+
+[Help_Text_OwnPokemonGrass] e86e3d5472
+Tipo do seu POKéMON: PLANTA$
+
+[Help_Text_OwnMoveGhost] 7d2f66b743
+Tipo do seu golpe: FANTASMA$
+
+[Help_Text_OwnPokemonGhost] 76e9af4592
+Tipo do seu POKéMON: FANTASMA$
+
+[Help_Text_OwnMoveIce] c8804e7eb6
+Tipo do seu golpe: GELO$
+
+[Help_Text_OwnPokemonIce] 68b3e83801
+Tipo do seu POKéMON: GELO$
+
+[Help_Text_OwnMoveGround] 63db45d0cf
+Tipo do seu golpe: TERRESTRE$
+
+[Help_Text_OwnPokemonGround] 2a3f11d7f4
+Tipo do seu POKéMON: TERRESTRE$
+
+[Help_Text_OwnMoveElectric] 5a05610376
+Tipo do seu golpe: ELÉTRICO$
+
+[Help_Text_OwnPokemonElectric] b3b8b5e7e7
+Tipo do seu POKéMON: ELÉTRICO$
+
+[Help_Text_OwnMovePoison] 49506ed144
+Tipo do seu golpe: VENENOSO$
+
+[Help_Text_OwnPokemonPoison] 143c3b8c11
+Tipo do seu POKéMON: VENENOSO$
+
+[Help_Text_OwnMoveDragon] ce57e5a6e4
+Tipo do seu golpe: DRAGÃO$
+
+[Help_Text_OwnPokemonDragon] aaa26bb1da
+Tipo do seu POKéMON: DRAGÃO$
+
+[Help_Text_OwnMoveNormal] fa77814c2f
+Tipo do seu golpe: NORMAL$
+
+[Help_Text_OwnPokemonNormal] 0bb7cbab8f
+Tipo do seu POKéMON: NORMAL$
+
+[Help_Text_OwnMoveSteel] 11158cf4cb
+Tipo do seu golpe: AÇO$
+
+[Help_Text_OwnPokemonSteel] c347dd6b75
+Tipo do seu POKéMON: AÇO$
+
+[Help_Text_OwnMoveFlying] 75f2537c18
+Tipo do seu golpe: VOADOR$
+
+[Help_Text_OwnPokemonFlying] ada5d88360
+Tipo do seu POKéMON: VOADOR$
+
+[Help_Text_OwnMoveFire] 681e9fceb0
+Tipo do seu golpe: FOGO$
+
+[Help_Text_OwnPokemonFire] 1d5990d6d1
+Tipo do seu POKéMON: FOGO$

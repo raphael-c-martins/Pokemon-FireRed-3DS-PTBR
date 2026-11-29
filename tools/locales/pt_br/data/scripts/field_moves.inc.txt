@@ -1,0 +1,41 @@
+[Text_MonUsedMove] 3183671143
+{STR_VAR_1} usou {STR_VAR_2}!$
+
+[Text_MonMaySmashRock] d43cba62b3
+É uma pedra bruta, mas um POKéMON\ntalvez consiga quebrá-la.$
+
+[Text_UseStrength] 7d9382c206
+É uma rocha enorme, mas um POKéMON\ntalvez consiga empurrá-la.\pQuer usar FORÇA?$
+
+[Text_MonUsedStrengthCanMoveBoulders] 82b5af72f7
+{STR_VAR_1} usou FORÇA!\pCom a FORÇA de {STR_VAR_1},\ndá pra mover as rochas!$
+
+[Text_MonMayPushBoulder] c2d2f0fa7d
+É uma rocha enorme, mas um POKéMON\ntalvez consiga empurrá-la.$
+
+[Text_StrengthMadeMovingBouldersPossible] 7c96f319fe
+Com FORÇA, dá pra mover\nas rochas.$
+
+[Text_UseWaterfall] 4b18966e53
+É uma cachoeira enorme.\nQuer usar CACHOEIRA?$
+
+[Text_MonUsedWaterfall] e8086528b4
+{STR_VAR_1} usou CACHOEIRA.$
+
+[Text_MonMayGoUnderwater] a7310180f4
+O mar é fundo aqui. Um POKéMON\ntalvez consiga mergulhar.$
+
+[Text_SeaIsDeepUseDive] 0128b6a735
+O mar é fundo aqui.\nQuer usar MERGULHO?$
+
+[Text_MonUsedDive] 3de7899cdd
+{STR_VAR_1} usou MERGULHO.$
+
+[Text_MonMaySurface] 41b02842c5
+A luz vem lá de cima.\nUm POKéMON talvez consiga subir.$
+
+[Text_LightFilteringUseDive] b83e4efae6
+A luz vem lá de cima.\nQuer usar MERGULHO?$
+
+[Text_LooksLikeNothingHere] d2e9573796
+Parece que não tem nada aqui…$

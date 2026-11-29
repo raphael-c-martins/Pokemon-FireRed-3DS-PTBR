@@ -15,11 +15,11 @@ import localize_portuguese as L  # noqa: E402
 CC = shutil.which("cc") or shutil.which("gcc")
 
 TEST_CHARMAP = "\n".join(
-    ["' ' = 00", "'á' = 17", "'ç' = 19", "'é' = 1B", "'ó' = 23", "'ú' = 27",
+    ["' ' = 00", "'Ç' = 04", "'á' = 17", "'ç' = 19", "'é' = 1B", "'ó' = 23", "'ú' = 27",
      "'Ã' = 2F", "'Õ' = 30", "'ã' = 31", "'õ' = 32", "'í' = 6F"]
     + [f"'{chr(ord('A') + i)}' = {0xBB + i:02X}" for i in range(26)]
     + [f"'{chr(ord('a') + i)}' = {0xD5 + i:02X}" for i in range(26)]
-    + ["'!' = AB", "'?' = AC", "'$' = FF", "'\\n' = FE", "PLAYER = FD 01", ""]
+    + ["'!' = AB", "'?' = AC", "'.' = AD", "'$' = FF", "'\\n' = FE", "PLAYER = FD 01", ""]
 )
 TEST_TEXT_C = "static const u8 sFontNormalLatinGlyphWidths[] = {%s};\n" % ", ".join(["6"] * 256)
 
@@ -85,6 +85,76 @@ class LocalizePortugueseTests(unittest.TestCase):
                 r2 = L.localize(tree, "src/battle_main.c", charset, write=False)
             self.assertTrue(any("placeholders" in p for p in r1.problems))
             self.assertTrue(any("at most 9" in p for p in r2.problems))
+
+    def test_supports_firered_items_conditionals_comments_and_braille(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tree = self._make_tree(root)
+            cat = root / "cat"
+            (tree / "src" / "data").mkdir(parents=True, exist_ok=True)
+            items_src = (
+                'const u8 gItemDescription_ITEM_POTION[] = _("Restores HP.");\n'
+                'const struct Item gItems[] = {\n'
+                '    {\n'
+                '        .name = _("POTION"),\n'
+                '        .itemId = ITEM_POTION,\n'
+                '    },\n'
+                '};\n'
+            )
+            (tree / "src" / "data" / "items.h").write_text(items_src, encoding="utf-8")
+            (tree / "data" / "text" / "fame.inc").write_text(
+                'Fame_Label:: @ 0x81AD106\n'
+                '\t.if REVISION < 1\n'
+                '\t.string "Old revision"\n'
+                '\t.else\n'
+                '\t.string "Select NEXT DATA."\n'
+                '\t.endif\n'
+                '#ifdef BUGFIX @ comment\n'
+                '\t.string "Bugfix branch"\n'
+                '#else @ original\n'
+                '\t.string "Normal branch"\n'
+                '#endif\n',
+                encoding="utf-8",
+            )
+            (tree / "data" / "text" / "braille.inc").write_text(
+                'Braille_Text_Up::\n\t.braille "UP$"\n',
+                encoding="utf-8",
+            )
+
+            items_txt = (
+                f"[gItemDescription_ITEM_POTION] {L.text_hash('Restores HP.')}\n"
+                "Restaura PS de um\\nPOKéMON.\n\n"
+                f"[ITEM_POTION] {L.text_hash('POTION')}\n"
+                "POÇÃO\n"
+            )
+            fame_txt = (
+                f"[Fame_Label] {L.text_hash('Select NEXT DATA.Normal branch')}\n"
+                "Selecione DADOS.$"
+            )
+            braille_bad = f"[Braille_Text_Up] {L.text_hash('UP$')}\nCIMAÇÃO$\n"
+            braille_ok = f"[Braille_Text_Up] {L.text_hash('UP$')}\nCIMA$\n"
+
+            (cat / "src" / "data").mkdir(parents=True, exist_ok=True)
+            (cat / "data" / "text").mkdir(parents=True, exist_ok=True)
+            (cat / "src" / "data" / "items.h.txt").write_text(items_txt, encoding="utf-8")
+            (cat / "data" / "text" / "fame.inc.txt").write_text(fame_txt, encoding="utf-8")
+            (cat / "data" / "text" / "braille.inc.txt").write_text(braille_bad, encoding="utf-8")
+
+            charset = L.Charset(tree)
+            with patch.object(L, "ROOT", root), patch.object(L, "CATALOG", cat):
+                res_items = L.localize(tree, "src/data/items.h", charset, write=True)
+                res_fame = L.localize(tree, "data/text/fame.inc", charset, write=True)
+                res_bad_braille = L.localize(tree, "data/text/braille.inc", charset, write=False)
+                (cat / "data" / "text" / "braille.inc.txt").write_text(braille_ok, encoding="utf-8")
+                res_ok_braille = L.localize(tree, "data/text/braille.inc", charset, write=True)
+
+            self.assertEqual(res_items.problems, [])
+            self.assertEqual(res_fame.problems, [])
+            self.assertTrue(res_bad_braille.problems)
+            self.assertEqual(res_ok_braille.problems, [])
+            self.assertIn('.name = _("POÇÃO")', (tree / "src" / "data" / "items.h").read_text(encoding="utf-8"))
+            self.assertNotIn("#endif", (tree / "data" / "text" / "fame.inc").read_text(encoding="utf-8"))
+            self.assertIn('.braille "CIMA$"', (tree / "data" / "text" / "braille.inc").read_text(encoding="utf-8"))
 
     def test_starter_catalog_matches_bootstrapped_tree_if_present(self):
         tree = ROOT / "build" / "upstream"

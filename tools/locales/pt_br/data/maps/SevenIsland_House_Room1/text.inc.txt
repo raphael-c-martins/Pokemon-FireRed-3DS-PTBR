@@ -1,0 +1,11 @@
+[SevenIsland_House_Room1_Text_StrVar1_1] ed70c47616
+{STR_VAR_1}$
+
+[SevenIsland_House_Room2_Text_MatchEndedUpDraw] 01310dac92
+A batalha terminou empatada.$
+
+[SevenIsland_House_Room1_Text_StrVar1_2] ed70c47616
+{STR_VAR_1}$
+
+[SevenIsland_House_Room1_Text_StrVar1_3] ed70c47616
+{STR_VAR_1}$

@@ -1,0 +1,1541 @@
+[gItemDescription_ITEM_MASTER_BALL] 99188c5c24
+A melhor BOLA, que captura qualquer\nPOKéMON sem falhar.
+
+[gItemDescription_ITEM_ULTRA_BALL] 4b0e7604ef
+Uma BOLA ainda melhor, com mais\nchance de captura.
+
+[gItemDescription_ITEM_GREAT_BALL] 8f2a8137db
+Uma boa BOLA, com mais chance de\ncaptura que a POKé.
+
+[gItemDescription_ITEM_POKE_BALL] 7a5c537b85
+Uma ferramenta para capturar\nPOKéMON selvagens.
+
+[gItemDescription_ITEM_NET_BALL] f4085600aa
+Funciona bem com POKéMON dos tipos\nÁGUA e INSETO.
+
+[gItemDescription_ITEM_DIVE_BALL] d04ba71d99
+Funciona melhor com POKéMON do\nfundo do mar.
+
+[gItemDescription_ITEM_NEST_BALL] d1d1efe808
+Funciona melhor com POKéMON mais\nfracos.
+
+[gItemDescription_ITEM_REPEAT_BALL] 5fd61d7af5
+Funciona melhor com POKéMON que já\nforam pegos.
+
+[gItemDescription_ITEM_TIMER_BALL] cf7550b06a
+Fica mais forte quanto mais turnos a\nbatalha durar.
+
+[gItemDescription_ITEM_LUXURY_BALL] d026349922
+Uma BOLA gostosa que deixa o\nPOKéMON amigável.
+
+[gItemDescription_ITEM_PREMIER_BALL] 2cb5d40718
+Uma BOLA rara, feita para lembrar\num evento.
+
+[gItemDescription_ITEM_POTION] 8d3e04ac75
+Recupera 20 PS de um POKéMON.
+
+[gItemDescription_ITEM_ANTIDOTE] 3469c86d69
+Cura um POKéMON envenenado.
+
+[gItemDescription_ITEM_BURN_HEAL] bf5f205e31
+Cura um POKéMON queimado.
+
+[gItemDescription_ITEM_ICE_HEAL] 44398894a0
+Descongela um POKéMON congelado.
+
+[gItemDescription_ITEM_AWAKENING] 2d9a78d54a
+Acorda um POKéMON adormecido.
+
+[gItemDescription_ITEM_PARALYZE_HEAL] 45618c7d6b
+Cura um POKéMON paralisado.
+
+[gItemDescription_ITEM_FULL_RESTORE] e6e13ecaa4
+Recupera todos os PS e cura o\nstatus de um POKéMON.
+
+[gItemDescription_ITEM_MAX_POTION] fe10a6a452
+Recupera todos os PS de um\nPOKéMON.
+
+[gItemDescription_ITEM_HYPER_POTION] e7095d60ce
+Recupera 200 PS de um POKéMON.
+
+[gItemDescription_ITEM_SUPER_POTION] d344bc10fc
+Recupera 50 PS de um POKéMON.
+
+[gItemDescription_ITEM_FULL_HEAL] c87b2f4247
+Cura qualquer problema de status de\num POKéMON.
+
+[gItemDescription_ITEM_REVIVE] 7bca79a7a3
+Reanima um POKéMON desmaiado com\nmetade dos PS.
+
+[gItemDescription_ITEM_MAX_REVIVE] ab09e07320
+Reanima um POKéMON desmaiado com\ntodos os PS.
+
+[gItemDescription_ITEM_FRESH_WATER] 681e610384
+Água mineral que recupera 50 PS.
+
+[gItemDescription_ITEM_SODA_POP] 1b3448a96d
+Um refri com gás que recupera 60\nPS.
+
+[gItemDescription_ITEM_LEMONADE] 9a42db0459
+Uma bebida bem doce que recupera\n80 PS.
+
+[gItemDescription_ITEM_MOOMOO_MILK] e848dd7a10
+Um leite nutritivo que recupera 100\nPS.
+
+[gItemDescription_ITEM_ENERGY_POWDER] 02d51312f3
+Um pó amargo que recupera 50 PS.
+
+[gItemDescription_ITEM_ENERGY_ROOT] c55e1cb672
+Uma raiz amarga que recupera 200\nPS.
+
+[gItemDescription_ITEM_HEAL_POWDER] 1b4be3fc85
+Um pó amargo que cura qualquer\nproblema de status.
+
+[gItemDescription_ITEM_REVIVAL_HERB] a5d2ccb3af
+Uma erva amarga que reanima um\nPOKéMON desmaiado.
+
+[gItemDescription_ITEM_ETHER] 5a1def081a
+Recupera 10 PP de um golpe\nescolhido.
+
+[gItemDescription_ITEM_MAX_ETHER] b9079c0229
+Recupera todos os PP de um golpe\nescolhido.
+
+[gItemDescription_ITEM_ELIXIR] 08307f0b5d
+Recupera 10 PP de todos os golpes.
+
+[gItemDescription_ITEM_MAX_ELIXIR] 0a173d3998
+Recupera todos os PP dos golpes de\num POKéMON.
+
+[gItemDescription_ITEM_LAVA_COOKIE] 13f7943f4f
+Uma especialidade local que cura\nqualquer status.
+
+[gItemDescription_ITEM_BLUE_FLUTE] a4fdfe684e
+Uma flauta de vidro que acorda\nPOKéMON adormecidos.
+
+[gItemDescription_ITEM_YELLOW_FLUTE] 515f803f58
+Uma flauta de vidro que tira o\nPOKéMON da confusão.
+
+[gItemDescription_ITEM_RED_FLUTE] 3a1bcbbc8c
+Uma flauta de vidro que tira o\nPOKéMON da paixão.
+
+[gItemDescription_ITEM_BLACK_FLUTE] c942e4f26f
+Uma flauta de vidro que afasta\nPOKéMON selvagens.
+
+[gItemDescription_ITEM_WHITE_FLUTE] 7f6375b5e0
+Uma flauta de vidro que atrai\nPOKéMON selvagens.
+
+[gItemDescription_ITEM_BERRY_JUICE] cf9e773feb
+Um suco 100% puro que recupera 20\nPS.
+
+[gItemDescription_ITEM_SACRED_ASH] 8838a5a317
+Reanima e recupera todos os POKéMON\ndesmaiados.
+
+[gItemDescription_ITEM_SHOAL_SALT] 70e94dcbe7
+Sal tirado do fundo da CAVERNA\nSHOAL.
+
+[gItemDescription_ITEM_SHOAL_SHELL] e3419f20d5
+Uma concha achada no fundo da\nCAVERNA SHOAL.
+
+[gItemDescription_ITEM_RED_SHARD] 18e1ec4d49
+O caco de um item antigo. Vale\npouco na venda.
+
+[gItemDescription_ITEM_BLUE_SHARD] 64d7255a9a
+O caco de um item antigo. Vale\npouco na venda.
+
+[gItemDescription_ITEM_YELLOW_SHARD] 2f6b93884e
+O caco de um item antigo. Vale\npouco na venda.
+
+[gItemDescription_ITEM_GREEN_SHARD] 13d5fc78a3
+O caco de um item antigo. Vale\npouco na venda.
+
+[gItemDescription_ITEM_PROTEIN] 9e9b118693
+Aumenta o ATAQUE base de um\nPOKéMON.
+
+[gItemDescription_ITEM_IRON] 544622556f
+Aumenta a DEFESA base de um\nPOKéMON.
+
+[gItemDescription_ITEM_CARBOS] 1cebb2f44c
+Aumenta a VELOCIDADE base de um\nPOKéMON.
+
+[gItemDescription_ITEM_CALCIUM] c085b6cf43
+Aumenta o AT. ESP. base de um\nPOKéMON.
+
+[gItemDescription_ITEM_RARE_CANDY] cda5aba2e9
+Sobe o nível de um POKéMON em 1.
+
+[gItemDescription_ITEM_ZINC] 5fb21e3a50
+Aumenta a DEF. ESP. base de um\nPOKéMON.
+
+[gItemDescription_ITEM_GUARD_SPEC] 67d0e7a86d
+Impede que os atributos caiam na\nbatalha.
+
+[gItemDescription_ITEM_DIRE_HIT] f9a435045f
+Aumenta a chance de acerto crítico\nnuma batalha.
+
+[gItemDescription_ITEM_X_ATTACK] a0f7b19f33
+Aumenta o ATAQUE durante uma\nbatalha.
+
+[gItemDescription_ITEM_X_DEFEND] 006545ed33
+Aumenta a DEFESA durante uma\nbatalha.
+
+[gItemDescription_ITEM_X_SPEED] e2c82286c9
+Aumenta a VELOCIDADE numa batalha.
+
+[gItemDescription_ITEM_X_ACCURACY] fff999a3b4
+Aumenta a PRECISÃO dos golpes\ndurante uma batalha.
+
+[gItemDescription_ITEM_X_SPECIAL] f921734fd2
+Aumenta o AT. ESP. durante uma\nbatalha.
+
+[gItemDescription_ITEM_POKE_DOLL] 8ff344a1a8
+Use para fugir de qualquer batalha\ncom um selvagem.
+
+[gItemDescription_ITEM_FLUFFY_TAIL] 00eaf68151
+Use para fugir de qualquer batalha\ncom um selvagem.
+
+[gItemDescription_ITEM_SUPER_REPEL] 9be0deb487
+Afasta POKéMON selvagens fracos por\n200 passos.
+
+[gItemDescription_ITEM_MAX_REPEL] 56f86170d6
+Afasta POKéMON selvagens fracos por\n250 passos.
+
+[gItemDescription_ITEM_ESCAPE_ROPE] ffa2ca1c85
+Use para sair na hora de cavernas e\nlabirintos.
+
+[gItemDescription_ITEM_REPEL] 4214fc0fec
+Afasta POKéMON selvagens fracos por\n100 passos.
+
+[gItemDescription_ITEM_SUN_STONE] 7f238d78ac
+Faz certas espécies de POKéMON\nevoluírem.
+
+[gItemDescription_ITEM_MOON_STONE] 93eaee6cce
+Faz certas espécies de POKéMON\nevoluírem.
+
+[gItemDescription_ITEM_FIRE_STONE] b7b8651536
+Faz certas espécies de POKéMON\nevoluírem.
+
+[gItemDescription_ITEM_THUNDER_STONE] ea420b3f5c
+Faz certas espécies de POKéMON\nevoluírem.
+
+[gItemDescription_ITEM_WATER_STONE] 5f98ba85dc
+Faz certas espécies de POKéMON\nevoluírem.
+
+[gItemDescription_ITEM_LEAF_STONE] 27cfb0f31a
+Faz certas espécies de POKéMON\nevoluírem.
+
+[gItemDescription_ITEM_TINY_MUSHROOM] 78f0dffc33
+Um cogumelo comum que vale pouco\nna venda.
+
+[gItemDescription_ITEM_BIG_MUSHROOM] ced1c168c2
+Um cogumelo raro que vale bastante\nna venda.
+
+[gItemDescription_ITEM_PEARL] 46c67b5873
+Uma pérola bonita que vale pouco na\nvenda.
+
+[gItemDescription_ITEM_BIG_PEARL] 623e304bae
+Uma pérola grande e linda que vale\nbastante na venda.
+
+[gItemDescription_ITEM_STARDUST] c03bd87bc2
+Uma linda areia vermelha. Vale\nbastante na venda.
+
+[gItemDescription_ITEM_STAR_PIECE] 19f70f796d
+Um caco de joia vermelha. Vale\nmuito na venda.
+
+[gItemDescription_ITEM_NUGGET] 7e09d6188d
+Uma pepita de ouro puro. Vale\nbastante na venda.
+
+[gItemDescription_ITEM_ORANGE_MAIL] 5bb64abc08
+CARTA com estampa de ZIGZAGOON,\npara um POKéMON levar.
+
+[gItemDescription_ITEM_HARBOR_MAIL] 0dd3d8f635
+CARTA com estampa de WINGULL, para\num POKéMON levar.
+
+[gItemDescription_ITEM_GLITTER_MAIL] 66fb66dd33
+CARTA com estampa de PIKACHU, para\num POKéMON levar.
+
+[gItemDescription_ITEM_MECH_MAIL] 99a9ec4843
+CARTA com estampa de MAGNEMITE,\npara um POKéMON levar.
+
+[gItemDescription_ITEM_WOOD_MAIL] ddbe90f11c
+CARTA com estampa de SLAKOTH, para\num POKéMON levar.
+
+[gItemDescription_ITEM_WAVE_MAIL] f9c1a19bda
+CARTA com estampa de WAILMER, para\num POKéMON levar.
+
+[gItemDescription_ITEM_BEAD_MAIL] 0241d86356
+CARTA com desenho do POKéMON que a\nsegura.
+
+[gItemDescription_ITEM_SHADOW_MAIL] d7372d3935
+CARTA com estampa de DUSKULL, para\num POKéMON levar.
+
+[gItemDescription_ITEM_TROPIC_MAIL] 33cf0b9960
+CARTA com estampa de BELLOSSOM,\npara um POKéMON levar.
+
+[gItemDescription_ITEM_DREAM_MAIL] 0241d86356
+CARTA com desenho do POKéMON que a\nsegura.
+
+[gItemDescription_ITEM_FAB_MAIL] e04d5c67e6
+CARTA com estampa chique, para um\nPOKéMON levar.
+
+[gItemDescription_ITEM_RETRO_MAIL] e2d21b707e
+CARTA com desenhos de três POKéMON.
+
+[gItemDescription_ITEM_CHERI_BERRY] 8a7b191eb4
+Se segurada, cura a paralisia na\nbatalha.
+
+[gItemDescription_ITEM_CHESTO_BERRY] ed8a229837
+Se segurada, acorda o POKéMON na\nbatalha.
+
+[gItemDescription_ITEM_PECHA_BERRY] 5af6cac8a6
+Se segurada, cura o envenenamento\nna batalha.
+
+[gItemDescription_ITEM_RAWST_BERRY] 8ad8dcf153
+Se segurada, cura queimaduras na\nbatalha.
+
+[gItemDescription_ITEM_ASPEAR_BERRY] a63d42a834
+Se segurada, descongela o POKéMON\nna luta.
+
+[gItemDescription_ITEM_LEPPA_BERRY] f5caf7196a
+Se segurada, recupera 10 PP na\nbatalha.
+
+[gItemDescription_ITEM_ORAN_BERRY] 179d942e5e
+Se segurada, recupera 10 PS na\nbatalha.
+
+[gItemDescription_ITEM_PERSIM_BERRY] 6dbefe6c90
+Se segurada, cura a confusão na\nbatalha.
+
+[gItemDescription_ITEM_LUM_BERRY] 3f013589b4
+Se segurada, cura qualquer status\nna batalha.
+
+[gItemDescription_ITEM_SITRUS_BERRY] 6eea64f90b
+Se segurada, recupera 30 PS na\nbatalha.
+
+[gItemDescription_ITEM_FIGY_BERRY] ddb0902bb9
+Se segurada, recupera PS, mas pode\nconfundir.
+
+[gItemDescription_ITEM_WIKI_BERRY] ddb0902bb9
+Se segurada, recupera PS, mas pode\nconfundir.
+
+[gItemDescription_ITEM_MAGO_BERRY] ddb0902bb9
+Se segurada, recupera PS, mas pode\nconfundir.
+
+[gItemDescription_ITEM_AGUAV_BERRY] ddb0902bb9
+Se segurada, recupera PS, mas pode\nconfundir.
+
+[gItemDescription_ITEM_IAPAPA_BERRY] ddb0902bb9
+Se segurada, recupera PS, mas pode\nconfundir.
+
+[gItemDescription_ITEM_POMEG_BERRY] e0a7cd8c1c
+Deixa o POKéMON amigável, mas baixa\nos PS base.
+
+[gItemDescription_ITEM_KELPSY_BERRY] e0a7cd8c1c
+Deixa o POKéMON amigável, mas baixa\no ATAQUE base.
+
+[gItemDescription_ITEM_QUALOT_BERRY] e0a7cd8c1c
+Deixa o POKéMON amigável, mas baixa\na DEFESA base.
+
+[gItemDescription_ITEM_HONDEW_BERRY] e0a7cd8c1c
+Deixa o POKéMON amigável, mas baixa\no AT. ESP. base.
+
+[gItemDescription_ITEM_GREPA_BERRY] e0a7cd8c1c
+Deixa o POKéMON amigável, mas baixa\na DEF. ESP. base.
+
+[gItemDescription_ITEM_TAMATO_BERRY] e0a7cd8c1c
+Deixa o POKéMON amigável, mas baixa\na VELOC. base.
+
+[gItemDescription_ITEM_LIECHI_BERRY] 19ed3cc95c
+Se segurada, sobe o ATAQUE num\naperto.
+
+[gItemDescription_ITEM_GANLON_BERRY] fe833b3de4
+Se segurada, sobe a DEFESA num\naperto.
+
+[gItemDescription_ITEM_SALAC_BERRY] a827670204
+Se segurada, sobe a VELOCIDADE num\naperto.
+
+[gItemDescription_ITEM_PETAYA_BERRY] bfbedce602
+Se segurada, sobe o AT. ESP. num\naperto.
+
+[gItemDescription_ITEM_APICOT_BERRY] 2e64512bdc
+Se segurada, sobe a DEF. ESP. num\naperto.
+
+[gItemDescription_ITEM_LANSAT_BERRY] a8db5db3f9
+Se segurada, sobe a chance de\ncrítico num aperto.
+
+[gItemDescription_ITEM_STARF_BERRY] 5bf651bf3f
+Se segurada, sobe muito um atributo\nnum aperto.
+
+[gItemDescription_ITEM_BRIGHT_POWDER] 8932c54c90
+Se segurado, ofusca o alvo e baixa\na PRECISÃO.
+
+[gItemDescription_ITEM_WHITE_HERB] 07f0e82809
+Se segurada, restaura qualquer\natributo reduzido.
+
+[gItemDescription_ITEM_MACHO_BRACE] b5ec0d7269
+Se segurada, ajuda a crescer, mas\nreduz a VELOC.
+
+[gItemDescription_ITEM_EXP_SHARE] 474c67d890
+Se segurado, ganha EXP. das\nbatalhas sem participar.
+
+[gItemDescription_ITEM_QUICK_CLAW] cf411cbdc5
+Se segurada, às vezes deixa atacar\nprimeiro.
+
+[gItemDescription_ITEM_SOOTHE_BELL] 8ce91d2be4
+Se segurado, acalma o espírito e\ncria amizade.
+
+[gItemDescription_ITEM_MENTAL_HERB] 022e63ec6e
+Se segurada, tira o POKéMON da\npaixão.
+
+[gItemDescription_ITEM_CHOICE_BAND] 1557c1b483
+Aumenta o poder de um golpe, mas só\npermite usar ele.
+
+[gItemDescription_ITEM_KINGS_ROCK] beab304123
+Se segurada, pode fazer o alvo\nhesitar.
+
+[gItemDescription_ITEM_SILVER_POWDER] f98af434e2
+Se segurado, sobe o poder dos\ngolpes de tipo INSETO.
+
+[gItemDescription_ITEM_AMULET_COIN] 3af222b7ce
+Dobra o dinheiro da batalha se o\ndono participar.
+
+[gItemDescription_ITEM_CLEANSE_TAG] c60a891275
+Se segurado, ajuda a afastar\nPOKéMON selvagens.
+
+[gItemDescription_ITEM_SOUL_DEW] 1a6c70fbea
+Se segurada, sobe AT. ESP. e DEF.\nESP. de LATIOS e LATIAS.
+
+[gItemDescription_ITEM_DEEP_SEA_TOOTH] 426538ab75
+Se segurado, sobe o AT. ESP. de\nCLAMPERL.
+
+[gItemDescription_ITEM_DEEP_SEA_SCALE] 4db0e9d720
+Se segurada, sobe a DEF. ESP. de\nCLAMPERL.
+
+[gItemDescription_ITEM_SMOKE_BALL] 2223fb12a9
+Se segurada, garante a fuga de\nPOKéMON selvagens.
+
+[gItemDescription_ITEM_EVERSTONE] 4ddb8daa26
+Um item misterioso que impede a\nevolução.
+
+[gItemDescription_ITEM_FOCUS_BAND] 4f5a165822
+Se segurada, às vezes impede que o\nPOKéMON desmaie.
+
+[gItemDescription_ITEM_LUCKY_EGG] 1490f1446e
+Se segurado, ganha mais EXP. nas\nbatalhas.
+
+[gItemDescription_ITEM_SCOPE_LENS] 0c29d4b476
+Se segurada, sobe a chance de\nacerto crítico.
+
+[gItemDescription_ITEM_METAL_COAT] 74976ba9bf
+Se segurado, sobe o poder dos\ngolpes de tipo AÇO.
+
+[gItemDescription_ITEM_LEFTOVERS] 435e041634
+Se segurado, recupera PS aos poucos\nna batalha.
+
+[gItemDescription_ITEM_DRAGON_SCALE] b5dedf6188
+Escama estranha de POKéMON de tipo\nDRAGÃO.
+
+[gItemDescription_ITEM_LIGHT_BALL] d83f0a4a2c
+Se segurada, sobe o AT. ESP. de\nPIKACHU.
+
+[gItemDescription_ITEM_SOFT_SAND] 8767584346
+Se segurada, sobe o poder dos\ngolpes de tipo TERRESTRE.
+
+[gItemDescription_ITEM_HARD_STONE] d800bd273b
+Se segurada, sobe o poder dos\ngolpes de tipo PEDRA.
+
+[gItemDescription_ITEM_MIRACLE_SEED] dd1a2ce954
+Se segurada, sobe o poder dos\ngolpes de tipo PLANTA.
+
+[gItemDescription_ITEM_BLACK_GLASSES] 4ed07e25f5
+Se segurado, sobe o poder dos\ngolpes de tipo SOMBRIO.
+
+[gItemDescription_ITEM_BLACK_BELT] fe5fdf25c0
+Se segurada, sobe o poder dos\ngolpes de tipo LUTADOR.
+
+[gItemDescription_ITEM_MAGNET] 9c450506d6
+Se segurado, sobe o poder dos\ngolpes de tipo ELÉTRICO.
+
+[gItemDescription_ITEM_MYSTIC_WATER] 99e041073b
+Se segurada, sobe o poder dos\ngolpes de tipo ÁGUA.
+
+[gItemDescription_ITEM_SHARP_BEAK] c248429ec9
+Se segurado, sobe o poder dos\ngolpes de tipo VOADOR.
+
+[gItemDescription_ITEM_POISON_BARB] 1a1ea0034d
+Se segurada, sobe o poder dos\ngolpes de tipo VENENOSO.
+
+[gItemDescription_ITEM_NEVER_MELT_ICE] 6c17ec8cb5
+Se segurado, sobe o poder dos\ngolpes de tipo GELO.
+
+[gItemDescription_ITEM_SPELL_TAG] d5f020043d
+Se segurado, sobe o poder dos\ngolpes de tipo FANTASMA.
+
+[gItemDescription_ITEM_TWISTED_SPOON] c8fdbfa68a
+Se segurada, sobe o poder dos\ngolpes de tipo PSÍQUICO.
+
+[gItemDescription_ITEM_CHARCOAL] 673c642bf8
+Se segurado, sobe o poder dos\ngolpes de tipo FOGO.
+
+[gItemDescription_ITEM_DRAGON_FANG] a342bdb0eb
+Se segurada, sobe o poder dos\ngolpes de tipo DRAGÃO.
+
+[gItemDescription_ITEM_SILK_SCARF] b3a0942b3c
+Se segurado, sobe o poder dos\ngolpes de tipo NORMAL.
+
+[gItemDescription_ITEM_SHELL_BELL] 01069b0105
+Se segurado, recupera PS ao atingir\no alvo.
+
+[gItemDescription_ITEM_SEA_INCENSE] c23ea70427
+Se segurado, sobe um pouco os\ngolpes de tipo ÁGUA.
+
+[gItemDescription_ITEM_LAX_INCENSE] 79b98b76c1
+Se segurado, baixa de leve a\nPRECISÃO do adversário.
+
+[gItemDescription_ITEM_LUCKY_PUNCH] 284ad1b3cc
+Se segurado, sobe a chance de\ncrítico de CHANSEY.
+
+[gItemDescription_ITEM_METAL_POWDER] a761f931ae
+Se segurado, sobe a DEFESA de\nDITTO.
+
+[gItemDescription_ITEM_THICK_CLUB] b1b3195daa
+Se segurado, sobe o ATAQUE de\nCUBONE ou MAROWAK.
+
+[gItemDescription_ITEM_STICK] b340db9e7a
+Se segurado, sobe o crítico de\nFARFETCH'D.
+
+[gItemDescription_ITEM_RED_SCARF] 8069e68aee
+Se segurado, sobe o ESTILO nos\nCONCURSOS.
+
+[gItemDescription_ITEM_BLUE_SCARF] 7c733a1720
+Se segurado, sobe a BELEZA nos\nCONCURSOS.
+
+[gItemDescription_ITEM_PINK_SCARF] c85bb11a31
+Se segurado, sobe a FOFURA nos\nCONCURSOS.
+
+[gItemDescription_ITEM_GREEN_SCARF] 8ef2782c45
+Se segurado, sobe a ESPERTEZA nos\nCONCURSOS.
+
+[gItemDescription_ITEM_YELLOW_SCARF] f2779b2695
+Se segurado, sobe a FORÇA nos\nCONCURSOS.
+
+[gItemDescription_ITEM_MACH_BIKE] d3ecff4c5e
+Bicicleta dobrável que dobra a sua\nvelocidade ou mais.
+
+[gItemDescription_ITEM_COIN_CASE] 6ea2958d7b
+Um estojo que guarda até 9.999\nFICHAS.
+
+[gItemDescription_ITEM_ITEMFINDER] 36b5013dcb
+Um aparelho que apita perto de itens\nescondidos.
+
+[gItemDescription_ITEM_OLD_ROD] 52139b6738
+Use em qualquer água para pescar\nPOKéMON selvagens.
+
+[gItemDescription_ITEM_GOOD_ROD] b32b2c674e
+Uma vara boa para pescar POKéMON\nselvagens.
+
+[gItemDescription_ITEM_SUPER_ROD] e9194293de
+A melhor vara para pescar POKéMON\nselvagens.
+
+[gItemDescription_ITEM_CONTEST_PASS] 88c342b77c
+O passe que você precisa para\nentrar nos CONCURSOS.
+
+[gItemDescription_ITEM_WAILMER_PAIL] c756ebf489
+Ferramenta para regar FRUTAS e\nplantas.
+
+[gItemDescription_ITEM_SOOT_SACK] 78a175e193
+Um saco para juntar e guardar cinza\nvulcânica.
+
+[gItemDescription_ITEM_ACRO_BIKE] ca20615988
+Bicicleta dobrável que dá saltos e\nempina.
+
+[gItemDescription_ITEM_EON_TICKET] e64c1c616b
+O bilhete de uma balsa para uma\nilha distante no sul.
+
+[gItemDescription_ITEM_RED_ORB] c47c2df230
+Um orbe vermelho brilhante, com um\npoder antigo.
+
+[gItemDescription_ITEM_BLUE_ORB] 9a15506111
+Um orbe azul brilhante, com um\npoder antigo.
+
+[gItemDescription_ITEM_SCANNER] 7250220e0d
+Um aparelho achado dentro do NAVIO\nABANDONADO.
+
+[gItemDescription_ITEM_GO_GOGGLES] c63f7d1829
+Óculos maneiros que protegem os\nolhos da areia.
+
+[gItemDescription_ITEM_METEORITE] 535dae16e3
+Um meteorito achado em METEOR\nFALLS.
+
+[gItemDescription_ITEM_ROOM_1_KEY] 6302774f83
+Abre uma porta dentro do NAVIO\nABANDONADO.
+
+[gItemDescription_ITEM_ROOM_2_KEY] 99f43049ad
+Abre uma porta dentro do NAVIO\nABANDONADO.
+
+[gItemDescription_ITEM_ROOM_4_KEY] 56790f0821
+Abre uma porta dentro do NAVIO\nABANDONADO.
+
+[gItemDescription_ITEM_ROOM_6_KEY] 7befff8c37
+Abre uma porta dentro do NAVIO\nABANDONADO.
+
+[gItemDescription_ITEM_STORAGE_KEY] b68dbec8ab
+A chave do depósito dentro do NAVIO\nABANDONADO.
+
+[gItemDescription_ITEM_ROOT_FOSSIL] 663216f5df
+O fóssil de um POKéMON antigo do\nfundo do mar.
+
+[gItemDescription_ITEM_CLAW_FOSSIL] 154438c035
+O fóssil de um POKéMON antigo do\nfundo do mar.
+
+[gItemDescription_ITEM_POKE_FLUTE] 34ced459b1
+Uma flauta de som doce que acorda\nPOKéMON.
+
+[gItemDescription_ITEM_OLD_AMBER] 74b5332cd7
+Uma pedra com os genes de um\nPOKéMON antigo.
+
+[gItemDescription_ITEM_HELIX_FOSSIL] f2ba448da0
+Pedaço da concha de um POKéMON\nmarinho antigo.
+
+[gItemDescription_ITEM_DOME_FOSSIL] 249ae471b9
+Um pedaço da casca de um POKéMON\nmarinho antigo.
+
+[gItemDescription_ITEM_BICYCLE] 5f3dc81018
+Bicicleta dobrável mais rápida que o\nTÊNIS DE CORRER.
+
+[gItemDescription_ITEM_TOWN_MAP] 5fcbc1e3ab
+Pode ser visto a qualquer hora. Diz\nonde você está.
+
+[gItemDescription_ITEM_FAME_CHECKER] 2a7a77d625
+Guarda informações de gente famosa\npara consultar.
+
+[gItemDescription_ITEM_BERRY_POUCH] 869015e6b2
+Uma bolsa prática que guarda\nFRUTAS.
+
+[gItemDescription_ITEM_TEA] f26b392a9c
+Um chá que mata a sede, feito por\numa senhora.
+
+[gItemDescription_ITEM_POWDER_JAR] 89f2ac648b
+Guarda o PÓ DE FRUTA feito no\nTRITURADOR.
+
+[gItemDescription_ITEM_RUBY] 460cdfbef2
+Uma joia vermelha reluzente que\nsimboliza a paixão.
+
+[gItemDescription_ITEM_SAPPHIRE] 0f03c86099
+Uma joia azul brilhante que\nsimboliza lealdade.
+
+[ITEM_MASTER_BALL] 169e8b16c3
+BOLA MESTRA
+
+[ITEM_ULTRA_BALL] 255ecc61ba
+ULTRA BOLA
+
+[ITEM_GREAT_BALL] fb06174678
+GRANDE BOLA
+
+[ITEM_POKE_BALL] e49c1cc691
+POKé BOLA
+
+[ITEM_SAFARI_BALL] 19b86f7c26
+BOLA SAFÁRI
+
+[ITEM_NET_BALL] 417ea65826
+BOLA TELA
+
+[ITEM_DIVE_BALL] 496d43da70
+BOLA MERGULHO
+
+[ITEM_NEST_BALL] 44f666acbf
+BOLA DE NINHO
+
+[ITEM_REPEAT_BALL] 75202f60f2
+BOLA REPETIÇ.
+
+[ITEM_TIMER_BALL] 9f25bca289
+BOLA TEMPO
+
+[ITEM_LUXURY_BALL] de7fb57922
+BOLA LUXO
+
+[ITEM_PREMIER_BALL] 11ff15f42e
+BOLA PRESENT.
+
+[ITEM_POTION] 1c2e5e8962
+POÇÃO
+
+[ITEM_ANTIDOTE] 3c7aee6482
+ANTÍDOTO
+
+[ITEM_BURN_HEAL] aab62e3b30
+ANTIQUEIMAD.
+
+[ITEM_ICE_HEAL] 2e52293b48
+DESCONGELANTE
+
+[ITEM_AWAKENING] 63f42ab2f2
+DESPERTAR
+
+[ITEM_PARALYZE_HEAL] d37d21c7a1
+CURA PARALIS.
+
+[ITEM_FULL_RESTORE] 14d3bd9853
+RESTAURAÇÃO
+
+[ITEM_MAX_POTION] 0b27249a68
+POÇÃO MÁXIMA
+
+[ITEM_HYPER_POTION] 14545ba198
+HIPERPOÇÃO
+
+[ITEM_SUPER_POTION] fc42640c30
+SUPERPOÇÃO
+
+[ITEM_FULL_HEAL] c3824c4140
+CURA TOTAL
+
+[ITEM_REVIVE] 6ee3d114d7
+REVIVER
+
+[ITEM_MAX_REVIVE] ba496e0c76
+MÁX. REVIVER
+
+[ITEM_FRESH_WATER] 2207168dab
+ÁGUA FRESCA
+
+[ITEM_SODA_POP] f59795e968
+REFRIGERANTE
+
+[ITEM_LEMONADE] b94309423a
+LIMONADA
+
+[ITEM_MOOMOO_MILK] 3ab1fefded
+LEITE MOOMOO
+
+[ITEM_ENERGY_POWDER] ba5846ca79
+PÓ ENERGÉTICO
+
+[ITEM_ENERGY_ROOT] 28e7c1ef4c
+RAIZ ENERGIA
+
+[ITEM_HEAL_POWDER] 1637c891be
+PÓ CURATIVO
+
+[ITEM_REVIVAL_HERB] 7e1614bb0e
+ERVA REVIVER
+
+[ITEM_ETHER] db1c33d0d3
+ÉTER
+
+[ITEM_MAX_ETHER] 486e564462
+ÉTER MÁXIMO
+
+[ITEM_ELIXIR] 3931126cc8
+ELIXIR
+
+[ITEM_MAX_ELIXIR] dfb261d02b
+ELIXIR MÁXIMO
+
+[ITEM_LAVA_COOKIE] d81ba0b25b
+BISCOITO LAVA
+
+[ITEM_BLUE_FLUTE] f846f4bd34
+FLAUTA AZUL
+
+[ITEM_YELLOW_FLUTE] e7455c6875
+FLAUTA AMAR.
+
+[ITEM_RED_FLUTE] dc2ff90d20
+FLAUTA VERM.
+
+[ITEM_BLACK_FLUTE] 7b34ba411f
+FLAUTA PRETA
+
+[ITEM_WHITE_FLUTE] 96801c2c4d
+FLAUTA BRANCA
+
+[ITEM_BERRY_JUICE] e533319698
+SUCO DE FRUTA
+
+[ITEM_SACRED_ASH] 01700a22be
+CINZA SAGRADA
+
+[ITEM_SHOAL_SALT] c522b2a7c7
+SAL DE SHOAL
+
+[ITEM_SHOAL_SHELL] 08eb4dec38
+CONCHA SHOAL
+
+[ITEM_RED_SHARD] fe252d6765
+CACO VERMELHO
+
+[ITEM_BLUE_SHARD] 41a8fda545
+CACO AZUL
+
+[ITEM_YELLOW_SHARD] 94dd7dc831
+CACO AMARELO
+
+[ITEM_GREEN_SHARD] 0fd452bf8e
+CACO VERDE
+
+[ITEM_HP_UP] a381d99a0f
+PS UP
+
+[ITEM_PROTEIN] fc4f007703
+PROTEÍNA
+
+[ITEM_IRON] 78399f0c40
+FERRO
+
+[ITEM_CARBOS] fc77a8051d
+CARBONO
+
+[ITEM_CALCIUM] fcdd6d024f
+CÁLCIO
+
+[ITEM_RARE_CANDY] b7c9d6aa9f
+DOCE RARO
+
+[ITEM_PP_UP] 996a1c855e
+PP UP
+
+[ITEM_ZINC] 3131374d8f
+ZINCO
+
+[ITEM_PP_MAX] e3074edadf
+PP MÁX.
+
+[ITEM_GUARD_SPEC] 6e7c7c1c3a
+GUARDA ESP.
+
+[ITEM_DIRE_HIT] a206a8faa3
+GOLPE MEDONHO
+
+[ITEM_X_ATTACK] 910086475e
+ATAQUE X
+
+[ITEM_X_DEFEND] 20f8cb3cd5
+DEFESA X
+
+[ITEM_X_SPEED] 3c0c033f27
+VELOCIDADE X
+
+[ITEM_X_ACCURACY] 7c479358fe
+PRECISÃO X
+
+[ITEM_X_SPECIAL] 7d9119811c
+ESPECIAL X
+
+[ITEM_POKE_DOLL] 80bea6b053
+POKéBONECO
+
+[ITEM_FLUFFY_TAIL] 2a83f193f7
+CAUDA MACIA
+
+[ITEM_SUPER_REPEL] 8a93805271
+REPELENTE SUP
+
+[ITEM_MAX_REPEL] 232640ba32
+REPELENTE MÁX
+
+[ITEM_ESCAPE_ROPE] 24253aa6e9
+CORDA DE FUGA
+
+[ITEM_REPEL] c8903b6196
+REPELENTE
+
+[ITEM_SUN_STONE] de9be9f82f
+PEDRA SOLAR
+
+[ITEM_MOON_STONE] dc2bdf4cc9
+PEDRA DA LUA
+
+[ITEM_FIRE_STONE] 0829a7162d
+PEDRA DE FOGO
+
+[ITEM_THUNDER_STONE] 8cadea75e9
+PEDRA TROVÃO
+
+[ITEM_WATER_STONE] 5242a0d958
+PEDRA D'ÁGUA
+
+[ITEM_LEAF_STONE] c6ed0bc689
+PEDRA FOLHA
+
+[ITEM_TINY_MUSHROOM] 193bbb300e
+COGUMELINHO
+
+[ITEM_BIG_MUSHROOM] 9c173330cc
+COGUMELÃO
+
+[ITEM_PEARL] 46b089a319
+PÉROLA
+
+[ITEM_BIG_PEARL] d29ff2b535
+PÉROLA GRANDE
+
+[ITEM_STARDUST] 5a14260870
+PÓ ESTELAR
+
+[ITEM_STAR_PIECE] 594c5b5d25
+FRAG. ESTRELA
+
+[ITEM_NUGGET] bd549d83d4
+PEPITA
+
+[ITEM_HEART_SCALE] bd49c64f2d
+ESCAMA CORAÇ.
+
+[ITEM_ORANGE_MAIL] 140174e4be
+CARTA LARANJA
+
+[ITEM_HARBOR_MAIL] a93137c037
+CARTA PORTO
+
+[ITEM_GLITTER_MAIL] 71e76bcd73
+CARTA BRILHO
+
+[ITEM_MECH_MAIL] 269b836b8d
+CARTA MECÂN.
+
+[ITEM_WOOD_MAIL] ee1aeae595
+CARTA MADEIRA
+
+[ITEM_WAVE_MAIL] 6b3fe3b303
+CARTA ONDA
+
+[ITEM_BEAD_MAIL] 5c45321876
+CARTA CONTAS
+
+[ITEM_SHADOW_MAIL] 58c652b6b5
+CARTA SOMBRA
+
+[ITEM_TROPIC_MAIL] bad0ecd547
+CARTA TRÓPICO
+
+[ITEM_DREAM_MAIL] 43151a5908
+CARTA SONHO
+
+[ITEM_FAB_MAIL] 4fd810fe3e
+CARTA FAB.
+
+[ITEM_RETRO_MAIL] 17812a394c
+CARTA RETRÔ
+
+[ITEM_CHERI_BERRY] 77e4888d13
+FRUTA CHERI
+
+[ITEM_CHESTO_BERRY] bb84e2b2f9
+FRUTA CHESTO
+
+[ITEM_PECHA_BERRY] 34d8eb58f8
+FRUTA PECHA
+
+[ITEM_RAWST_BERRY] 8a6388bba1
+FRUTA RAWST
+
+[ITEM_ASPEAR_BERRY] c898734747
+FRUTA ASPEAR
+
+[ITEM_LEPPA_BERRY] aa0bb0af4d
+FRUTA LEPPA
+
+[ITEM_ORAN_BERRY] 35f6d238e2
+FRUTA ORAN
+
+[ITEM_PERSIM_BERRY] 1e8d319ae6
+FRUTA PERSIM
+
+[ITEM_LUM_BERRY] 6cdb46b35c
+FRUTA LUM
+
+[ITEM_SITRUS_BERRY] 5ab378a21a
+FRUTA SITRUS
+
+[ITEM_FIGY_BERRY] c1fcd93761
+FRUTA FIGY
+
+[ITEM_WIKI_BERRY] 3405d8110b
+FRUTA WIKI
+
+[ITEM_MAGO_BERRY] 7444f6cabf
+FRUTA MAGO
+
+[ITEM_AGUAV_BERRY] 5ad6b8f418
+FRUTA AGUAV
+
+[ITEM_IAPAPA_BERRY] 8631f36fe9
+FRUTA IAPAPA
+
+[ITEM_RAZZ_BERRY] 06ef9ea029
+FRUTA RAZZ
+
+[ITEM_BLUK_BERRY] 5f00707167
+FRUTA BLUK
+
+[ITEM_NANAB_BERRY] f741488d7d
+FRUTA NANAB
+
+[ITEM_WEPEAR_BERRY] fc8c9fcd2a
+FRUTA WEPEAR
+
+[ITEM_PINAP_BERRY] 51be85ef4e
+FRUTA PINAP
+
+[ITEM_POMEG_BERRY] 847575ae28
+FRUTA POMEG
+
+[ITEM_KELPSY_BERRY] 0ccecf8867
+FRUTA KELPSY
+
+[ITEM_QUALOT_BERRY] 64bd2bf582
+FRUTA QUALOT
+
+[ITEM_HONDEW_BERRY] f9432dabca
+FRUTA HONDEW
+
+[ITEM_GREPA_BERRY] 1a581502fd
+FRUTA GREPA
+
+[ITEM_TAMATO_BERRY] f819590e96
+FRUTA TAMATO
+
+[ITEM_CORNN_BERRY] 0d4ecbd9c3
+FRUTA CORNN
+
+[ITEM_MAGOST_BERRY] 91c0c273f2
+FRUTA MAGOST
+
+[ITEM_RABUTA_BERRY] e8ffb7647a
+FRUTA RABUTA
+
+[ITEM_NOMEL_BERRY] 751a121c38
+FRUTA NOMEL
+
+[ITEM_SPELON_BERRY] ff9d1e5ebf
+FRUTA SPELON
+
+[ITEM_PAMTRE_BERRY] 0e57d56cee
+FRUTA PAMTRE
+
+[ITEM_WATMEL_BERRY] 65dcd1f628
+FRUTA WATMEL
+
+[ITEM_DURIN_BERRY] caaa83aa54
+FRUTA DURIN
+
+[ITEM_BELUE_BERRY] f990527a34
+FRUTA BELUE
+
+[ITEM_LIECHI_BERRY] 816343bafd
+FRUTA LIECHI
+
+[ITEM_GANLON_BERRY] 2271d2afa4
+FRUTA GANLON
+
+[ITEM_SALAC_BERRY] 27f900a810
+FRUTA SALAC
+
+[ITEM_PETAYA_BERRY] 0369e42571
+FRUTA PETAYA
+
+[ITEM_APICOT_BERRY] 7a601cb992
+FRUTA APICOT
+
+[ITEM_LANSAT_BERRY] b3cf1c341f
+FRUTA LANSAT
+
+[ITEM_STARF_BERRY] 8e60ed8232
+FRUTA STARF
+
+[ITEM_ENIGMA_BERRY] b5401132af
+FRUTA ENIGMA
+
+[ITEM_BRIGHT_POWDER] 03f2862e7b
+PÓ BRILHANTE
+
+[ITEM_WHITE_HERB] 58f2197f09
+ERVA BRANCA
+
+[ITEM_MACHO_BRACE] a6df97e7cf
+PULS. MACHO
+
+[ITEM_EXP_SHARE] 97a5468741
+COMPART. EXP.
+
+[ITEM_QUICK_CLAW] 53bf1f6e39
+GARRA RÁPIDA
+
+[ITEM_SOOTHE_BELL] 3afc8a354d
+GUIZO CALMO
+
+[ITEM_MENTAL_HERB] 9dee381361
+ERVA MENTAL
+
+[ITEM_CHOICE_BAND] c1389b92aa
+FAIXA ESCOLHA
+
+[ITEM_KINGS_ROCK] 777e892bab
+PEDRA DO REI
+
+[ITEM_SILVER_POWDER] f8dae1605e
+PÓ PRATEADO
+
+[ITEM_AMULET_COIN] e252a44c05
+MOEDA AMULETO
+
+[ITEM_CLEANSE_TAG] 3de9caa229
+TALISMÃ PURO
+
+[ITEM_SOUL_DEW] 8353556bb5
+JOIA DA ALMA
+
+[ITEM_DEEP_SEA_TOOTH] b81cb37ff3
+DENTE ABISSAL
+
+[ITEM_DEEP_SEA_SCALE] f7cc0d6769
+ESCAMA ABISS.
+
+[ITEM_SMOKE_BALL] 620c53f5a7
+BOLA FUMAÇA
+
+[ITEM_EVERSTONE] 768c6f332f
+PEDRA ETERNA
+
+[ITEM_FOCUS_BAND] a74afb44a9
+FAIXA FOCAL.
+
+[ITEM_LUCKY_EGG] 9a14fbec43
+OVO DA SORTE
+
+[ITEM_SCOPE_LENS] cc129f7f98
+LENTE ALCANCE
+
+[ITEM_METAL_COAT] c4d12c34a3
+REVEST. METÁL
+
+[ITEM_LEFTOVERS] 2676fb2e1e
+SOBRAS
+
+[ITEM_DRAGON_SCALE] 35e1ef98e6
+ESCAMA DRAGÃO
+
+[ITEM_LIGHT_BALL] f51be1d533
+ESFERA DE LUZ
+
+[ITEM_SOFT_SAND] 1ef2ab1ed3
+AREIA MACIA
+
+[ITEM_HARD_STONE] 3a20c74faf
+PEDRA DURA
+
+[ITEM_MIRACLE_SEED] d3fd077d9f
+SEMENTE MILAG
+
+[ITEM_BLACK_GLASSES] f8d762d139
+ÓCULOS PRETOS
+
+[ITEM_BLACK_BELT] 740f477319
+FAIXA PRETA
+
+[ITEM_MAGNET] 93b38b0f2a
+ÍMÃ
+
+[ITEM_MYSTIC_WATER] c6c530b7e9
+ÁGUA MÍSTICA
+
+[ITEM_SHARP_BEAK] b83c0cb862
+BICO AFIADO
+
+[ITEM_POISON_BARB] 2a7fdc0d35
+FARPA VENENO
+
+[ITEM_NEVER_MELT_ICE] e5e8156f9b
+GELO ETERNO
+
+[ITEM_SPELL_TAG] a2ba398796
+TALISMÃ FEIT.
+
+[ITEM_TWISTED_SPOON] 80e6462ed5
+COLHER TORTA
+
+[ITEM_CHARCOAL] aef0554440
+CARVÃO
+
+[ITEM_DRAGON_FANG] 640bfe799d
+PRESA DRAGÃO
+
+[ITEM_SILK_SCARF] 23be3d5378
+LENÇO DE SEDA
+
+[ITEM_UP_GRADE] b7425ae1e1
+MELHORA
+
+[ITEM_SHELL_BELL] 205ff32028
+SINO CONCHA
+
+[ITEM_SEA_INCENSE] 23e58ad572
+INCENSO MAR
+
+[ITEM_LAX_INCENSE] 97b91aaa4b
+INCENSO CALMO
+
+[ITEM_LUCKY_PUNCH] 059a1e2461
+SOCO DA SORTE
+
+[ITEM_METAL_POWDER] fb424e160f
+PÓ METÁLICO
+
+[ITEM_THICK_CLUB] 4c82ca89a9
+OSSO GROSSO
+
+[ITEM_STICK] 2a7c2a63ed
+ALHO-PORÓ
+
+[ITEM_RED_SCARF] 8473ad454b
+LENÇO VERMEL.
+
+[ITEM_BLUE_SCARF] 68c1bb86e5
+LENÇO AZUL
+
+[ITEM_PINK_SCARF] 914703aba0
+LENÇO ROSA
+
+[ITEM_GREEN_SCARF] 92298405cb
+LENÇO VERDE
+
+[ITEM_YELLOW_SCARF] d83d97ac36
+LENÇO AMARELO
+
+[ITEM_MACH_BIKE] fe0e602bc7
+BICICL. MACH
+
+[ITEM_COIN_CASE] 0939c1a751
+SACOLA MOEDAS
+
+[ITEM_ITEMFINDER] f9a7d00b59
+ACHADOR ITENS
+
+[ITEM_OLD_ROD] 11d40949f4
+VARA ANTIGA
+
+[ITEM_GOOD_ROD] c953978e85
+VARA BOA
+
+[ITEM_SUPER_ROD] 4b625c4c66
+SUPERVARA
+
+[ITEM_SS_TICKET] 877b7901cd
+BILHETE S.S.
+
+[ITEM_CONTEST_PASS] 02d5678c6a
+PASSE CONCUR.
+
+[ITEM_WAILMER_PAIL] b0b5b7b21a
+REGADOR
+
+[ITEM_DEVON_GOODS] 438001aaf4
+PEÇAS DEVON
+
+[ITEM_SOOT_SACK] 5c84cd4082
+SACOLA
+
+[ITEM_BASEMENT_KEY] 8329d74682
+CHAVE PORÃO
+
+[ITEM_ACRO_BIKE] dc74aa3124
+BICICL. ACRO
+
+[ITEM_LETTER] 6dda178917 width=72
+CARTA
+
+[ITEM_EON_TICKET] 4b8a00282e
+BILHETE EON
+
+[ITEM_RED_ORB] f7a4986570
+ORBE VERMELHO
+
+[ITEM_BLUE_ORB] 4c98dd1b96
+ORBE AZUL
+
+[ITEM_SCANNER] 2ba5b289ed
+SCANNER
+
+[ITEM_GO_GOGGLES] 101a8982cc
+DESERTÓCULOS
+
+[ITEM_METEORITE] f30058688e
+METEORITO
+
+[ITEM_ROOM_1_KEY] 09ee461cd1
+CHAVE QTO. 1
+
+[ITEM_ROOM_2_KEY] c6dfb1b06a
+CHAVE QTO. 2
+
+[ITEM_ROOM_4_KEY] 199673dde0
+CHAVE QTO. 4
+
+[ITEM_ROOM_6_KEY] bf871798e5
+CHAVE QTO. 6
+
+[ITEM_STORAGE_KEY] 43dbbac50e
+CHAVE DEPÓS.
+
+[ITEM_ROOT_FOSSIL] 6c944b05fb
+FÓSSIL RAIZ
+
+[ITEM_CLAW_FOSSIL] e15d0df7b0
+FÓSSIL GARRA
+
+[ITEM_DEVON_SCOPE] 6b17ecd7bf
+ESCOPO DEVON
+
+[ITEM_TM01] 4049dde3a2
+MT01
+
+[ITEM_TM02] c87136b3b3
+MT02
+
+[ITEM_TM03] 5438f98049
+MT03
+
+[ITEM_TM04] 2418b405c2
+MT04
+
+[ITEM_TM05] b355c0ca24
+MT05
+
+[ITEM_TM06] f6a7377682
+MT06
+
+[ITEM_TM07] b9651293b0
+MT07
+
+[ITEM_TM08] 745151dc51
+MT08
+
+[ITEM_TM09] c0ca105c90
+MT09
+
+[ITEM_TM10] d2910e0c55
+MT10
+
+[ITEM_TM11] e1777e298d
+MT11
+
+[ITEM_TM12] 702c0476a3
+MT12
+
+[ITEM_TM13] 9b9bf09cc3
+MT13
+
+[ITEM_TM14] 51827ebd74
+MT14
+
+[ITEM_TM15] 25c212b14d
+MT15
+
+[ITEM_TM16] 421689bb8d
+MT16
+
+[ITEM_TM17] 37c294e242
+MT17
+
+[ITEM_TM18] bb98529cfe
+MT18
+
+[ITEM_TM19] ef5389f921
+MT19
+
+[ITEM_TM20] e19a50ca81
+MT20
+
+[ITEM_TM21] e38ee5a072
+MT21
+
+[ITEM_TM22] 1b9ccc6ca4
+MT22
+
+[ITEM_TM23] 9a74a3d2eb
+MT23
+
+[ITEM_TM24] 05062e0144
+MT24
+
+[ITEM_TM25] c9569049ff
+MT25
+
+[ITEM_TM26] a052cc2444
+MT26
+
+[ITEM_TM27] 11a1b45e20
+MT27
+
+[ITEM_TM28] eec1f0eafc
+MT28
+
+[ITEM_TM29] 776d6c0561
+MT29
+
+[ITEM_TM30] cb01db393c
+MT30
+
+[ITEM_TM31] 26388e84d3
+MT31
+
+[ITEM_TM32] 43184768e9
+MT32
+
+[ITEM_TM33] dbfb3b730a
+MT33
+
+[ITEM_TM34] 75edf810dc
+MT34
+
+[ITEM_TM35] 842c027095
+MT35
+
+[ITEM_TM36] 6969b0489a
+MT36
+
+[ITEM_TM37] eb7dcc07d7
+MT37
+
+[ITEM_TM38] db299b1b1e
+MT38
+
+[ITEM_TM39] e009201513
+MT39
+
+[ITEM_TM40] f14e29a804
+MT40
+
+[ITEM_TM41] e87075a916
+MT41
+
+[ITEM_TM42] 4c57408884
+MT42
+
+[ITEM_TM43] 63f4ad4aed
+MT43
+
+[ITEM_TM44] 30ac26edb7
+MT44
+
+[ITEM_TM45] 015bf0a000
+MT45
+
+[ITEM_TM46] a1850bb9b3
+MT46
+
+[ITEM_TM47] 90eb3b2dd5
+MT47
+
+[ITEM_TM48] 60679b17aa
+MT48
+
+[ITEM_TM49] a7a56e7952
+MT49
+
+[ITEM_TM50] 0b28351f5e
+MT50
+
+[ITEM_HM01] 700d46da88
+MO01
+
+[ITEM_HM02] 7c5c564e6f
+MO02
+
+[ITEM_HM03] 1883f44067
+MO03
+
+[ITEM_HM04] 25785b1d95
+MO04
+
+[ITEM_HM05] 482c23eda9
+MO05
+
+[ITEM_HM06] 34d17b5900
+MO06
+
+[ITEM_HM07] 365780560a
+MO07
+
+[ITEM_HM08] dd62402c5a
+MO08
+
+[ITEM_OAKS_PARCEL] ff00c5ab3b
+PACOTE DO OAK
+
+[ITEM_POKE_FLUTE] 967ef3f1bf
+POKéFLAUTA
+
+[ITEM_SECRET_KEY] 6b4301cba3
+CHAVE SECRETA
+
+[ITEM_BIKE_VOUCHER] 60f5ece3fc
+VALE BICICL.
+
+[ITEM_GOLD_TEETH] 5ad91bec5f
+DENTES OURO
+
+[ITEM_OLD_AMBER] 321ed20e04
+ÂMBAR VELHO
+
+[ITEM_CARD_KEY] 5fa4b7cead
+CARTÃO-CHAVE
+
+[ITEM_LIFT_KEY] b0c4fdff58
+CHAVE ELEVAD.
+
+[ITEM_HELIX_FOSSIL] 44ae8551f8
+FÓSS. ESPIRAL
+
+[ITEM_DOME_FOSSIL] 9718e1f038
+FÓSSIL CÚPULA
+
+[ITEM_SILPH_SCOPE] 88b8a1770b
+ESCOPO SILPH
+
+[ITEM_BICYCLE] 8fa79d5f6c
+BICICLETA
+
+[ITEM_TOWN_MAP] 15c4b04d14
+MAPA
+
+[ITEM_VS_SEEKER] 2d535f51c0
+EXPLORADOR VS
+
+[ITEM_FAME_CHECKER] 38374a423f
+VERIFIC. FAMA
+
+[ITEM_TM_CASE] 8d09d8b8c3
+MT CASE
+
+[ITEM_BERRY_POUCH] 71b29aa621
+BOLSA FRUTAS
+
+[ITEM_TEACHY_TV] 9e35c00b26
+TV EDUCATIVA
+
+[ITEM_TRI_PASS] a9ed7a08ab
+PASSE TRIPLO
+
+[ITEM_RAINBOW_PASS] b56a799722
+PASSE ÍRIS
+
+[ITEM_TEA] a3cb0c0a3e
+CHÁ
+
+[ITEM_MYSTIC_TICKET] 6c8a06960f
+BILHETE MÍST.
+
+[ITEM_AURORA_TICKET] 6c521847b8
+BILH. AURORA
+
+[ITEM_POWDER_JAR] 037e2a6e28
+POTE DE PÓ
+
+[ITEM_RUBY] a09b4dd641 width=72
+RUBI
+
+[ITEM_SAPPHIRE] addbc6ca2a width=72
+SAFIRA

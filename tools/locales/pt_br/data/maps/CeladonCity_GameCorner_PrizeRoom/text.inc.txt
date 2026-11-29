@@ -1,0 +1,2 @@
+[CeladonCity_GameCorner_PrizeRoom_Text_WhichPrize] 37c2a0c641
+Qual prêmio você quer?$

@@ -1,0 +1,125 @@
+[sEasyChatWord_Highs] 513f344fe3 width=72
+ALTOS
+
+[sEasyChatWord_Lows] 39ae210117 width=72
+BAIXOS
+
+[sEasyChatWord_Um] d8d9cfd36f width=72
+HUM
+
+[sEasyChatWord_Rear] 5c131756af width=72
+TRASEIRA
+
+[sEasyChatWord_Things] a039574349 width=72
+COISAS
+
+[sEasyChatWord_Thing] 472f09c674 width=72
+COISA
+
+[sEasyChatWord_Below] 98e36bbede width=72
+ABAIXO
+
+[sEasyChatWord_Above] 7510135eae width=72
+ACIMA
+
+[sEasyChatWord_Back] 587eac1112 width=72
+ATRÁS
+
+[sEasyChatWord_High] d77d0b2795 width=72
+ALTO
+
+[sEasyChatWord_Here] c00e02ca1e width=72
+AQUI
+
+[sEasyChatWord_Inside] 918c6bc1d4 width=72
+DENTRO DE
+
+[sEasyChatWord_Outside] cbbef8ce7e width=72
+LÁ FORA
+
+[sEasyChatWord_Beside] 420818279c width=72
+AO LADO
+
+[sEasyChatWord_ThisIsItExcl] df26a9a55c width=72
+É ISSO AÍ!
+
+[sEasyChatWord_This] b8d962f5bb width=72
+ESTE
+
+[sEasyChatWord_Every] 0e47f08f11 width=72
+CADA
+
+[sEasyChatWord_These] bb87c34c31 width=72
+ESTES
+
+[sEasyChatWord_TheseWere] 082e62de47 width=72
+ESTES ERAM
+
+[sEasyChatWord_Down] 30e504c829 width=72
+PRA BAIXO
+
+[sEasyChatWord_That] 61a26854ee width=72
+AQUILO
+
+[sEasyChatWord_ThoseAre] 6d82b5ea75 width=72
+AQUELES SÃO
+
+[sEasyChatWord_ThoseWere] 00ab02c34a width=72
+AQUELES ERAM
+
+[sEasyChatWord_ThatsItExcl] 02bdae84b0 width=72
+É ISSO!
+
+[sEasyChatWord_Am] 80d305c58f width=72
+SOU
+
+[sEasyChatWord_ThatWas] 256fe11cb7 width=72
+AQUILO ERA
+
+[sEasyChatWord_Front] bf753d1d75 width=72
+FRENTE
+
+[sEasyChatWord_Up] 11a66854c0 width=72
+PRA CIMA
+
+[sEasyChatWord_Choice] 20d9bcdb36 width=72
+ESCOLHA
+
+[sEasyChatWord_Far] dca1e7382d width=72
+LONGE
+
+[sEasyChatWord_Away] da4fee0a59 width=72
+EMBORA
+
+[sEasyChatWord_Near] 58a3022f7f width=72
+PERTO DE
+
+[sEasyChatWord_Where] 1c255b91e7 width=72
+ONDE
+
+[sEasyChatWord_When] e3eafa40a0 width=72
+QUANDO
+
+[sEasyChatWord_What] 943f25cc8d width=72
+O QUÊ
+
+[sEasyChatWord_Deep] 5c787a1912 width=72
+FUNDO
+
+[sEasyChatWord_Shallow] bde039c5b7 width=72
+RASO
+
+[sEasyChatWord_Why] 2b7b6b871b width=72
+POR QUÊ
+
+[sEasyChatWord_Confused] 2e95c4b670 width=72
+CONFUSO
+
+[sEasyChatWord_Opposite] 42882b0312 width=72
+OPOSTO
+
+[sEasyChatWord_Left] 969e2cc476 width=72
+ESQUERDA
+
+[sEasyChatWord_Right] 95253203f7 width=72
+DIREITA

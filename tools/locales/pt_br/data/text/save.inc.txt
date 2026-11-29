@@ -1,0 +1,11 @@
+[gText_WouldYouLikeToSaveTheGame] 93a55ddcb0
+Quer salvar o jogo?$
+
+[gText_AlreadySaveFile_WouldLikeToOverwrite] d51d90d1e1
+Já existe um jogo salvo.\nTudo bem gravar por cima dele?$
+
+[gText_SavingDontTurnOffThePower] 66d1e58f35
+SALVANDO…\nNÃO DESLIGUE O APARELHO.$
+
+[gText_PlayerSavedTheGame] 1d30fbfda4
+{PLAYER} salvou o jogo.$

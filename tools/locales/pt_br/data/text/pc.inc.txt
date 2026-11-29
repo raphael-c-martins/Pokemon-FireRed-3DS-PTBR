@@ -1,0 +1,11 @@
+[Text_BootedUpPC] 65e0936607
+{PLAYER} ligou o PC.$
+
+[Text_AccessWhichPC] d133095ab6
+Qual PC você quer acessar?$
+
+[Text_OpenedPkmnStorage] e9bffd19f1
+Sistema de CAIXAS aberto.$
+
+[Text_AccessedPlayersPC] e4903959ff
+Acessou o PC de {PLAYER}.$

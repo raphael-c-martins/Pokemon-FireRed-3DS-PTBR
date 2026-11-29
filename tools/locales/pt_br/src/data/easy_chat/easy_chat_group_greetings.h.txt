@@ -1,0 +1,125 @@
+[sEasyChatWord_Thanks] ffa4516bff width=72
+OBRIGADO
+
+[sEasyChatWord_Yes] 8fff039853 width=72
+SIM
+
+[sEasyChatWord_HereGoes] d83d276396 width=72
+LÁ VAI
+
+[sEasyChatWord_HereICome] a93324ae72 width=72
+AÍ VOU EU
+
+[sEasyChatWord_HereItIs] 2108f0b67e width=72
+AQUI ESTÁ
+
+[sEasyChatWord_Yeah] aef62a01cc width=72
+É
+
+[sEasyChatWord_Welcome] 0139615b45 width=72
+BEM-VINDO
+
+[sEasyChatWord_Oi] 11d8efc984 width=72
+OI
+
+[sEasyChatWord_HowDo] b3921f3933 width=72
+COMO VAI
+
+[sEasyChatWord_Congrats] 815e48fbb5 width=72
+PARABÉNS
+
+[sEasyChatWord_GiveMe] 7d32d0972e width=72
+ME DÁ
+
+[sEasyChatWord_Sorry] 08b4b7de83 width=72
+DESCULPA
+
+[sEasyChatWord_Apologize] 3fcc3b0779 width=72
+DESCULPAR
+
+[sEasyChatWord_Forgive] 6383ff7bc0 width=72
+PERDOAR
+
+[sEasyChatWord_HeyThere] 89b470e374 width=72
+EI, VOCÊ
+
+[sEasyChatWord_Hello] c65f99f8c5 width=72
+OLÁ
+
+[sEasyChatWord_GoodBye] 24cdc930cf width=72
+ADEUS
+
+[sEasyChatWord_ThankYou] 04209ee721 width=72
+VALEU
+
+[sEasyChatWord_IveArrived] 0b189fc5eb width=72
+CHEGUEI
+
+[sEasyChatWord_Pardon] 3fcfe01d26 width=72
+PERDÃO
+
+[sEasyChatWord_Excuse] ca56e7cb00 width=72
+LICENÇA
+
+[sEasyChatWord_SeeYa] c23aca1285 width=72
+ATÉ MAIS
+
+[sEasyChatWord_ExcuseMe] 8047baa862 width=72
+COM LICENÇA
+
+[sEasyChatWord_WellThen] b061f4649b width=72
+BEM, ENTÃO
+
+[sEasyChatWord_GoAhead] c07dacf64b width=72
+PODE IR
+
+[sEasyChatWord_Appreciate] 1118f07f93 width=72
+AGRADECER
+
+[sEasyChatWord_HeyQues] 46261e4523 width=72
+EI?
+
+[sEasyChatWord_WhatsUpQues] 83b79c2225 width=72
+E AÍ?
+
+[sEasyChatWord_HuhQues] 012c8efd07 width=72
+HÃ?
+
+[sEasyChatWord_No] a0509b7780 width=72
+NÃO
+
+[sEasyChatWord_Hi] 253420c115 width=72
+OIÊ
+
+[sEasyChatWord_YeahYeah] cca20c4607 width=72
+TÁ, TÁ
+
+[sEasyChatWord_ByeBye] c46b7d7e0f width=72
+TCHAU
+
+[sEasyChatWord_MeetYou] 71e1412641 width=72
+PRAZER
+
+[sEasyChatWord_Hey] a880c390a6 width=72
+EI
+
+[sEasyChatWord_Smell] 341e57c0ac width=72
+CHEIRAR
+
+[sEasyChatWord_Listening] 2b013e9128 width=72
+OUVINDO
+
+[sEasyChatWord_HooHah] f6a7564d0a width=72
+UH-HÁ
+
+[sEasyChatWord_Yahoo] 5aba460ca2 width=72
+IUPI
+
+[sEasyChatWord_Yo] 5cd0bd9220 width=72
+FALA AÍ
+
+[sEasyChatWord_ComeOver] f5cab6b098 width=72
+VEM CÁ
+
+[sEasyChatWord_CountOn] e901963cd3 width=72
+CONTO COM

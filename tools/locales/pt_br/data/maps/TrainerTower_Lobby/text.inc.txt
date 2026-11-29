@@ -1,0 +1,17 @@
+[TrainerTower_Lobby_Text_LikeToChallengeTrainers] f4d96ebde5
+Quer desafiar os TREINADORES que\nestão esperando?$
+
+[TrainerTower_Lobby_Text_PleaseVisitUsAgain] 83604b5e1c
+Volte a nos visitar!$
+
+[TrainerTower_Lobby_Text_TooBadComeBackTryAgain] bd8e2b20ec
+Que pena.\pAcho que você se esforçou muito\nnas batalhas.\pVolte e tente de novo!$
+
+[TrainerTower_Lobby_Text_GiveItYourBest] 79805e1eab
+Espero que dê o seu melhor.$
+
+[TrainerTower_Lobby_Text_MoveCounterHereWhenTrainersSwitch] 362f46537c
+Quando os TREINADORES trocam de\nlugar, a movimentação é uma loucura.\pPra evitar o tumulto, mudamos o\nbalcão de recepção pra cá.\pDesculpe o transtorno.$
+
+[TrainerTower_Text_XMinYZSec] 2bba552c3e
+{STR_VAR_1} min {STR_VAR_2},{STR_VAR_3} s$

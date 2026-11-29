@@ -1,0 +1,1001 @@
+[gFameCheckerFlavorText_ProfOak0] 32a5d058a2
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LAB. POKéMON DO PROF. CARVALHO$
+
+[gFameCheckerFlavorText_ProfOak1] 60ef51ccdb
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Fazer um guia completo com todos\nos POKéMON do mundo…\pEsse era o meu sonho!$
+
+[gFameCheckerFlavorText_ProfOak2] 5f7ca61439
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O PROF. CARVALHO pode não parecer\ngrande coisa, mas é autoridade em\lPOKéMON.\pMuitos TREINADORES POKéMON têm\ngrande respeito por ele.$
+
+[gFameCheckerFlavorText_ProfOak3] cf865c52bf
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o PROF. CARVALHO mora\ncom seus netos, DAISY e {RIVAL}.$
+
+[gFameCheckerFlavorText_ProfOak4] 378d78b926
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ouvi que CARVALHO se interessou\nmuito por você, criança.\pAquele velhote já foi durão e\nbonitão.\pMas faz décadas disso.\nHoje é só sombra do que foi.$
+
+[gFameCheckerFlavorText_ProfOak5] f6199ef6e6
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O PROF. CARVALHO logo terá o\npróprio programa de rádio.\pVai se chamar SEMINÁRIO POKéMON\nDO PROF. CARVALHO.$
+
+[gFameCheckerFlavorText_Daisy0] a47df24c28
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Se mostrar seu POKéMON à DAISY,\nela sabe o quanto ele gosta de você.\pDe vez em quando, ela até cuida\ne escova um POKéMON pra você.$
+
+[gFameCheckerFlavorText_Daisy1] ae4dd61a4b
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Mas quem os POKéMON mais adoram\né a DAISY, eu acho.$
+
+[gFameCheckerFlavorText_Daisy2] 081ea2a50d
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ela escovava os POKéMON com tanto\ncarinho… Era um anjinho.\pO nome daquela menininha…\nAcho que era DAISY.$
+
+[gFameCheckerFlavorText_Daisy3] cf865c52bf
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o PROF. CARVALHO mora\ncom seus netos, DAISY e {RIVAL}.$
+
+[gFameCheckerFlavorText_Daisy4] d91e52290a
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A DAISY, uma garota de PALLET,\ntoma CHÁ todos os dias.\pEla visita as LOJAS DE CELADON\npara comprar um pouco de CHÁ.$
+
+[gFameCheckerFlavorText_Daisy5] 1bf8a355ba
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A Grande Campeã do CONCURSO\nPOKéMON de Primavera é DAISY\lCARVALHO, de PALLET!$
+
+[gFameCheckerFlavorText_Brock0] dba6fd8db2
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GINÁSIO POKéMON DE PEWTER\nLÍDER: BROCK\lO TREINADOR POKéMON Rocha Sólida!$
+
+[gFameCheckerFlavorText_Brock1] 82708cb3f0
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de POKéMON favorito?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Minha força de vontade inabalável\né visível até nos meus POKéMON.\pMeus POKéMON são duros como rocha\ne têm determinação de aço.\pIsso mesmo: meus POKéMON são\ntodos do tipo PEDRA!$
+
+[gFameCheckerFlavorText_Brock2] dadb9f3710
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Não há muitos TREINADORES POKéMON\nsérios por aqui.\pSão todos tipo CAÇA-INSETOS,\nsabe, apenas amadores.\pMas BROCK, do GINÁSIO DE PEWTER,\nnão é nada disso.$
+
+[gFameCheckerFlavorText_Brock3] ccee21d9c5
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BROCK é legal. Ele não é só forte.\nAs pessoas gostam e o respeitam.\pQuero me tornar um LÍDER DE\nGINÁSIO como ele.$
+
+[gFameCheckerFlavorText_Brock4] 705dc6f40e
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Oi, estou escavando fósseis aqui\nsob o MT. MOON.\pÀs vezes, BROCK do GINÁSIO DE\nPEWTER me dá uma mão.$
+
+[gFameCheckerFlavorText_Brock5] 4ff3c18c55
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BROCK raramente ri, mas dizem que\nnão consegue parar se começar.$
+
+[gFameCheckerFlavorText_Misty0] efdd77beb2
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GINÁSIO POKéMON DE CERULEAN\nLÍDER: MISTY\lA Sereia Moleca!$
+
+[gFameCheckerFlavorText_Misty1] e5eb26536a
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de POKéMON favorito?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Minha estratégia é ataque total\ncom POKéMON do tipo ÁGUA!$
+
+[gFameCheckerFlavorText_Misty2] b8314cd846
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}MISTY é uma TREINADORA que vai\ncontinuar evoluindo sempre.\pEla não vai perder para alguém\ncomo você!$
+
+[gFameCheckerFlavorText_Misty3] b5b83076c2
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}TREINADORES fortes e POKéMON de\nÁGUA são comuns por estas bandas.\pDizem que MISTY, do GINÁSIO DE\nCERULEAN, treina aqui.$
+
+[gFameCheckerFlavorText_Misty4] e708ec01bd
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Este cabo é um ponto famoso para\nencontros românticos.\pMISTY, a LÍDER DE GINÁSIO, tem\ngrandes expectativas por este lugar.$
+
+[gFameCheckerFlavorText_Misty5] e236fe6c3f
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que MISTY idolatra LORELEI,\nda ELITE DOS QUATRO.$
+
+[gFameCheckerFlavorText_LtSurge0] 5eba028982
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GINÁSIO POKéMON DE VERMILION\nLÍDER: LT. SURGE\lO Americano Relâmpago!$
+
+[gFameCheckerFlavorText_LtSurge1] 351b8420c0
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de POKéMON favorito?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Vou te contar, garoto: POKéMON\nelétricos me salvaram na guerra!$
+
+[gFameCheckerFlavorText_LtSurge2] a1f46c993e
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Quando eu estava no Exército,\nLT. SURGE era meu comandante rígido.\pEle cobrava muito duro.$
+
+[gFameCheckerFlavorText_LtSurge3] e86012e0d5
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LT. SURGE sempre foi famoso por\nsua cautela no Exército.$
+
+[gFameCheckerFlavorText_LtSurge4] a3d10222bd
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LT. SURGE instalou as armadilhas\nno GINÁSIO pessoalmente.\pEle pôs travas duplas por todo lado.$
+
+[gFameCheckerFlavorText_LtSurge5] c7b3c49810
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que LT. SURGE foi piloto\nquando morava na América.\pEle usava a eletricidade gerada\npor POKéMON no seu avião.$
+
+[gFameCheckerFlavorText_Erika0] 6161659484
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GINÁSIO POKéMON DE CELADON\nLÍDER: ERIKA\lA Princesa Amante da Natureza!$
+
+[gFameCheckerFlavorText_Erika1] 9593676f7b
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de POKéMON favorito?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Sou aprendiz da arte de arranjos\nflorais.\pMeus POKéMON são exclusivamente do\ntipo PLANTA.$
+
+[gFameCheckerFlavorText_Erika2] cf7c11d194
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nossa LÍDER ERIKA pode ser quieta,\nmas é bem famosa por aqui.$
+
+[gFameCheckerFlavorText_Erika3] 644416a092
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Só usamos POKéMON do tipo PLANTA\nem nosso GINÁSIO.\pPor quê? Também os usamos para\nfazer arranjos de flores!$
+
+[gFameCheckerFlavorText_Erika4] ae4085f208
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de POKéMON favorito?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu jamais colecionaria POKéMON se\neles não fossem atraentes.$
+
+[gFameCheckerFlavorText_Erika5] afc4f08190
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Corre o boato de que, ao espiar o\nGINÁSIO DE CELADON, dá pra ver\lERIKA cochilando.$
+
+[gFameCheckerFlavorText_Koga0] abe72b12a4
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GINÁSIO POKéMON DE FUCHSIA\nLÍDER: KOGA\lO Mestre Ninja Venenoso$
+
+[gFameCheckerFlavorText_Koga1] b7ff823720
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de POKéMON favorito?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Desespere-se ante o horror sutil\ndos POKéMON do tipo VENENOSO!$
+
+[gFameCheckerFlavorText_Koga2] e6e9d74b79
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Mesmo tendo perdido, continuarei\ntreinando conforme os ensinos\lde KOGA, meu mestre ninja.$
+
+[gFameCheckerFlavorText_Koga3] e9693e8ce4
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Meu pai é o LÍDER DE GINÁSIO\ndesta cidade.\pTreino para usar POKéMON VENENOSOS\ntão bem quanto meu pai.$
+
+[gFameCheckerFlavorText_Koga4] 97b35ca127
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que KOGA tem um profundo\nconhecimento de medicina.\pEle até prepara remédios para\ncurar seus POKéMON.$
+
+[gFameCheckerFlavorText_Koga5] 8ce0b26c88
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A ZONA DE SAFÁRI é enorme, não\nacha?\pKOGA, LÍDER DE FUCHSIA, patrulha\no local de tempos em tempos.\pGraças a ele, podemos passear\naqui sabendo que há segurança.$
+
+[gFameCheckerFlavorText_Sabrina0] 583af4f7a3
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GINÁSIO POKéMON DE SAFFRON\nLÍDER: SABRINA\lA Mestra dos POKéMON PSÍQUICOS!$
+
+[gFameCheckerFlavorText_Sabrina1] defa10ebae
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de POKéMON favorito?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Conhece a garota LÍDER DE GINÁSIO\nem SAFFRON?\pEla usa POKéMON do tipo PSÍQUICO,\nnão é?$
+
+[gFameCheckerFlavorText_Sabrina2] 8978237928
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tenho poderes psíquicos desde\nque eu era criança.\pComeçou quando uma colher que\njoguei sem querer entortou.$
+
+[gFameCheckerFlavorText_Sabrina3] c1900ceb98
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Não gosto de batalhar, mas se\ndesejar, mostrarei meus poderes!$
+
+[gFameCheckerFlavorText_Sabrina4] 79babf5976
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que SABRINA consegue se\ncomunicar com seus POKéMON\lem batalha sem dizer uma palavra.$
+
+[gFameCheckerFlavorText_Sabrina5] 975df20c88
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}SABRINA acabou de derrotar o\nMESTRE DO CARATÊ aqui ao lado.$
+
+[gFameCheckerFlavorText_Blaine0] b0935fbae9
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GINÁSIO POKéMON DE CINNABAR\nLÍDER: BLAINE\lO Esquentado Mestre dos Testes!$
+
+[gFameCheckerFlavorText_Blaine1] 261c286c46
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de POKéMON favorito?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Meus POKéMON ardentes são brutos\ne cheios de calor intenso!\pEles incineram todo desafiante!$
+
+[gFameCheckerFlavorText_Blaine2] 22b6281b19
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de POKéMON favorito?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nosso LÍDER, BLAINE, se perdeu\nfeio nas montanhas certa vez.\pAnoiteceu quando surgiu um POKéMON\npássaro envolto em chamas.\pSua luz permitiu que BLAINE\ndescesse em segurança.$
+
+[gFameCheckerFlavorText_Blaine3] 5e965d8fbc
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BLAINE, do GINÁSIO DE CINNABAR,\né um sujeito bem excêntrico.\pEle vive na ilha desde muito antes\nde o LABORATÓRIO ser erguido.$
+
+[gFameCheckerFlavorText_Blaine4] 5018f4883e
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}É uma foto de BLAINE e\nSR. FUJI.\pEles estão lado a lado com\nenormes sorrisos.$
+
+[gFameCheckerFlavorText_Blaine5] 525d0d5748
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que BLAINE só tira seus\nóculos escuros quando está\lcriando novas perguntas de quiz.$
+
+[gFameCheckerFlavorText_Lorelei0] 31c2d433a9
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu sou LORELEI da ELITE DOS QUATRO.$
+
+[gFameCheckerFlavorText_Lorelei1] 0a48671908
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo favorito de POKéMON?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ninguém me supera quando o assunto\nsão POKéMON de gelo.$
+
+[gFameCheckerFlavorText_Lorelei2] 1fcb5cde49
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Onde esta pessoa nasceu?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Uma grande e poderosa TREINADORA\ncresceu nesta ilha.\pAposto que você a conhece.\nÉ a LORELEI da ELITE DOS QUATRO!$
+
+[gFameCheckerFlavorText_Lorelei3] d3a10aed06
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Conhecida pelo estilo lógico, frio\ne calculado em batalha, LORELEI\ltem um segredo surpreendente!$
+
+[gFameCheckerFlavorText_Lorelei4] e05e71f391
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Sabia que a LORELEI tem montes e\nmontes de bonecos de pelúcia?\pToda vez que volta à ILHA QUATRO,\na coleção dela aumenta!$
+
+[gFameCheckerFlavorText_Lorelei5] b15e094dbf
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo favorito de POKéMON?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O LAPRAS dela deve ser o mesmo que\nela conheceu quando criança.\pAcho que foi na CAVERNA ICEFALL\nque ela o capturou.\pTalvez esse POKéMON esteja com ela\ndesde então.$
+
+[gFameCheckerFlavorText_Bruno0] 66d5033029
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu sou BRUNO da ELITE DOS QUATRO!$
+
+[gFameCheckerFlavorText_Bruno1] c2e1c32ce5
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo favorito de POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu vivi e treinei junto dos meus\nPOKéMON lutadores!$
+
+[gFameCheckerFlavorText_Bruno2] 01ae02d360
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BRUNO entrou para a ELITE DOS\nQUATRO por sua ambição ardente de\lenfrentar os melhores TREINADORES.$
+
+[gFameCheckerFlavorText_Bruno3] 60c256dfa5
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BRUNO, meu veterano, visita o SPA\nde vez em quando.\pEle vem recuperar lesões, tanto as\ndele quanto as de seus POKéMON.$
+
+[gFameCheckerFlavorText_Bruno4] 694e885008
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ele é da ELITE DOS QUATRO.\nO nome dele é BRUNO.\pEle foi embora decepcionado ao\nsaber que todas as Barras da\lFúria tinham acabado.$
+
+[gFameCheckerFlavorText_Bruno5] 626d541ec3
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Até o BRUNO…\nEle já treinou antes com um sujeito\lchamado BRAWLY.$
+
+[gFameCheckerFlavorText_Agatha0] 2ae77721d8
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu sou AGATHA da ELITE DOS QUATRO.$
+
+[gFameCheckerFlavorText_Agatha1] aeaf3f3b90
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo favorito de POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Os POKéMON tipo FANTASMA da AGATHA\nsão terrivelmente resistentes.$
+
+[gFameCheckerFlavorText_Agatha2] da27eea17a
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Aquela senhora também tem o pavio\nbem curto.\pNão precisa de quase nada para\nfazer aquela velha brava gritar.$
+
+[gFameCheckerFlavorText_Agatha3] b5ca662a4f
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Na juventude, AGATHA e o PROF.\nCARVALHO eram rivais que disputavam\la supremacia como TREINADORES.$
+
+[gFameCheckerFlavorText_Agatha4] 378d78b926
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Soube que o CARVALHO tem se\ninteressado muito por você, criança.\pAquele velho já foi forte e\nbonito.\pMas isso foi há décadas.\nHoje é só a sombra do que já foi.$
+
+[gFameCheckerFlavorText_Agatha5] 47f60a5990
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Veja a AGATHA, por exemplo.\pEla bateu o recorde como a membro\nmais velha da ELITE DOS QUATRO.$
+
+[gFameCheckerFlavorText_Lance0] 4b2897e3c1
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu lidero a ELITE DOS QUATRO.\pPode me chamar de LANCE, o\nTREINADOR de dragões.$
+
+[gFameCheckerFlavorText_Lance1] 01916faf56
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo favorito de POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Você sabe que dragões são POKéMON\nmíticos.\pSão difíceis de capturar e criar,\nmas seus poderes são superiores.\pSão quase indestrutíveis.\nNão há truque que dê jeito neles.$
+
+[gFameCheckerFlavorText_Lance2] 287e3b4e0f
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ele defende a justiça!\nÉ frio, mas cheio de paixão!\lEle é o máximo, o LANCE!$
+
+[gFameCheckerFlavorText_Lance3] fef05081a8
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Temos um cliente, o LANCE, que\naparece de vez em quando.\pEle sempre compra capas.\pSerá que ele tem várias capas\nidênticas em casa?$
+
+[gFameCheckerFlavorText_Lance4] 9cdcb1506b
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o avô do LANCE é o\nancião de um famoso clã de\lmestres de dragões.$
+
+[gFameCheckerFlavorText_Lance5] 240b05b4e7
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Pelo que ouvi falar, o LANCE tem\numa prima que é LÍDER DE GINÁSIO\lem algum lugar distante.$
+
+[gFameCheckerFlavorText_Bill0] ea816ccf0e
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Afinal, BILL é famoso no mundo\ntodo como POKéMANÍACO.\pEle também inventou o Sistema de\nCAIXAS de POKéMON no PC.$
+
+[gFameCheckerFlavorText_Bill1] 34dc982db6
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo favorito de POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O BILL tem muitos POKéMON!\nEle também coleciona os raros!$
+
+[gFameCheckerFlavorText_Bill2] 42278bb19f
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ele é meu neto!\pSempre gostou de colecionar coisas,\ndesde pequeno!$
+
+[gFameCheckerFlavorText_Bill3] 869f8a63f0
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo favorito de POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BILL é um POKéMANÍACO, então ele\nama todo tipo.\pPelo jeito, o primeiro que ele\ncapturou foi um ABRA.$
+
+[gFameCheckerFlavorText_Bill4] 8d58311d86
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BILL é da CIDADE DE GOLDENROD,\nonde os pais dele ainda moram.\pOuvi dizer que é uma cidade bem\nalegre e movimentada.$
+
+[gFameCheckerFlavorText_Bill5] e761a831bb
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Parece que o BILL não aguenta\ntomar leite de jeito nenhum.$
+
+[gFameCheckerFlavorText_MrFuji0] 9690d42b6f
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ele é muito bondoso.\pEle cuida de POKéMON órfãos e\nabandonados.$
+
+[gFameCheckerFlavorText_MrFuji1] e5bdc51c1c
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Esse velhote entrou direto no nosso\nESCONDERIJO.\pE começou a reclamar que a EQUIPE\nROCKET maltrata os POKéMON.\pEntão estamos só conversando como\nadultos.$
+
+[gFameCheckerFlavorText_MrFuji2] 6613f1048b
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}REVISTA FÃ DE POKéMON\nGrande Sorteio Mensal!\pO cupom de inscrição…\pSumiu! Foi recortado.\nAlguém já deve ter participado.$
+
+[gFameCheckerFlavorText_MrFuji3] 2c9a71e28c
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Há um boato…\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ouvi dizer que o SR. FUJI também\nnão é daqui originalmente.$
+
+[gFameCheckerFlavorText_MrFuji4] 5018f4883e
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}É uma foto de BLAINE e do SR. FUJI.\pEles estão ombro a ombro, dando\ngrandes sorrisos.$
+
+[gFameCheckerFlavorText_MrFuji5] 3c7a3879fd
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Editor: O tímido SR. FUJI recusou\nnossos pedidos de entrevista.\pEle é um homem gentil, adorado e\nrespeitado na VILA LAVENDER.$
+
+[gFameCheckerFlavorText_Giovanni0] 2ff473d111
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A EQUIPE ROCKET captura POKéMON\ndo mundo inteiro.\pSão ferramentas importantes para\nmanter nossos negócios criminosos.\pEu sou o líder, GIOVANNI!$
+
+[gFameCheckerFlavorText_Giovanni1] cff738b2f2
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo favorito de POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Aqueles bandidos que invadiram o\nnosso prédio…\pO CHEFE deles disse que procurava\nPOKéMON fortes.$
+
+[gFameCheckerFlavorText_Giovanni2] 83343d06f6
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O CHEFE da EQUIPE ROCKET é\nterrivelmente cruel!\pPara ele, POKéMON são só ferramentas\npara serem usadas.$
+
+[gFameCheckerFlavorText_Giovanni3] 82652af97c
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bem-vindo ao meu esconderijo!\pSerá assim até que eu devolva à\nEQUIPE ROCKET a sua antiga glória.$
+
+[gFameCheckerFlavorText_Giovanni4] fc14613611
+{COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Não acredito! O GIOVANNI era o\nLÍDER DE GINÁSIO de VIRIDIAN?$
+
+[gFameCheckerFlavorText_Giovanni5] 46060ff958
+{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Você… Você não é filho do GIOVANNI,\né?\pNão, não pode ser.\nO filho do GIOVANNI é ruivo.$
+
+[gFameCheckerPersonName_ProfOak] 2bfe81b7cb
+{COLOR BLUE}{SHADOW LIGHT_BLUE}PROF. CARVALHO$
+
+[gFameCheckerPersonQuote_ProfOak] b6238bfaa6
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: PROF. CARVALHO\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Por que os POKéMON competem e\nbatalham com tanta força por você?\pEles fazem isso porque enxergam o\namor e a confiança que você sente\lpelos POKéMON.\pNunca se esqueça disso.$
+
+[gFameCheckerPersonName_Daisy] c70bb7108a
+{COLOR BLUE}{SHADOW LIGHT_BLUE}DAISY$
+
+[gFameCheckerPersonQuote_Daisy] 0e517a4586
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: DAISY\nPara: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Enquanto eu curtia tranquilamente\nminhas pausas para o chá, você\lficou muito hábil e forte.\pEspero que continue sendo um bom\nrival para o meu irmãozinho.$
+
+[gFameCheckerPersonName_Brock] a18fe6870e
+{COLOR BLUE}{SHADOW LIGHT_BLUE}BROCK$
+
+[gFameCheckerPersonQuote_Brock] c1d2230fb5
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: BROCK\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Neste nosso mundo imenso, deve\nhaver muitos TREINADORES fortes.\pVamos continuar treinando e nos\ntornando ainda mais fortes!$
+
+[gFameCheckerPersonName_Misty] b3790b0a7c
+{COLOR BLUE}{SHADOW LIGHT_BLUE}MISTY$
+
+[gFameCheckerPersonQuote_Misty] b28f0de0f3
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: MISTY\nPara: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Vou continuar treinando aqui neste\nGINÁSIO.\pQuando eu melhorar, adoraria cair\nna estrada e viajar.$
+
+[gFameCheckerPersonName_LtSurge] 34b01f4efc
+{COLOR BLUE}{SHADOW LIGHT_BLUE}TEN. SURGE$
+
+[gFameCheckerPersonQuote_LtSurge] 6bcaaeaeea
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: TEN. SURGE\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ei, jovem!\nVocê me eletrizou na nossa batalha!\pNão sabia que existiam TREINADORES\ncorajosos como você.\pIsso me fez mudar de ideia sobre\nvocê!$
+
+[gFameCheckerPersonName_Erika] 7bdfadcb5b
+{COLOR BLUE}{SHADOW LIGHT_BLUE}ERIKA$
+
+[gFameCheckerPersonQuote_Erika] 56f883b702
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: ERIKA\nPara: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Fico tão feliz por existirem\nTREINADORES fortes como você.\pSó saber disso já me inspira e me\nmotiva a me esforçar mais.\pPor favor, volte a me visitar.\nZzz…$
+
+[gFameCheckerPersonName_Koga] 11c13e3094
+{COLOR BLUE}{SHADOW LIGHT_BLUE}KOGA$
+
+[gFameCheckerPersonQuote_Koga] 54c81a0d52
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: KOGA\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Você e eu devemos mirar mais alto\ne trabalhar duro para superar os\lnossos desafios.\pAgora, preciso treinar minha filha.$
+
+[gFameCheckerPersonName_Sabrina] 56c487869e
+{COLOR BLUE}{SHADOW LIGHT_BLUE}SABRINA$
+
+[gFameCheckerPersonQuote_Sabrina] db0e321856
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: SABRINA\nPara: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O amor que você sente pelos seus\nPOKéMON…\pFoi um poder que jamais foi\nsuperado pelo meu poder psíquico.$
+
+[gFameCheckerPersonName_Blaine] 8a34927702
+{COLOR BLUE}{SHADOW LIGHT_BLUE}BLAINE$
+
+[gFameCheckerPersonQuote_Blaine] 9a80b283b7
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: BLAINE\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Meus POKéMON de fogo!\nEles ficarão ainda mais fortes!\pE agora, um quiz. Quantas espécies\nde POKéMON tipo FOGO existem?$
+
+[gFameCheckerPersonName_Lorelei] 926b678e2e
+{COLOR BLUE}{SHADOW LIGHT_BLUE}LORELEI$
+
+[gFameCheckerPersonQuote_Lorelei] ee27f1ed82
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: LORELEI\nPara: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu precisava agradecer pela sua\najuda.\pMas isso não tem nada a ver com as\nnossas batalhas.\pÉ bom ficar alerta da próxima vez!$
+
+[gFameCheckerPersonName_Bruno] de710aaf77
+{COLOR BLUE}{SHADOW LIGHT_BLUE}BRUNO$
+
+[gFameCheckerPersonQuote_Bruno] 9ef5d2e492
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: BRUNO\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu mesmo senti a super força de\nvocê e dos seus POKéMON.\pDa próxima vez, talvez eu mostre a\nvocê como treinar a si mesmo.$
+
+[gFameCheckerPersonName_Agatha] f9002aeee1
+{COLOR BLUE}{SHADOW LIGHT_BLUE}AGATHA$
+
+[gFameCheckerPersonQuote_Agatha] d884dbed19
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: AGATHA\nPara: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Quando envelhecer, não ouse\namolecer feito o velho CARVALHO!\pSeja como eu e siga batalhando!$
+
+[gFameCheckerPersonName_Lance] 1831cd2af8
+{COLOR BLUE}{SHADOW LIGHT_BLUE}LANCE$
+
+[gFameCheckerPersonQuote_Lance] 48da195074
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: LANCE\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Estou pensando em voltar para a\nminha cidade natal.\pQuero treinar de novo meus POKéMON\ntipo DRAGÃO e fortalecê-los.\pGostaria de convidar você para ir\nà minha cidade natal um dia.$
+
+[gFameCheckerPersonName_Bill] dde764cdf3
+{COLOR BLUE}{SHADOW LIGHT_BLUE}BILL$
+
+[gFameCheckerPersonQuote_Bill] 6f7f84e072
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: BILL\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Olá! O CELIO só teve elogios para\nvocê.\pOuvir isso me deixa muito feliz.\pQuando capturar POKéMON raros, vem\nme mostrar, tá? Promete!$
+
+[gFameCheckerPersonName_MrFuji] ed85d10586
+{COLOR BLUE}{SHADOW LIGHT_BLUE}SR. FUJI$
+
+[gFameCheckerPersonQuote_MrFuji] ee5a4df2ab
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: SR. FUJI\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Em vez de desejar a felicidade\napenas dos seus POKéMON…\p…Posso pedir que deseje a\nfelicidade de todos os POKéMON?$
+
+[gFameCheckerPersonName_Giovanni] 9c7ac54abd
+{COLOR BLUE}{SHADOW LIGHT_BLUE}GIOVANNI$
+
+[gFameCheckerPersonQuote_Giovanni] 5caca87649
+{COLOR BLUE}{SHADOW LIGHT_BLUE}De: GIOVANNI\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Não há nada que eu deseje dizer\na você.\pVou me concentrar apenas em me\naprimorar, e em mais ninguém.$
+
+[gFameCheckerFlavorTextOriginLocation_ProfOak0] ac6dc107ba
+VILA PALLET$
+
+[gFameCheckerFlavorTextOriginLocation_ProfOak1] 882c0bce32
+LAB. DE PESQUISA$
+
+[gFameCheckerFlavorTextOriginLocation_ProfOak2] 882c0bce32
+LAB. DE PESQUISA$
+
+[gFameCheckerFlavorTextOriginLocation_ProfOak3] 766a5c0fb7
+CIDADE DE VIRIDIAN$
+
+[gFameCheckerFlavorTextOriginLocation_ProfOak4] 48173b6ccf
+LIGA POKéMON$
+
+[gFameCheckerFlavorTextOriginLocation_ProfOak5] 882c0bce32
+LAB. DE PESQUISA$
+
+[gFameCheckerFlavorTextOriginLocation_Daisy0] 882c0bce32
+LAB. DE PESQUISA$
+
+[gFameCheckerFlavorTextOriginLocation_Daisy1] 0e737ca1e3
+CIDADE DE VERMILION$
+
+[gFameCheckerFlavorTextOriginLocation_Daisy2] 5ba9947bf5
+LABIRINTO AQUÁTICO$
+
+[gFameCheckerFlavorTextOriginLocation_Daisy3] 766a5c0fb7
+CIDADE DE VIRIDIAN$
+
+[gFameCheckerFlavorTextOriginLocation_Daisy4] fb7ed5b524
+MANSÃO CELADON$
+
+[gFameCheckerFlavorTextOriginLocation_Daisy5] e4aa04793e
+ILHA QUATRO$
+
+[gFameCheckerFlavorTextOriginLocation_Brock0] e5274e8d78
+CIDADE DE PEWTER$
+
+[gFameCheckerFlavorTextOriginLocation_Brock1] e5fdf537ad
+GINÁSIO DE PEWTER$
+
+[gFameCheckerFlavorTextOriginLocation_Brock2] e5274e8d78
+CIDADE DE PEWTER$
+
+[gFameCheckerFlavorTextOriginLocation_Brock3] ce0ff86f8f
+ROTA 4$
+
+[gFameCheckerFlavorTextOriginLocation_Brock4] be041f63b8
+MT. MOON$
+
+[gFameCheckerFlavorTextOriginLocation_Brock5] d92ef2ceb5
+MUSEU DE PEWTER$
+
+[gFameCheckerFlavorTextOriginLocation_Misty0] fdc4c6180c
+CIDADE DE CERULEAN$
+
+[gFameCheckerFlavorTextOriginLocation_Misty1] 4767bb6424
+GINÁSIO DE CERULEAN$
+
+[gFameCheckerFlavorTextOriginLocation_Misty2] 4767bb6424
+GINÁSIO DE CERULEAN$
+
+[gFameCheckerFlavorTextOriginLocation_Misty3] ae21226b6b
+ILHAS SEAFOAM$
+
+[gFameCheckerFlavorTextOriginLocation_Misty4] 9229c6157b
+CABO CERULEAN$
+
+[gFameCheckerFlavorTextOriginLocation_Misty5] fdc4c6180c
+CIDADE DE CERULEAN$
+
+[gFameCheckerFlavorTextOriginLocation_LtSurge0] 0e737ca1e3
+CIDADE DE VERMILION$
+
+[gFameCheckerFlavorTextOriginLocation_LtSurge1] d67140ad16
+GINÁSIO DE VERMILION$
+
+[gFameCheckerFlavorTextOriginLocation_LtSurge2] d67140ad16
+GINÁSIO DE VERMILION$
+
+[gFameCheckerFlavorTextOriginLocation_LtSurge3] d67140ad16
+GINÁSIO DE VERMILION$
+
+[gFameCheckerFlavorTextOriginLocation_LtSurge4] d67140ad16
+GINÁSIO DE VERMILION$
+
+[gFameCheckerFlavorTextOriginLocation_LtSurge5] 0e737ca1e3
+CIDADE DE VERMILION$
+
+[gFameCheckerFlavorTextOriginLocation_Erika0] cfd2e3d7fe
+CIDADE DE CELADON$
+
+[gFameCheckerFlavorTextOriginLocation_Erika1] 907da76eb9
+GINÁSIO DE CELADON$
+
+[gFameCheckerFlavorTextOriginLocation_Erika2] 907da76eb9
+GINÁSIO DE CELADON$
+
+[gFameCheckerFlavorTextOriginLocation_Erika3] 907da76eb9
+GINÁSIO DE CELADON$
+
+[gFameCheckerFlavorTextOriginLocation_Erika4] 907da76eb9
+GINÁSIO DE CELADON$
+
+[gFameCheckerFlavorTextOriginLocation_Erika5] fb7ed5b524
+MANSÃO CELADON$
+
+[gFameCheckerFlavorTextOriginLocation_Koga0] cbe5139fcd
+CIDADE DE FUCHSIA$
+
+[gFameCheckerFlavorTextOriginLocation_Koga1] 04f70044eb
+GINÁSIO DE FUCHSIA$
+
+[gFameCheckerFlavorTextOriginLocation_Koga2] 04f70044eb
+GINÁSIO DE FUCHSIA$
+
+[gFameCheckerFlavorTextOriginLocation_Koga3] cbe5139fcd
+CIDADE DE FUCHSIA$
+
+[gFameCheckerFlavorTextOriginLocation_Koga4] cbe5139fcd
+CIDADE DE FUCHSIA$
+
+[gFameCheckerFlavorTextOriginLocation_Koga5] 459ef4c54d
+ZONA DE SAFÁRI$
+
+[gFameCheckerFlavorTextOriginLocation_Sabrina0] 80c32f01d3
+CIDADE DE SAFFRON$
+
+[gFameCheckerFlavorTextOriginLocation_Sabrina1] d801f1702a
+ILHA TRÊS$
+
+[gFameCheckerFlavorTextOriginLocation_Sabrina2] e63801e4ea
+GINÁSIO DE SAFFRON$
+
+[gFameCheckerFlavorTextOriginLocation_Sabrina3] e63801e4ea
+GINÁSIO DE SAFFRON$
+
+[gFameCheckerFlavorTextOriginLocation_Sabrina4] 80c32f01d3
+CIDADE DE SAFFRON$
+
+[gFameCheckerFlavorTextOriginLocation_Sabrina5] e63801e4ea
+GINÁSIO DE SAFFRON$
+
+[gFameCheckerFlavorTextOriginLocation_Blaine0] 1768ec4e7f
+ILHA CINNABAR$
+
+[gFameCheckerFlavorTextOriginLocation_Blaine1] 7562e77998
+GINÁSIO DE CINNABAR$
+
+[gFameCheckerFlavorTextOriginLocation_Blaine2] 7562e77998
+GINÁSIO DE CINNABAR$
+
+[gFameCheckerFlavorTextOriginLocation_Blaine3] 1768ec4e7f
+ILHA CINNABAR$
+
+[gFameCheckerFlavorTextOriginLocation_Blaine4] 7562e77998
+GINÁSIO DE CINNABAR$
+
+[gFameCheckerFlavorTextOriginLocation_Blaine5] a184a3c3f2
+RESORT ESPLÊNDIDO$
+
+[gFameCheckerFlavorTextOriginLocation_Lorelei0] 48173b6ccf
+LIGA POKéMON$
+
+[gFameCheckerFlavorTextOriginLocation_Lorelei1] 48173b6ccf
+LIGA POKéMON$
+
+[gFameCheckerFlavorTextOriginLocation_Lorelei2] e4aa04793e
+ILHA QUATRO$
+
+[gFameCheckerFlavorTextOriginLocation_Lorelei3] 0a8e5d221b
+ILHA CINCO$
+
+[gFameCheckerFlavorTextOriginLocation_Lorelei4] e4aa04793e
+ILHA QUATRO$
+
+[gFameCheckerFlavorTextOriginLocation_Lorelei5] e4aa04793e
+ILHA QUATRO$
+
+[gFameCheckerFlavorTextOriginLocation_Bruno0] 48173b6ccf
+LIGA POKéMON$
+
+[gFameCheckerFlavorTextOriginLocation_Bruno1] 48173b6ccf
+LIGA POKéMON$
+
+[gFameCheckerFlavorTextOriginLocation_Bruno2] 80c32f01d3
+CIDADE DE SAFFRON$
+
+[gFameCheckerFlavorTextOriginLocation_Bruno3] 81c591b40b
+SPA EMBER$
+
+[gFameCheckerFlavorTextOriginLocation_Bruno4] fc9952f72a
+ILHA DOIS$
+
+[gFameCheckerFlavorTextOriginLocation_Bruno5] d7d061a5c3
+CÂNION SEVAULT$
+
+[gFameCheckerFlavorTextOriginLocation_Agatha0] 48173b6ccf
+LIGA POKéMON$
+
+[gFameCheckerFlavorTextOriginLocation_Agatha1] 5d29e89f8b
+PLANALTO ÍNDIGO$
+
+[gFameCheckerFlavorTextOriginLocation_Agatha2] 5d29e89f8b
+PLANALTO ÍNDIGO$
+
+[gFameCheckerFlavorTextOriginLocation_Agatha3] 81615c9544
+ILHA SETE$
+
+[gFameCheckerFlavorTextOriginLocation_Agatha4] 48173b6ccf
+LIGA POKéMON$
+
+[gFameCheckerFlavorTextOriginLocation_Agatha5] 35d2e4e3ae
+ILHA SEIS$
+
+[gFameCheckerFlavorTextOriginLocation_Lance0] 48173b6ccf
+LIGA POKéMON$
+
+[gFameCheckerFlavorTextOriginLocation_Lance1] 48173b6ccf
+LIGA POKéMON$
+
+[gFameCheckerFlavorTextOriginLocation_Lance2] 80c32f01d3
+CIDADE DE SAFFRON$
+
+[gFameCheckerFlavorTextOriginLocation_Lance3] 25c0de08ad
+DEPT. DE CELADON$
+
+[gFameCheckerFlavorTextOriginLocation_Lance4] 5d29e89f8b
+PLANALTO ÍNDIGO$
+
+[gFameCheckerFlavorTextOriginLocation_Lance5] 5d29e89f8b
+PLANALTO ÍNDIGO$
+
+[gFameCheckerFlavorTextOriginLocation_Bill0] fdc4c6180c
+CIDADE DE CERULEAN$
+
+[gFameCheckerFlavorTextOriginLocation_Bill1] fdc4c6180c
+CIDADE DE CERULEAN$
+
+[gFameCheckerFlavorTextOriginLocation_Bill2] cbe5139fcd
+CIDADE DE FUCHSIA$
+
+[gFameCheckerFlavorTextOriginLocation_Bill3] 0cdd82ed73
+ILHA UM$
+
+[gFameCheckerFlavorTextOriginLocation_Bill4] 0cdd82ed73
+ILHA UM$
+
+[gFameCheckerFlavorTextOriginLocation_Bill5] 0cdd82ed73
+ILHA UM$
+
+[gFameCheckerFlavorTextOriginLocation_MrFuji0] 09d364420f
+VILA LAVENDER$
+
+[gFameCheckerFlavorTextOriginLocation_MrFuji1] 319ce7e6c6
+TORRE POKéMON$
+
+[gFameCheckerFlavorTextOriginLocation_MrFuji2] 09d364420f
+VILA LAVENDER$
+
+[gFameCheckerFlavorTextOriginLocation_MrFuji3] 09d364420f
+VILA LAVENDER$
+
+[gFameCheckerFlavorTextOriginLocation_MrFuji4] 7562e77998
+GINÁSIO DE CINNABAR$
+
+[gFameCheckerFlavorTextOriginLocation_MrFuji5] 1768ec4e7f
+ILHA CINNABAR$
+
+[gFameCheckerFlavorTextOriginLocation_Giovanni0] 1778138768
+ESCONDERIJO ROCKET$
+
+[gFameCheckerFlavorTextOriginLocation_Giovanni1] 6213ce563d
+SILPH CO.$
+
+[gFameCheckerFlavorTextOriginLocation_Giovanni2] 6213ce563d
+SILPH CO.$
+
+[gFameCheckerFlavorTextOriginLocation_Giovanni3] fccb426571
+GINÁSIO DE VIRIDIAN$
+
+[gFameCheckerFlavorTextOriginLocation_Giovanni4] fccb426571
+GINÁSIO DE VIRIDIAN$
+
+[gFameCheckerFlavorTextOriginLocation_Giovanni5] 9f5667582d
+DEPÓSITO ROCKET$
+
+[gFameCheckerFlavorTextOriginObjectName_ProfOak0] 7047a5ca37
+PLACA$
+
+[gFameCheckerFlavorTextOriginObjectName_ProfOak1] a0ff991b7b
+PROF. CARVALHO$
+
+[gFameCheckerFlavorTextOriginObjectName_ProfOak2] 7006fca515
+ASSISTENTE$
+
+[gFameCheckerFlavorTextOriginObjectName_ProfOak3] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_ProfOak4] cd3b18463c
+AGATHA$
+
+[gFameCheckerFlavorTextOriginObjectName_ProfOak5] 7006fca515
+ASSISTENTE$
+
+[gFameCheckerFlavorTextOriginObjectName_Daisy0] 7006fca515
+ASSISTENTE$
+
+[gFameCheckerFlavorTextOriginObjectName_Daisy1] 807d9c917f
+MULHER$
+
+[gFameCheckerFlavorTextOriginObjectName_Daisy2] 0681803dbe
+HOMEM$
+
+[gFameCheckerFlavorTextOriginObjectName_Daisy3] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Daisy4] bc2dac08b7
+SENHORA$
+
+[gFameCheckerFlavorTextOriginObjectName_Daisy5] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Brock0] 7047a5ca37
+PLACA$
+
+[gFameCheckerFlavorTextOriginObjectName_Brock1] 7cdd9239f3
+BROCK$
+
+[gFameCheckerFlavorTextOriginObjectName_Brock2] 1fa328291a
+RAPAZ$
+
+[gFameCheckerFlavorTextOriginObjectName_Brock3] a2be2449fc
+GAROTO$
+
+[gFameCheckerFlavorTextOriginObjectName_Brock4] 0681803dbe
+HOMEM$
+
+[gFameCheckerFlavorTextOriginObjectName_Brock5] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Misty0] 7047a5ca37
+PLACA$
+
+[gFameCheckerFlavorTextOriginObjectName_Misty1] 73b7d4c84b
+MISTY$
+
+[gFameCheckerFlavorTextOriginObjectName_Misty2] 20bcd29fcf
+LUIS$
+
+[gFameCheckerFlavorTextOriginObjectName_Misty3] 1fa328291a
+RAPAZ$
+
+[gFameCheckerFlavorTextOriginObjectName_Misty4] ad0950a884
+DAMA$
+
+[gFameCheckerFlavorTextOriginObjectName_Misty5] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_LtSurge0] 7047a5ca37
+PLACA$
+
+[gFameCheckerFlavorTextOriginObjectName_LtSurge1] cfbf6ea0f6
+TEN. SURGE$
+
+[gFameCheckerFlavorTextOriginObjectName_LtSurge2] a657c5f429
+TUCKER$
+
+[gFameCheckerFlavorTextOriginObjectName_LtSurge3] a657c5f429
+TUCKER$
+
+[gFameCheckerFlavorTextOriginObjectName_LtSurge4] 8f61f4060d
+DWAYNE$
+
+[gFameCheckerFlavorTextOriginObjectName_LtSurge5] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Erika0] 7047a5ca37
+PLACA$
+
+[gFameCheckerFlavorTextOriginObjectName_Erika1] 474c113f0c
+ERIKA$
+
+[gFameCheckerFlavorTextOriginObjectName_Erika2] 455988f87a
+LOLA$
+
+[gFameCheckerFlavorTextOriginObjectName_Erika3] 780bef900d
+TAMIA$
+
+[gFameCheckerFlavorTextOriginObjectName_Erika4] 474c113f0c
+ERIKA$
+
+[gFameCheckerFlavorTextOriginObjectName_Erika5] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Koga0] 7047a5ca37
+PLACA$
+
+[gFameCheckerFlavorTextOriginObjectName_Koga1] f45a5bd9db
+KOGA$
+
+[gFameCheckerFlavorTextOriginObjectName_Koga2] 49620933a0
+KIRK$
+
+[gFameCheckerFlavorTextOriginObjectName_Koga3] d31ff82eaf
+CHARINE$
+
+[gFameCheckerFlavorTextOriginObjectName_Koga4] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Koga5] 0681803dbe
+HOMEM$
+
+[gFameCheckerFlavorTextOriginObjectName_Sabrina0] 7047a5ca37
+PLACA$
+
+[gFameCheckerFlavorTextOriginObjectName_Sabrina1] 1fa328291a
+RAPAZ$
+
+[gFameCheckerFlavorTextOriginObjectName_Sabrina2] 0f23255a7c
+SABRINA$
+
+[gFameCheckerFlavorTextOriginObjectName_Sabrina3] 0f23255a7c
+SABRINA$
+
+[gFameCheckerFlavorTextOriginObjectName_Sabrina4] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Sabrina5] 3cdceb3b80
+TYRON$
+
+[gFameCheckerFlavorTextOriginObjectName_Blaine0] 7047a5ca37
+PLACA$
+
+[gFameCheckerFlavorTextOriginObjectName_Blaine1] d1ca674ddc
+BLAINE$
+
+[gFameCheckerFlavorTextOriginObjectName_Blaine2] 035d5e55ea
+DEREK$
+
+[gFameCheckerFlavorTextOriginObjectName_Blaine3] 807d9c917f
+MULHER$
+
+[gFameCheckerFlavorTextOriginObjectName_Blaine4] f1f20096ed
+FOTO$
+
+[gFameCheckerFlavorTextOriginObjectName_Blaine5] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Lorelei0] 440541cb21
+LORELEI$
+
+[gFameCheckerFlavorTextOriginObjectName_Lorelei1] 440541cb21
+LORELEI$
+
+[gFameCheckerFlavorTextOriginObjectName_Lorelei2] 87532aa303
+SENHOR$
+
+[gFameCheckerFlavorTextOriginObjectName_Lorelei3] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Lorelei4] dd79b02cea
+GAROTINHA$
+
+[gFameCheckerFlavorTextOriginObjectName_Lorelei5] bc2dac08b7
+SENHORA$
+
+[gFameCheckerFlavorTextOriginObjectName_Bruno0] 13d28e8903
+BRUNO$
+
+[gFameCheckerFlavorTextOriginObjectName_Bruno1] 13d28e8903
+BRUNO$
+
+[gFameCheckerFlavorTextOriginObjectName_Bruno2] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Bruno3] a66d8e08dc
+ESMAGADOR$
+
+[gFameCheckerFlavorTextOriginObjectName_Bruno4] 807d9c917f
+MULHER$
+
+[gFameCheckerFlavorTextOriginObjectName_Bruno5] a66d8e08dc
+ESMAGADOR$
+
+[gFameCheckerFlavorTextOriginObjectName_Agatha0] cd3b18463c
+AGATHA$
+
+[gFameCheckerFlavorTextOriginObjectName_Agatha1] a66d8e08dc
+ESMAGADOR$
+
+[gFameCheckerFlavorTextOriginObjectName_Agatha2] a66d8e08dc
+ESMAGADOR$
+
+[gFameCheckerFlavorTextOriginObjectName_Agatha3] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Agatha4] cd3b18463c
+AGATHA$
+
+[gFameCheckerFlavorTextOriginObjectName_Agatha5] bc2dac08b7
+SENHORA$
+
+[gFameCheckerFlavorTextOriginObjectName_Lance0] 4b6a53985b
+LANCE$
+
+[gFameCheckerFlavorTextOriginObjectName_Lance1] 4b6a53985b
+LANCE$
+
+[gFameCheckerFlavorTextOriginObjectName_Lance2] 807d9c917f
+MULHER$
+
+[gFameCheckerFlavorTextOriginObjectName_Lance3] dd79b02cea
+GAROTINHA$
+
+[gFameCheckerFlavorTextOriginObjectName_Lance4] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Lance5] 1fa328291a
+RAPAZ$
+
+[gFameCheckerFlavorTextOriginObjectName_Bill0] 9fd25bb876
+{RIVAL}$
+
+[gFameCheckerFlavorTextOriginObjectName_Bill1] 386f1ca268
+GAROTINHO$
+
+[gFameCheckerFlavorTextOriginObjectName_Bill2] 87532aa303
+SENHOR$
+
+[gFameCheckerFlavorTextOriginObjectName_Bill3] 41cd129e11
+CELIO$
+
+[gFameCheckerFlavorTextOriginObjectName_Bill4] 41cd129e11
+CELIO$
+
+[gFameCheckerFlavorTextOriginObjectName_Bill5] 41cd129e11
+CELIO$
+
+[gFameCheckerFlavorTextOriginObjectName_MrFuji0] dd79b02cea
+GAROTINHA$
+
+[gFameCheckerFlavorTextOriginObjectName_MrFuji1] d95e880635
+EQUIPE ROCKET$
+
+[gFameCheckerFlavorTextOriginObjectName_MrFuji2] a29b22026b
+REVISTA$
+
+[gFameCheckerFlavorTextOriginObjectName_MrFuji3] 0681803dbe
+HOMEM$
+
+[gFameCheckerFlavorTextOriginObjectName_MrFuji4] f1f20096ed
+FOTO$
+
+[gFameCheckerFlavorTextOriginObjectName_MrFuji5] fd36c33ee0
+JORNAL POKéMON$
+
+[gFameCheckerFlavorTextOriginObjectName_Giovanni0] 69a457a407
+GIOVANNI$
+
+[gFameCheckerFlavorTextOriginObjectName_Giovanni1] 8c6cb1dd22
+CIENTISTA$
+
+[gFameCheckerFlavorTextOriginObjectName_Giovanni2] 8c6cb1dd22
+CIENTISTA$
+
+[gFameCheckerFlavorTextOriginObjectName_Giovanni3] 69a457a407
+GIOVANNI$
+
+[gFameCheckerFlavorTextOriginObjectName_Giovanni4] 0681803dbe
+HOMEM$
+
+[gFameCheckerFlavorTextOriginObjectName_Giovanni5] afc8fc7a22
+GIDEON$
+
+[PokemonJournal_Text_SpecialFeatureBrock] ffe25e3b73
+JORNAL POKéMON\pMatéria Especial: BROCK,\no LÍDER DO GINÁSIO DE PEWTER!\pDizem que BROCK quase nunca ri,\nmas não consegue parar se começar.$
+
+[PokemonJournal_Text_SpecialFeatureMisty] cfa3fceb95
+JORNAL POKéMON\pMatéria Especial: MISTY,\na LÍDER DO GINÁSIO DE CERULEAN!\pDizem que MISTY admira muito\nLORELEI, da ELITE DOS QUATRO.$
+
+[PokemonJournal_Text_SpecialFeatureLtSurge] de25895f74
+JORNAL POKéMON\pMatéria Especial: TEN. SURGE,\no LÍDER DO GINÁSIO DE VERMILION!\pHá boatos de que TEN. SURGE\nfoi piloto na América.\pEle usava a eletricidade gerada\npor POKéMON para ligar seu avião.$
+
+[PokemonJournal_Text_SpecialFeatureErika] ca95b59e8a
+JORNAL POKéMON\pMatéria Especial: ERIKA,\na LÍDER DO GINÁSIO DE CELADON!\pCorre o boato de que, se você\nespiar o GINÁSIO DE CELADON,\lmuitas vezes verá ERIKA cochilando.$
+
+[PokemonJournal_Text_SpecialFeatureKoga] e988741155
+JORNAL POKéMON\pMatéria Especial: KOGA,\no LÍDER DO GINÁSIO DE FUCHSIA!\pDizem que KOGA tem um profundo\nconhecimento de medicina.\pEle até prepara remédios para\ncuidar da saúde de seus POKéMON.$
+
+[PokemonJournal_Text_SpecialFeatureSabrina] c2ffa5a500
+JORNAL POKéMON\pMatéria Especial: SABRINA,\na LÍDER DO GINÁSIO DE SAFFRON!\pDizem que SABRINA consegue se\ncomunicar com seus POKéMON\ldurante a batalha sem dizer nada.$
+
+[PokemonJournal_Text_SpecialFeatureBlaine] 737a5d4b90
+JORNAL POKéMON\pMatéria Especial: BLAINE,\no LÍDER DO GINÁSIO DE CINNABAR!\pDizem que BLAINE só tira seus\nóculos escuros quando está\lbolando novas perguntas de quiz.$
+
+[PokemonJournal_Text_SpecialFeatureLorelei] 8f7bbb3f57
+JORNAL POKéMON\pMatéria Especial:\nLORELEI, da ELITE DOS QUATRO!\pConhecida por seu estilo lógico,\ncalculista e frio de batalhar,\lLORELEI guarda um segredo incrível!$
+
+[PokemonJournal_Text_SpecialFeatureBruno] 9ddfb87a53
+JORNAL POKéMON\pMatéria Especial:\nBRUNO, da ELITE DOS QUATRO!\pBRUNO teria entrado na ELITE DOS\nQUATRO pelo desejo ardente de\lenfrentar os melhores TREINADORES.$
+
+[PokemonJournal_Text_SpecialFeatureAgatha] 4d66372cf8
+JORNAL POKéMON\pMatéria Especial:\nAGATHA, da ELITE DOS QUATRO!\pNa juventude, AGATHA e o PROF.\nCARVALHO eram rivais que disputavam\la supremacia como TREINADORES.$
+
+[PokemonJournal_Text_SpecialFeatureLance] 4d3859252a
+JORNAL POKéMON\pMatéria Especial:\nLANCE, da ELITE DOS QUATRO!\pAcredita-se que o avô de LANCE\nseja o ancião de um famoso clã\lde mestres dos dragões.$
+
+[PokemonJournal_Text_SpecialFeatureProfOak] 18716a01c2
+JORNAL POKéMON\pMatéria Especial: PROF. CARVALHO,\no Pesquisador POKéMON!\pDizem que o PROF. CARVALHO vive\ncom os netos DAISY e {RIVAL}.$
+
+[PokemonJournal_Text_SpecialFeatureDaisyOak] 767885ee39
+É um JORNAL POKéMON de muitos\nanos atrás…\pJORNAL POKéMON\nEspecial de CONCURSO!\pA Grande Campeã do CONCURSO\nPOKéMON de Primavera é DAISY\lCARVALHO, da VILA PALLET!$
+
+[PokemonJournal_Text_SpecialFeatureMrFuji] 0a791bdcd6
+JORNAL POKéMON\pMatéria Especial:\nSR. FUJI da CASA POKéMON!\pEditor: O tímido SR. FUJI recusou\nnossos pedidos de entrevista.\pEle é um senhor gentil, adorado\ne respeitado na VILA LAVENDER.$

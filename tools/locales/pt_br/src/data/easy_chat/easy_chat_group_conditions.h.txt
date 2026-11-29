@@ -1,0 +1,206 @@
+[sEasyChatWord_Hot] 06833bde6c width=72
+QUENTE
+
+[sEasyChatWord_Exists] 644b5806e1 width=72
+EXISTE
+
+[sEasyChatWord_Excess] ddc189fcd5 width=72
+EXCESSO
+
+[sEasyChatWord_Approved] a0cff1049b width=72
+APROVADO
+
+[sEasyChatWord_Has] cebedfebdd width=72
+TEM
+
+[sEasyChatWord_Good] 7763d377b9 width=72
+BOM
+
+[sEasyChatWord_Less] a90cfaa442 width=72
+MENOS
+
+[sEasyChatWord_Momentum] afee163b3f width=72
+EMBALO
+
+[sEasyChatWord_Going] f83baa1815 width=72
+INDO
+
+[sEasyChatWord_Weird] 45f0c6fbfd width=72
+ESQUISITO
+
+[sEasyChatWord_Busy] 83d1db321f width=72
+OCUPADO
+
+[sEasyChatWord_Together] fe7b0bc37f width=72
+JUNTOS
+
+[sEasyChatWord_Full] cc0a745dcf width=72
+CHEIO
+
+[sEasyChatWord_Absent] 86f38e71b3 width=72
+AUSENTE
+
+[sEasyChatWord_Being] de7b2d0434 width=72
+SENDO
+
+[sEasyChatWord_Need] d9365df58b width=72
+PRECISA
+
+[sEasyChatWord_Tasty] 50ef2cccbc width=72
+GOSTOSO
+
+[sEasyChatWord_Skilled] 29bb1ef99f width=72
+HÁBIL
+
+[sEasyChatWord_Noisy] a4875dccc3 width=72
+BARULHENTO
+
+[sEasyChatWord_Big] dc01deceac width=72
+GRANDE
+
+[sEasyChatWord_Late] 00c1edb77c width=72
+ATRASADO
+
+[sEasyChatWord_Close] dbc8742034 width=72
+PERTO
+
+[sEasyChatWord_Docile] 226a1c1202 width=72
+DÓCIL
+
+[sEasyChatWord_Amusing] c189264cf7 width=72
+ENGRAÇADO
+
+[sEasyChatWord_Entertaining] 9168b17fd4 width=72
+DIVERTIDO
+
+[sEasyChatWord_Perfection] d075641a18 width=72
+PERFEIÇÃO
+
+[sEasyChatWord_Pretty] f9ea4f53c5 width=72
+BONITO
+
+[sEasyChatWord_Healthy] 2535af614a width=72
+SAUDÁVEL
+
+[sEasyChatWord_Excellent] 01ddc06f1f width=72
+EXCELENTE
+
+[sEasyChatWord_UpsideDown] 86d23cbb82 width=72
+INVERTIDO
+
+[sEasyChatWord_Cold] 19701eb75d width=72
+FRIO
+
+[sEasyChatWord_Refreshing] 4eaced511c width=72
+REFRESCANTE
+
+[sEasyChatWord_Unavoidable] 1e89d1a46e width=72
+INEVITÁVEL
+
+[sEasyChatWord_Much] 82a9446d99 width=72
+MUITO
+
+[sEasyChatWord_Overwhelming] eb1d474194 width=72
+ESMAGADOR
+
+[sEasyChatWord_Fabulous] 7d71bfd746 width=72
+FABULOSO
+
+[sEasyChatWord_Else] bf4cc46f7f width=72
+OUTRO MAIS
+
+[sEasyChatWord_Expensive] 81e680cea4 width=72
+CARO
+
+[sEasyChatWord_Correct] 6aea7ebed9 width=72
+CERTO
+
+[sEasyChatWord_Impossible] 0109e7127b width=72
+IMPOSSÍVEL
+
+[sEasyChatWord_Small] cc21f742bc width=72
+PEQUENO
+
+[sEasyChatWord_Different] 63187a8240 width=72
+DIFERENTE
+
+[sEasyChatWord_Tired] 5e270f9f81 width=72
+CANSADO
+
+[sEasyChatWord_Skill] 2a756f6395 width=72
+HABILIDADE
+
+[sEasyChatWord_Top] b48813fa0a width=72
+TOPO
+
+[sEasyChatWord_NonStop] 72fa6758df width=72
+SEM PARAR
+
+[sEasyChatWord_Preposterous] b3c076fdf4 width=72
+ABSURDO
+
+[sEasyChatWord_None] 0654a028e5 width=72
+NENHUM
+
+[sEasyChatWord_Nothing] c462e8fc3e width=72
+NADA
+
+[sEasyChatWord_Natural] 7b0c42d6ea width=72
+NATURAL
+
+[sEasyChatWord_Becomes] ab1b247436 width=72
+FICA
+
+[sEasyChatWord_Lukewarm] 5312311d3e width=72
+MORNO
+
+[sEasyChatWord_Fast] 536a08d31b width=72
+RÁPIDO
+
+[sEasyChatWord_Low] d8b9679fad width=72
+BAIXO
+
+[sEasyChatWord_Awful] e7acb9cc45 width=72
+HORRÍVEL
+
+[sEasyChatWord_Alone] 0d8f384f52 width=72
+SOZINHO
+
+[sEasyChatWord_Bored] 1979698f1a width=72
+ENTEDIADO
+
+[sEasyChatWord_Secret] 3c3b274d11 width=72
+SEGREDO
+
+[sEasyChatWord_Mystery] 455f23ed81 width=72
+MISTÉRIO
+
+[sEasyChatWord_Lacks] d088a0ff05 width=72
+FALTA
+
+[sEasyChatWord_Best] 7c1120a8a8 width=72
+MELHOR
+
+[sEasyChatWord_Lousy] f9cc30a467 width=72
+PÉSSIMO
+
+[sEasyChatWord_Mistake] ab781df36f width=72
+ERRO
+
+[sEasyChatWord_Kind] 780cf6f262 width=72
+GENTIL
+
+[sEasyChatWord_Well] c3be5eaeda width=72
+BEM
+
+[sEasyChatWord_Weakened] 34f8b5dc2e width=72
+ENFRAQUECIDO
+
+[sEasyChatWord_Simple] 1c34a90a63 width=72
+SIMPLES
+
+[sEasyChatWord_Seems] 4711e30ecc width=72
+PARECE QUE
+
+[sEasyChatWord_Badly] 0f8e13cb5a width=72
+MAL

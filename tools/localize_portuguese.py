@@ -217,24 +217,29 @@ def placeholders(text: str) -> list[str]:
 
 # --- sources ----------------------------------------------------------------
 
-INC_LABEL = re.compile(r"^(\w+)::?\s*$")
+INC_LABEL = re.compile(r"^(\w+)::?(?:\s*@.*)?\s*$")
 INC_STRING = re.compile(r'^\s*\.string\s+"(.*)"\s*$')
+INC_BRAILLE = re.compile(r'^\s*\.braille\s+"(.*)"\s*$')
 C_STRING = re.compile(r"_\(")
 C_NAMED = re.compile(r"\bu8\s+(\w+)\[\w*\]\s*=\s*$")
 C_DESIGNATED = re.compile(r"\[(\w+)\]\s*=\s*$")
 C_FIELD = re.compile(r"\.\w+\s*=\s*$")
-C_ENTRY = re.compile(r"\[(\w+)\]\s*=\s*\{")
+C_ENTRY = re.compile(r"\[(\w+)(?:\s*-\s*\w+)?\]\s*=\s*\{")
+C_ITEM_ID = re.compile(r"\.itemId\s*=\s*(ITEM_\w+)")
 
 # Fixed-size names: buffer size minus the terminator.
 NAME_BYTES = {
-    "src/data/items.h": 13,
     "src/data/text/move_names.h": 12,
     "src/data/pokemon/pokedex_entries.h": 11,
+    "src/data/text/trainer_class_names.h": 12,
+    "src/data/region_map/region_map_entry_strings.h": 18,
 }
 NAME_PREFIX_BYTES = {
+    "src/data/items.h": ("ITEM_", 13),
     "src/data/text/abilities.h": ("ABILITY_", 12),
     "src/battle_main.c": ("TYPE_", 9),
     "src/battle_mega.c": ("sAbility_", 12),
+    "src/data/trainers.h": ("TRAINER_", 11),
 }
 WIDEST_IN_FILE = {
     "src/move_descriptions.c",
@@ -250,6 +255,7 @@ MAX_LINES = {
     "src/data/pokemon/pokedex_text.h": 4,
     "src/data/pokemon/pokedex_text_fr.h": 4,
     "src/data/pokemon/pokedex_text_lg.h": 4,
+    "src/move_descriptions.c": 4,
 }
 # Battle messages: 26 tiles (208 px); Type names: B_WIN_MOVE_TYPE is 64 px wide
 # (54 px for TERRESTRE with "TYPE/" cleared to empty in battle_message.c.txt).
@@ -258,12 +264,24 @@ FILE_WIDTH = {
     "src/battle_message.c": MESSAGE_BOX_WIDTH,
     "src/battle_mega.c": MESSAGE_BOX_WIDTH,
     "src/battle_main.c": 54,
+    "src/berry.c": MESSAGE_BOX_WIDTH,
+    "src/data/text/quest_log.h": MESSAGE_BOX_WIDTH,
+    "src/data/text/teachy_tv.h": MESSAGE_BOX_WIDTH,
+    "src/union_room_message.c": MESSAGE_BOX_WIDTH,
+    "src/mystery_event_msg.c": MESSAGE_BOX_WIDTH,
+    "src/data/region_map/region_map_entry_strings.h": 120,
+    "src/data/text/trainer_class_names.h": 84,
 }
 
 
-def inc_texts(source: str) -> dict[str, tuple[int, int, str]]:
-    """label -> (first line, end line, text) of each .string block."""
+def is_braille(relative: str) -> bool:
+    return relative.replace("\\", "/") == "data/text/braille.inc"
+
+
+def inc_texts(source: str, braille: bool = False) -> dict[str, tuple[int, int, str]]:
+    """label -> (first line, end line, text) of each .string or .braille block."""
     lines = source.split("\n")
+    pat = INC_BRAILLE if braille else INC_STRING
     found = {}
     i = 0
     while i < len(lines):
@@ -271,9 +289,28 @@ def inc_texts(source: str) -> dict[str, tuple[int, int, str]]:
         if m:
             start = j = i + 1
             parts = []
-            while j < len(lines) and INC_STRING.match(lines[j]):
-                parts.append(INC_STRING.match(lines[j]).group(1))
-                j += 1
+            active = True
+            while j < len(lines):
+                stripped = lines[j].strip()
+                if stripped.startswith(("#ifdef BUGFIX", ".if REVISION < 1")):
+                    active = False
+                    j += 1
+                    continue
+                if stripped.startswith(("#else", ".else")):
+                    active = True
+                    j += 1
+                    continue
+                if stripped.startswith(("#endif", ".endif")):
+                    active = True
+                    j += 1
+                    continue
+                sm = pat.match(lines[j])
+                if sm:
+                    if active:
+                        parts.append(sm.group(1))
+                    j += 1
+                    continue
+                break
             if parts:
                 found[m.group(1)] = (start, j, "".join(parts))
             i = j
@@ -282,10 +319,11 @@ def inc_texts(source: str) -> dict[str, tuple[int, int, str]]:
     return found
 
 
-def inc_lines(text: str) -> list[str]:
-    """The text as .string lines, broken after each \\n, \\l and \\p."""
+def inc_lines(text: str, braille: bool = False) -> list[str]:
+    """The text as .string or .braille lines, broken after each \\n, \\l and \\p."""
+    directive = ".braille" if braille else ".string"
     pieces = re.split(r"(?<=\\[nlp])", text)
-    return ['\t.string "%s"' % piece for piece in pieces if piece]
+    return ['\t%s "%s"' % (directive, piece) for piece in pieces if piece]
 
 
 def c_label(source: str, start: int) -> str | None:
@@ -296,6 +334,17 @@ def c_label(source: str, start: int) -> str | None:
         if m:
             return m.group(1)
     if C_FIELD.search(before):
+        brace = source.rfind("{", 0, start)
+        near_entries = list(C_ENTRY.finditer(source, max(0, brace - 100), start))
+        if near_entries and brace >= 0 and near_entries[-1].end() - 1 == brace:
+            return near_entries[-1].group(1)
+        after = source[start:min(len(source), start + 350)]
+        end_brace = after.find("}")
+        if end_brace >= 0:
+            after = after[:end_brace]
+        item_m = C_ITEM_ID.search(after)
+        if item_m:
+            return item_m.group(1)
         entries = list(C_ENTRY.finditer(source, 0, start))
         if entries:
             return entries[-1].group(1)
@@ -374,7 +423,8 @@ def localize(tree: Path, relative: str, charset: Charset, write: bool) -> Result
     path = tree / relative
     source = path.read_text(encoding="utf-8")
     is_inc = is_script(relative)
-    texts = inc_texts(source) if is_inc else c_texts(source)
+    braille = is_braille(relative)
+    texts = inc_texts(source, braille=braille) if is_inc else c_texts(source)
     problems, edits = [], []
     seen = set()
     prefix, prefix_bytes = NAME_PREFIX_BYTES.get(relative, (None, 0))
@@ -402,6 +452,8 @@ def localize(tree: Path, relative: str, charset: Charset, write: bool) -> Result
         local = [where + ": " + p for p in charset.check(entry.text)]
         if is_inc and not entry.text.endswith("$"):
             local.append(where + ": must end in $ like the English text")
+        if braille and not re.fullmatch(r"(?:[A-Z0-9 .,]|\\n)+\$", entry.text):
+            local.append(where + ": braille text allows only A-Z, 0-9, space, ., , and $")
         if '"' in entry.text:
             local.append(where + ': use “ ” rather than "')
         if placeholders(entry.text) != placeholders(english):
@@ -413,6 +465,14 @@ def localize(tree: Path, relative: str, charset: Charset, write: bool) -> Result
             local.append(where + ": %d bytes, at most %d" % (charset.size(entry.text), NAME_BYTES[relative]))
         if not local and kind(entry.label) and charset.size(entry.text) > prefix_bytes:
             local.append(where + ": %d bytes, at most %d" % (charset.size(entry.text), prefix_bytes))
+        if not local and relative == "src/data/items.h":
+            if entry.label.startswith("ITEM_") and len(charset.lines(entry.text)) > 1:
+                local.append(where + ": item name must be 1 line")
+            elif entry.label.startswith("gItemDescription_"):
+                if len(charset.lines(entry.text)) > 3:
+                    local.append(where + ": %d lines, at most 3" % len(charset.lines(entry.text)))
+                if "\\p" in entry.text:
+                    local.append(where + ": no \\p in an item description")
         if not local and relative in MAX_LINES and len(charset.lines(entry.text)) > MAX_LINES[relative]:
             local.append(where + ": %d lines, at most %d" % (len(charset.lines(entry.text)), MAX_LINES[relative]))
         if not local and relative in MAX_LINES and "\\p" in entry.text:
@@ -424,7 +484,10 @@ def localize(tree: Path, relative: str, charset: Charset, write: bool) -> Result
             if relative in WIDEST_IN_FILE and not entry.width:
                 limit = max(limit, file_widest[kind(entry.label)])
             if relative in FILE_WIDTH and not entry.width:
-                limit = max(limit, FILE_WIDTH[relative])
+                if relative == "src/data/items.h" and entry.label.startswith("gItemDescription_"):
+                    limit = max(limit, 204)
+                else:
+                    limit = max(limit, FILE_WIDTH[relative])
             for number, line in enumerate(charset.lines(entry.text), 1):
                 if charset.width(line) > limit:
                     local.append(
@@ -437,7 +500,7 @@ def localize(tree: Path, relative: str, charset: Charset, write: bool) -> Result
         if is_inc:
             lines = source.split("\n")
             for start, end, text in sorted(edits, reverse=True):
-                lines[start:end] = inc_lines(text)
+                lines[start:end] = inc_lines(text, braille=braille)
             source = "\n".join(lines)
         else:
             for start, end, text in sorted(edits, reverse=True):
@@ -446,7 +509,7 @@ def localize(tree: Path, relative: str, charset: Charset, write: bool) -> Result
     return Result(relative, len(entries), len(edits), problems)
 
 
-GENERATED = {"src/data/region_map/region_map_entries.h", "src/data/items.h"}
+GENERATED = {"src/data/region_map/region_map_entry_strings.h", "src/data/items.h"}
 
 
 def present(tree: Path) -> list[str]:
@@ -469,35 +532,47 @@ def status(tree: Path) -> None:
     done = {}
     for relative in catalogs():
         done[relative] = len(read_catalog(CATALOG / (relative + ".txt")))
+    c_sources = {
+        "src/strings.c",
+        "src/battle_message.c",
+        "src/battle_mega.c",
+        *[r for r in done if r.endswith((".c", ".h"))],
+    }
     sources = (
         sorted(tree.glob("data/text/*.inc"))
+        + sorted(tree.glob("data/maps/*/text.inc"))
         + sorted(tree.glob("data/maps/*/scripts.inc"))
         + sorted(tree.glob("data/scripts/*.inc"))
         + [
             tree / "data/event_scripts.s",
-            tree / "src/strings.c",
-            tree / "src/battle_message.c",
-            tree / "src/battle_mega.c",
+            tree / "data/mystery_event_msg.s",
+            *[tree / r for r in sorted(c_sources)],
         ]
     )
     total = translated = 0
+    seen_paths = set()
     for path in sources:
-        if not path.exists():
+        if not path.exists() or path in seen_paths:
             continue
+        seen_paths.add(path)
         relative = path.relative_to(tree).as_posix()
         source = path.read_text(encoding="utf-8")
-        count = len(inc_texts(source) if is_script(relative) else c_texts(source))
+        if is_script(relative):
+            count = len(inc_texts(source, braille=is_braille(relative)))
+        else:
+            count = len(c_texts(source))
         total += count
         translated += done.get(relative, 0)
         if done.get(relative):
             print("%5d / %-5d %s" % (done[relative], count, relative))
-    print("%5d / %-5d texts across scripts, strings.c, battle_message.c and battle_mega.c" % (translated, total))
+    print("%5d / %-5d texts across scripts, menus, items, moves and game data" % (translated, total))
 
 
 def show(tree: Path, relative: str) -> None:
     charset = Charset(tree)
     source = (tree / relative).read_text(encoding="utf-8")
-    for label, (_, _, text) in (inc_texts(source) if is_script(relative) else c_texts(source)).items():
+    texts = inc_texts(source, braille=is_braille(relative)) if is_script(relative) else c_texts(source)
+    for label, (_, _, text) in texts.items():
         print("[%s] %s  (%d px)\n%s\n" % (label, text_hash(text), charset.widest(text), text))
 
 
